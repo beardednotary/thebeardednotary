@@ -6,6 +6,7 @@ import {
   PRIME_DEALS_PATH,
   PRIME_EVENT_DATES_LABEL,
   PRIME_EVENT_NAME,
+  PRIME_EVENT_SHORT_NAME,
   isPrimeEventLive,
   isPrimePromoActive,
 } from "../lib/primeDay";
@@ -37,7 +38,7 @@ export default function PrimeDayCallout({ item, className = "" }: PrimeDayCallou
         If you plan to buy {item} in the next few months, check prices during the sale before paying full price. My picks
         below don&apos;t change, only the price does.{" "}
         <Link href={PRIME_DEALS_PATH} className="font-semibold text-notary-navy underline hover:text-notary-gold">
-          What&apos;s worth buying on Prime Day
+          What&apos;s worth buying for {PRIME_EVENT_SHORT_NAME}
         </Link>
       </p>
     </div>

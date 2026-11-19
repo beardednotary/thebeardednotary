@@ -7,7 +7,7 @@ type PrimeDealBadgeProps = {
   note?: string;
 };
 
-// Renders only while the Prime event is live, so a stale "on sale" claim can't linger.
+// Renders only while the sale event is live, so a stale "on sale" claim can't linger.
 export default function PrimeDealBadge({ note }: PrimeDealBadgeProps) {
   const [live, setLive] = useState(false);
 

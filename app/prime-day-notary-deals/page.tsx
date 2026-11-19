@@ -7,19 +7,27 @@ import AuthorByline from '../../components/AuthorByline';
 import JsonLd from '../../components/JsonLd';
 import PrimeDealBadge from '../../components/PrimeDealBadge';
 import { buildArticleSchema, buildBreadcrumbSchema, getAbsoluteUrl } from '../../lib/schema';
-import { PRIME_EVENT_DATES_LABEL, PRIME_EVENT_NAME, PRIME_SIGNUP_URL } from '../../lib/primeDay';
+import {
+  PRIME_DEALS_UPDATED,
+  PRIME_EVENT_DATES_LABEL,
+  PRIME_EVENT_NAME,
+  PRIME_EVENT_SHORT_NAME,
+  PRIME_MEMBERS_ONLY,
+  PRIME_SIGNUP_URL,
+} from '../../lib/primeDay';
+
+// Page copy follows the event config in lib/primeDay.ts; the URL stays the same across events.
+const PAGE_TITLE = `${PRIME_EVENT_SHORT_NAME} for Notaries: What to Buy and What to Skip`;
 
 export const metadata: Metadata = {
-  title: 'Prime Day for Notaries: What to Buy and What to Skip | The Bearded Notary',
-  description:
-    'Which notary and loan signing gear is worth buying during Amazon Prime Day: dual-tray printers, scanners, toner and paper to stock up on, and what you should never buy on Amazon.',
+  title: `${PAGE_TITLE} | The Bearded Notary`,
+  description: `Which notary and loan signing gear is worth buying during Amazon's ${PRIME_EVENT_NAME} (${PRIME_EVENT_DATES_LABEL}): dual-tray printers, scanners, toner and paper to stock up on, and what you should never buy on Amazon.`,
   alternates: {
     canonical: '/prime-day-notary-deals',
   },
   openGraph: {
-    title: 'Prime Day for Notaries: What to Buy and What to Skip',
-    description:
-      'Which notary and loan signing gear is worth buying during Amazon Prime Day, and what to skip.',
+    title: PAGE_TITLE,
+    description: `Which notary and loan signing gear is worth buying during Amazon's ${PRIME_EVENT_NAME}, and what to skip.`,
     images: ['/images/best-printers-notaries-featured.png'],
   },
 };
@@ -93,7 +101,7 @@ const stockUpPicks: DealPick[] = [
     name: 'Brother TN920 series toner (OEM)',
     role: 'For the HL-L5210DWT and HL-L6210DWT',
     why: 'Toner is your biggest ongoing printer cost. Buy genuine Brother cartridges, not third-party, and get a spare so you never run out mid-package.',
-    href: 'https://www.amazon.com/s?k=brother+tn920+toner&tag=beardednotary-20',
+    href: 'https://www.amazon.com/s?k=brother+genuine+tn920+toner+cartridge&tag=beardednotary-20',
   },
   {
     name: 'Legal-size copy paper (8.5 x 14)',
@@ -176,22 +184,21 @@ function DealCard({ pick, cta }: { pick: DealPick; cta: string }) {
 
 export default function PrimeDayNotaryDeals() {
   const articleSchema = buildArticleSchema({
-    title: 'Prime Day for Notaries: What to Buy and What to Skip',
-    description:
-      'Which notary and loan signing gear is worth buying during Amazon Prime Day, what to stock up on, and what you should never buy on Amazon.',
+    title: PAGE_TITLE,
+    description: `Which notary and loan signing gear is worth buying during Amazon's ${PRIME_EVENT_NAME}, what to stock up on, and what you should never buy on Amazon.`,
     path: '/prime-day-notary-deals',
     image: '/images/best-printers-notaries-featured.png',
-    dateModified: '2026-09-30',
+    dateModified: PRIME_DEALS_UPDATED,
   });
   const breadcrumbSchema = buildBreadcrumbSchema([
     { name: 'Home', url: getAbsoluteUrl('/') },
-    { name: 'Prime Day for Notaries', url: getAbsoluteUrl('/prime-day-notary-deals') },
+    { name: `${PRIME_EVENT_SHORT_NAME} for Notaries`, url: getAbsoluteUrl('/prime-day-notary-deals') },
   ]);
 
   return (
     <div className="min-h-screen bg-white">
       <ArticleHeader
-        title="Prime Day for Notaries: What's Worth Buying (and What to Skip)"
+        title={`${PRIME_EVENT_SHORT_NAME} for Notaries: What's Worth Buying (and What to Skip)`}
         eyebrow={`${PRIME_EVENT_NAME}, ${PRIME_EVENT_DATES_LABEL}`}
       />
 
@@ -199,7 +206,7 @@ export default function PrimeDayNotaryDeals() {
         <JsonLd data={[articleSchema, breadcrumbSchema]} />
 
         <p className="text-xl text-gray-700 mb-8 font-semibold">
-          Prime Day is not a reason to buy notary gear you don&apos;t need. It <em>is</em> the best time to buy the gear you
+          {PRIME_EVENT_SHORT_NAME} is not a reason to buy notary gear you don&apos;t need. It <em>is</em> the best time to buy the gear you
           were going to buy anyway, especially the expensive stuff. This is the short list I&apos;d work from, using the same
           picks I recommend year-round.
         </p>
@@ -294,12 +301,26 @@ export default function PrimeDayNotaryDeals() {
         </section>
 
         <section className="mb-12 border-2 border-notary-navy p-8">
-          <h2 className="text-2xl font-bold text-notary-navy mb-3">Not a Prime member?</h2>
-          <p className="text-gray-700 mb-4">
-            Prime Day deals are generally only for Prime members. If you aren&apos;t one, Amazon usually offers new members a
-            free trial. Check the current terms on the signup page. Free fast shipping also helps when you need a replacement
-            toner cartridge before your next signing.
-          </p>
+          {PRIME_MEMBERS_ONLY ? (
+            <>
+              <h2 className="text-2xl font-bold text-notary-navy mb-3">Not a Prime member?</h2>
+              <p className="text-gray-700 mb-4">
+                {PRIME_EVENT_NAME} deals are generally only for Prime members. If you aren&apos;t one, Amazon usually offers
+                new members a free trial. Check the current terms on the signup page. Free fast shipping also helps when you
+                need a replacement toner cartridge before your next signing.
+              </p>
+            </>
+          ) : (
+            <>
+              <h2 className="text-2xl font-bold text-notary-navy mb-3">Do you need Prime?</h2>
+              <p className="text-gray-700 mb-4">
+                Not for most {PRIME_EVENT_SHORT_NAME} deals. They&apos;re open to everyone, though Amazon marks some as
+                Prime-exclusive. Prime still earns its keep in a signing business: free fast shipping matters when you need a
+                replacement toner cartridge before your next signing. Amazon usually offers new members a free trial, so check
+                the current terms on the signup page.
+              </p>
+            </>
+          )}
           <a
             href={PRIME_SIGNUP_URL}
             target="_blank"

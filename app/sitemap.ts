@@ -1,5 +1,6 @@
 import { MetadataRoute } from 'next'
 import { stateMarketData } from '../lib/stateMarketData'
+import { PRIME_DEALS_PATH, PRIME_DEALS_UPDATED } from '../lib/primeDay'
 
 export const dynamic = 'force-static'
 
@@ -39,7 +40,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/why-now-is-perfect-time-loan-signing-agent', changeFrequency: 'monthly', priority: 0.8, lastModified: new Date('2026-07-17') },
     { path: '/mobile-notary-fees', changeFrequency: 'monthly', priority: 0.8, lastModified: new Date('2026-09-02') },
     { path: '/mobile-notary-cost', changeFrequency: 'monthly', priority: 0.9, lastModified: new Date('2026-11-06') },
-    { path: '/prime-day-notary-deals', changeFrequency: 'weekly', priority: 0.8, lastModified: new Date('2026-09-30') },
+    { path: PRIME_DEALS_PATH, changeFrequency: 'weekly', priority: 0.8, lastModified: new Date(PRIME_DEALS_UPDATED) },
   ]
 
   const stateRoutes = stateMarketData.map((state) => ({
