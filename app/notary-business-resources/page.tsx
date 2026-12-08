@@ -348,7 +348,7 @@ export default function NotaryBusinessResources() {
           <h3 className="text-xl font-semibold text-notary-navy mt-8 mb-3">E&O Insurance</h3>
           <div className="bg-gray-50 border-l-4 border-notary-gold p-6 mb-8">
             <h4 className="font-bold text-notary-navy mb-2">
-              <a href="https://www.hiscox.com/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">
+              <a href="https://www.dpbolvw.net/click-101584161-13832188" target="_blank" rel="sponsored noopener noreferrer" className="text-notary-gold hover:underline">
                 Hiscox Small Business Insurance
               </a>
             </h4>
