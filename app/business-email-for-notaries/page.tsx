@@ -105,7 +105,7 @@ export default function BusinessEmailForNotariesPage() {
               <a
                 href="https://www.dpbolvw.net/click-101584161-12892698"
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="sponsored noopener noreferrer"
                 className="text-notary-gold hover:underline"
               >
                 Namecheap
@@ -114,7 +114,7 @@ export default function BusinessEmailForNotariesPage() {
               <a
                 href="https://workspace.google.com/landing/partners/referral/gws2/?utm_source=sign-up&utm_medium=referral&utm_campaign=apps-referral-program&utm_content=FEAGC6Z"
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="sponsored noopener noreferrer"
                 className="text-notary-gold hover:underline"
               >
                 Google Workspace
@@ -195,7 +195,7 @@ export default function BusinessEmailForNotariesPage() {
             <a
               href="https://www.dpbolvw.net/click-101584161-12892698"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="sponsored noopener noreferrer"
               className="text-notary-gold hover:underline"
             >
               Namecheap
@@ -217,7 +217,7 @@ export default function BusinessEmailForNotariesPage() {
                 <a
                   href="https://www.dpbolvw.net/click-101584161-12892698"
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="sponsored noopener noreferrer"
                   className="text-notary-gold hover:underline"
                 >
                   Namecheap
@@ -238,7 +238,7 @@ export default function BusinessEmailForNotariesPage() {
                 <a
                   href="https://workspace.google.com/landing/partners/referral/gws2/?utm_source=sign-up&utm_medium=referral&utm_campaign=apps-referral-program&utm_content=FEAGC6Z"
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="sponsored noopener noreferrer"
                   className="text-notary-gold hover:underline"
                 >
                   Google Workspace
@@ -317,7 +317,10 @@ export default function BusinessEmailForNotariesPage() {
           <h2 className="text-3xl font-bold text-notary-navy mt-12 mb-6">Quick Answer</h2>
 
           <p className="text-gray-700 mb-8">
-            If you are just starting, a dedicated Gmail account is enough. If you want the setup that will usually look best to clients and local businesses, buy a simple domain and connect it to Google Workspace.
+            If you are just starting, a dedicated Gmail account is enough. If you want the setup that will usually look best to clients and local businesses, buy a simple domain and connect it to{' '}
+            <a href="https://workspace.google.com/landing/partners/referral/gws2/?utm_source=sign-up&utm_medium=referral&utm_campaign=apps-referral-program&utm_content=FEAGC6Z" target="_blank" rel="sponsored noopener noreferrer" className="text-notary-navy underline">
+              Google Workspace
+            </a>.
           </p>
 
           <ArticleSignupCta source="business-email-article" />

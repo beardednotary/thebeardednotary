@@ -316,9 +316,9 @@ export default function NotaryVsLoanSigningAgentPage() {
           <p className="text-gray-700 mb-8">
             If you decide to move into signings, structured training can shorten the learning curve. Programs like{' '}
             <a
-              href="http://loansigningsystem.com/?afmc=x5"
+              href="https://www.loansigningsystem.com/?afmc=x5"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="sponsored noopener noreferrer"
               className="text-notary-gold hover:underline"
             >
               Loan Signing System

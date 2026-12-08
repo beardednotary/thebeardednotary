@@ -1,25 +1,13 @@
 "use client";
 
 import { useEffect } from "react";
+import { isAffiliateUrl } from "../lib/affiliate";
 
 declare global {
   interface Window {
     gtag?: (...args: unknown[]) => void;
     dataLayer?: unknown[];
   }
-}
-
-const AFFILIATE_PATTERNS = [
-  "amzn.to/",
-  "amazon.com/",
-  "business.amazon.com",
-  "tag=beardednotary-20",
-  "ref=32597",
-  "bit.ly/bearded20",
-] as const;
-
-function isAffiliateUrl(href: string) {
-  return AFFILIATE_PATTERNS.some((pattern) => href.includes(pattern));
 }
 
 export default function AffiliateClickTracker() {

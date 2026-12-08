@@ -55,10 +55,10 @@ export default function BestPortablePrintersForNotaries() {
           <div className="bg-blue-50 border-2 border-blue-500 p-8 mb-8 rounded">
             <h2 className="text-2xl font-bold text-notary-navy mb-4">Quick Answer: Best Portable Printers</h2>
             <div className="space-y-3 text-gray-700">
-              <p><strong>Best Overall:</strong> <a href="https://www.amazon.com/dp/B01HGD8R5S?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=beardednotary-20&linkId=B01HGD8R5S_1784100100383" target="_blank" rel="noopener noreferrer" className="text-notary-navy underline">HP OfficeJet 250</a></p>
-              <p><strong>Best Value:</strong> <a href="https://www.amazon.com/dp/B0F1Z1VLV6?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=beardednotary-20&linkId=B0F1Z1VLV6_1784100159835" target="_blank" rel="noopener noreferrer" className="text-notary-navy underline">Canon PIXMA TR160</a></p>
-              <p><strong>Best Lightweight Option:</strong> Epson WorkForce WF-110</p>
-              <p><strong>Best Specialty Pick:</strong> Brother PocketJet PJ-883</p>
+              <p><strong>Best Overall:</strong> <a href="https://www.amazon.com/dp/B01HGD8R5S?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=beardednotary-20&linkId=B01HGD8R5S_1784100100383" target="_blank" rel="sponsored noopener noreferrer" className="text-notary-navy underline">HP OfficeJet 250</a></p>
+              <p><strong>Best Value:</strong> <a href="https://www.amazon.com/dp/B0F1Z1VLV6?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=beardednotary-20&linkId=B0F1Z1VLV6_1784100159835" target="_blank" rel="sponsored noopener noreferrer" className="text-notary-navy underline">Canon PIXMA TR160</a></p>
+              <p><strong>Best Lightweight Option:</strong> <a href="https://www.amazon.com/dp/B07X6WFH4B?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=beardednotary-20&linkId=B07X6WFH4B_1784100223752" target="_blank" rel="sponsored noopener noreferrer" className="text-notary-navy underline">Epson WorkForce WF-110</a></p>
+              <p><strong>Best Specialty Pick:</strong> <a href="https://amzn.to/44xgDtH" target="_blank" rel="sponsored noopener noreferrer" className="text-notary-navy underline">Brother PocketJet PJ-883</a></p>
             </div>
           </div>
 
@@ -83,7 +83,7 @@ export default function BestPortablePrintersForNotaries() {
                 <a
                   href="https://www.amazon.com/dp/B01HGD8R5S?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=beardednotary-20&linkId=B01HGD8R5S_1784100100383"
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="sponsored noopener noreferrer"
                   className="inline-block bg-notary-navy px-5 py-3 font-semibold text-white transition hover:bg-opacity-90"
                 >
                   Check price on Amazon
@@ -255,7 +255,7 @@ export default function BestPortablePrintersForNotaries() {
             <a
               href="https://www.amazon.com/dp/B01HGD8R5S?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=beardednotary-20&linkId=B01HGD8R5S_1784100100383"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="sponsored noopener noreferrer"
               className="inline-block mt-6 bg-notary-gold px-6 py-3 font-bold hover:bg-opacity-90 transition"
               style={{ color: '#1a2332' }}
             >
@@ -277,7 +277,7 @@ export default function BestPortablePrintersForNotaries() {
               <a
                 href="https://www.amazon.com/dp/B0F1Z1VLV6?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=beardednotary-20&linkId=B0F1Z1VLV6_1784100159835"
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="sponsored noopener noreferrer"
                 className="inline-block bg-notary-navy text-white px-6 py-3 font-bold transition-opacity hover:opacity-90 rounded"
               >
                 View on Amazon
@@ -299,7 +299,7 @@ export default function BestPortablePrintersForNotaries() {
               <a
                 href="https://www.amazon.com/dp/B07X6WFH4B?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=beardednotary-20&linkId=B07X6WFH4B_1784100223752"
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="sponsored noopener noreferrer"
                 className="inline-block bg-notary-navy text-white px-6 py-3 font-bold transition-opacity hover:opacity-90 rounded"
               >
                 View on Amazon
@@ -321,7 +321,7 @@ export default function BestPortablePrintersForNotaries() {
               <a
                 href="https://amzn.to/44xgDtH"
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="sponsored noopener noreferrer"
                 className="inline-block bg-notary-navy text-white px-6 py-3 font-bold transition-opacity hover:opacity-90 rounded"
               >
                 View on Amazon

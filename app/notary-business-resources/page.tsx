@@ -177,7 +177,7 @@ export default function NotaryBusinessResources() {
           
           <div className="bg-gray-50 border-l-4 border-notary-gold p-6 mb-8">
             <h3 className="text-xl font-bold text-notary-navy mb-3">
-              <a href="http://loansigningsystem.com/?afmc=x5" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">
+              <a href="https://www.loansigningsystem.com/?afmc=x5" target="_blank" rel="sponsored noopener noreferrer" className="text-notary-gold hover:underline">
                 Loan Signing System
               </a>
             </h3>
@@ -334,7 +334,7 @@ export default function NotaryBusinessResources() {
           <h3 className="text-xl font-semibold text-notary-navy mt-8 mb-3">Remote Online Notarization (RON)</h3>
           <div className="bg-gray-50 border-l-4 border-notary-gold p-6 mb-8">
             <h4 className="font-bold text-notary-navy mb-2">
-              <a href="https://app.proof.com/referral?campaign=8951a19d-9b9e-4f23-9626-b67834ef7d5c" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">
+              <a href="https://app.proof.com/referral?campaign=8951a19d-9b9e-4f23-9626-b67834ef7d5c" target="_blank" rel="sponsored noopener noreferrer" className="text-notary-gold hover:underline">
                 Notarize (by Proof)
               </a>
             </h4>
@@ -398,7 +398,7 @@ export default function NotaryBusinessResources() {
             </div>
             <div className="bg-gray-50 border-l-4 border-notary-gold p-6">
               <h4 className="font-bold text-notary-navy mb-2">
-                <a href="https://quickbooks.intuit.com/partners/affiliates?cid=par_pim_q1MBRgiFjo71" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">
+                <a href="https://quickbooks.intuit.com/partners/affiliates?cid=par_pim_q1MBRgiFjo71" target="_blank" rel="sponsored noopener noreferrer" className="text-notary-gold hover:underline">
                   QuickBooks
                 </a>
               </h4>

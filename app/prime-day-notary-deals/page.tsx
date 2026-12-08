@@ -15,6 +15,7 @@ import {
   PRIME_MEMBERS_ONLY,
   PRIME_SIGNUP_URL,
 } from '../../lib/primeDay';
+import { affiliateRel } from '../../lib/affiliate';
 
 // Page copy follows the event config in lib/primeDay.ts; the URL stays the same across events.
 const PAGE_TITLE = `${PRIME_EVENT_SHORT_NAME} for Notaries: What to Buy and What to Skip`;
@@ -167,7 +168,7 @@ function DealCard({ pick, cta }: { pick: DealPick; cta: string }) {
         <a
           href={pick.href}
           target="_blank"
-          rel="noopener noreferrer"
+          rel={affiliateRel(pick.href)}
           className="inline-block bg-notary-navy px-5 py-3 font-semibold text-white transition hover:bg-opacity-90"
         >
           {cta}
@@ -278,7 +279,7 @@ export default function PrimeDayNotaryDeals() {
               <strong>Your notary stamp or seal.</strong> Many states require stamps to come from an authorized manufacturer
               and to match your commission exactly. A cheap marketplace stamp can get your documents rejected. Order from a
               specialist like{' '}
-              <a href="https://notary.net/?ref=32597" target="_blank" rel="noopener noreferrer" className="font-semibold text-notary-navy underline">
+              <a href="https://notary.net/?ref=32597" target="_blank" rel="sponsored noopener noreferrer" className="font-semibold text-notary-navy underline">
                 Notary.net
               </a>{' '}
               instead.
@@ -324,7 +325,7 @@ export default function PrimeDayNotaryDeals() {
           <a
             href={PRIME_SIGNUP_URL}
             target="_blank"
-            rel="noopener noreferrer"
+            rel={affiliateRel(PRIME_SIGNUP_URL)}
             className="inline-block bg-notary-gold px-6 py-3 font-bold transition-opacity hover:opacity-90"
             style={{ color: '#1a2332' }}
           >

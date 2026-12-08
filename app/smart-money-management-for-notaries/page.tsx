@@ -455,7 +455,7 @@ export default function NotaryFinancialGuide() {
             <a 
               href="https://business.amazon.com/"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="sponsored noopener noreferrer"
               className="inline-block bg-notary-navy text-white px-8 py-4 font-bold text-lg hover:bg-opacity-90 transition border-2 border-notary-gold"
             >
               Set Up Your Amazon Business Account (Free)
@@ -521,7 +521,7 @@ export default function NotaryFinancialGuide() {
                 <a
                   href="https://quickbooks.intuit.com/partners/affiliates?cid=par_pim_q1MBRgiFjo71"
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="sponsored noopener noreferrer"
                   className="inline-block bg-notary-navy text-white px-6 py-3 font-bold hover:bg-opacity-90 transition"
                 >
                   Get 50% Off Your First 3 Months
@@ -778,7 +778,7 @@ export default function NotaryFinancialGuide() {
               </ul>
             </li>
             <li>
-              <strong>Through <a href="https://quickbooks.intuit.com/partners/affiliates?cid=par_pim_q1MBRgiFjo71" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">QuickBooks Self-Employed</a></strong>
+              <strong>Through <a href="https://quickbooks.intuit.com/partners/affiliates?cid=par_pim_q1MBRgiFjo71" target="_blank" rel="sponsored noopener noreferrer" className="text-notary-gold hover:underline">QuickBooks Self-Employed</a></strong>
               <ul className="list-disc pl-6 mt-2 space-y-1">
                 <li>Calculates quarterly taxes automatically</li>
                 <li>One-click payment to IRS</li>

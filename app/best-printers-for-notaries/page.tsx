@@ -79,11 +79,11 @@ export default function BestPrintersForNotaries() {
           <div className="bg-blue-50 border-2 border-blue-500 p-8 mb-8 rounded">
             <h2 className="text-2xl font-bold text-notary-navy mb-4">Quick Answer: Best Printers for Notaries</h2>
             <div className="space-y-3 text-gray-700">
-              <p><strong>Best Overall:</strong> Brother HL-L5210DWT (~$480) - Proven dual-tray workhorse</p>
-              <p><strong>Best Budget:</strong> Brother HL-L2480DW (~$250) - Single tray, manual paper switching</p>
-              <p><strong>Best Portable:</strong> HP OfficeJet 250 (~$300) - Prints anywhere, includes battery</p>
-              <p><strong>Best Premium:</strong> Brother HL-L6310DW (~$470) - 52 ppm, enterprise security</p>
-              <p><strong>Best All-in-One:</strong> Brother MFC-L2900DW (~$330) - Print, scan, copy, fax</p>
+              <p><strong>Best Overall:</strong> <a href="https://amzn.to/48SFGdB" target="_blank" rel="sponsored noopener noreferrer" className="text-notary-navy underline">Brother HL-L5210DWT</a> (~$480) - Proven dual-tray workhorse</p>
+              <p><strong>Best Budget:</strong> <a href="https://www.amazon.com/dp/B0CPL8JTLW?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=beardednotary-20&linkId=B0CPL8JTLW_1783024885486" target="_blank" rel="sponsored noopener noreferrer" className="text-notary-navy underline">Brother HL-L2480DW</a> (~$250) - Single tray, manual paper switching</p>
+              <p><strong>Best Portable:</strong> <a href="https://www.amazon.com/dp/B01HGD8R5S?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=beardednotary-20&linkId=B01HGD8R5S_1783024859980" target="_blank" rel="sponsored noopener noreferrer" className="text-notary-navy underline">HP OfficeJet 250</a> (~$300) - Prints anywhere, includes battery</p>
+              <p><strong>Best Premium:</strong> <a href="https://www.amazon.com/dp/B0CKWNDCN1?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=beardednotary-20&linkId=B0CKWNDCN1_1783024885490" target="_blank" rel="sponsored noopener noreferrer" className="text-notary-navy underline">Brother HL-L6310DW</a> (~$470) - 52 ppm, enterprise security</p>
+              <p><strong>Best All-in-One:</strong> <a href="https://amzn.to/3U4qgy1" target="_blank" rel="sponsored noopener noreferrer" className="text-notary-navy underline">Brother MFC-L2900DW</a> (~$330) - Print, scan, copy, fax</p>
             </div>
           </div>
 
@@ -109,7 +109,7 @@ export default function BestPrintersForNotaries() {
                 <a
                   href="https://amzn.to/48SFGdB"
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="sponsored noopener noreferrer"
                   className="inline-block bg-notary-navy px-5 py-3 font-semibold text-white transition hover:bg-opacity-90"
                 >
                   Check price on Amazon
@@ -467,7 +467,7 @@ export default function BestPrintersForNotaries() {
             <a 
               href="https://amzn.to/48SFGdB"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="sponsored noopener noreferrer"
               className="inline-block bg-notary-gold px-8 py-4 font-bold text-lg transition-opacity hover:opacity-90 rounded"
               style={{ color: '#1a2332' }}
             >
@@ -508,7 +508,7 @@ export default function BestPrintersForNotaries() {
               <a
                 href="https://www.amazon.com/dp/B0CGCBZD8B?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=beardednotary-20&linkId=B0CGCBZD8B_1783024885492"
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="sponsored noopener noreferrer"
                 className="inline-block bg-notary-navy text-white px-6 py-3 font-bold transition-opacity hover:opacity-90 rounded"
               >
                 View on Amazon
@@ -557,7 +557,7 @@ export default function BestPrintersForNotaries() {
               <a 
                 href="https://www.amazon.com/dp/B0CKWNDCN1?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=beardednotary-20&linkId=B0CKWNDCN1_1783024885490"
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="sponsored noopener noreferrer"
                 className="inline-block bg-notary-navy text-white px-6 py-3 font-bold transition-opacity hover:opacity-90 rounded"
               >
                 View on Amazon
@@ -594,7 +594,7 @@ export default function BestPrintersForNotaries() {
               <a 
                 href="https://www.amazon.com/dp/B0CPL8JTLW?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=beardednotary-20&linkId=B0CPL8JTLW_1783024885486"
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="sponsored noopener noreferrer"
                 className="inline-block bg-notary-navy text-white px-6 py-3 font-bold transition-opacity hover:opacity-90 rounded"
               >
                 View on Amazon
@@ -641,7 +641,7 @@ export default function BestPrintersForNotaries() {
               <a 
                 href="https://www.amazon.com/dp/B01HGD8R5S?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=beardednotary-20&linkId=B01HGD8R5S_1783024859980"
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="sponsored noopener noreferrer"
                 className="inline-block bg-notary-navy text-white px-6 py-3 font-bold transition-opacity hover:opacity-90 rounded"
               >
                 View on Amazon
@@ -672,7 +672,7 @@ export default function BestPrintersForNotaries() {
                 <a
                   href="https://amzn.to/4xRdsJW"
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="sponsored noopener noreferrer"
                   className="inline-block bg-notary-navy text-white px-6 py-2 font-semibold transition-opacity hover:opacity-90 rounded text-sm"
                 >
                   View on Amazon
@@ -695,7 +695,7 @@ export default function BestPrintersForNotaries() {
                 <a
                   href="https://amzn.to/4qtdNjp"
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="sponsored noopener noreferrer"
                   className="inline-block bg-notary-navy text-white px-6 py-2 font-semibold transition-opacity hover:opacity-90 rounded text-sm"
                 >
                   View on Amazon
@@ -739,7 +739,7 @@ export default function BestPrintersForNotaries() {
               <a
                 href="https://amzn.to/3U4qgy1"
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="sponsored noopener noreferrer"
                 className="inline-block bg-notary-navy text-white px-6 py-3 font-bold transition-opacity hover:opacity-90 rounded"
               >
                 View on Amazon

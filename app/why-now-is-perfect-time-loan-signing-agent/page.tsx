@@ -245,9 +245,9 @@ export default function PerfectTimeLoanSigningAgent() {
             <h3 className="text-xl font-bold text-notary-navy mb-4">One training option to research</h3>
             <p className="text-gray-700 mb-4">
               <a
-                href="http://loansigningsystem.com/?afmc=x5"
+                href="https://www.loansigningsystem.com/?afmc=x5"
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="sponsored noopener noreferrer"
                 className="text-notary-gold hover:underline font-semibold"
               >
                 Loan Signing System
@@ -262,9 +262,9 @@ export default function PerfectTimeLoanSigningAgent() {
               clearer.
             </p>
             <a
-              href="http://loansigningsystem.com/?afmc=x5"
+              href="https://www.loansigningsystem.com/?afmc=x5"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="sponsored noopener noreferrer"
               className="inline-block bg-notary-navy text-white px-8 py-4 font-bold text-lg hover:bg-opacity-90 transition"
             >
               Check Out Loan Signing System
@@ -304,9 +304,9 @@ export default function PerfectTimeLoanSigningAgent() {
               work and you are willing to support it properly, 2026 is still a very workable time to move in that direction.
             </p>
             <a
-              href="http://loansigningsystem.com/?afmc=x5"
+              href="https://www.loansigningsystem.com/?afmc=x5"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="sponsored noopener noreferrer"
               className="inline-block bg-white text-notary-navy px-10 py-4 font-bold text-xl hover:bg-gray-100 transition shadow-lg border-2 border-notary-gold"
             >
               Explore Loan Signing Training

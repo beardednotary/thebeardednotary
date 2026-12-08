@@ -129,7 +129,7 @@ export default function NotaryEOInsurance() {
             <a
               href="https://www.anrdoezrs.net/click-101584161-13832188"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="sponsored noopener noreferrer"
               className="inline-block bg-notary-navy px-6 py-3 font-semibold text-white transition hover:bg-opacity-90"
             >
               Get a Hiscox Quote

@@ -468,9 +468,9 @@ export default function NotaryPricingGuide() {
               <li>- How to build a steadier loan signing workflow</li>
             </ul>
             <a 
-              href="http://loansigningsystem.com/?afmc=x5"
+              href="https://www.loansigningsystem.com/?afmc=x5"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="sponsored noopener noreferrer"
               className="inline-block bg-white text-notary-navy px-8 py-4 font-bold text-lg hover:bg-gray-100 transition shadow-lg border-2 border-notary-gold"
             >
               See Loan Signing System
@@ -781,7 +781,7 @@ export default function NotaryPricingGuide() {
           </p>
 
           <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-8">
-            <li>Use <a href="https://quickbooks.intuit.com/partners/affiliates?cid=par_pim_q1MBRgiFjo71" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline font-semibold">QuickBooks Self-Employed</a> or <strong>Wave</strong> (free) for invoicing</li>
+            <li>Use <a href="https://quickbooks.intuit.com/partners/affiliates?cid=par_pim_q1MBRgiFjo71" target="_blank" rel="sponsored noopener noreferrer" className="text-notary-gold hover:underline font-semibold">QuickBooks Self-Employed</a> or <strong>Wave</strong> (free) for invoicing</li>
             <li>Track mileage with <strong>MileIQ</strong> or <strong>Everlance</strong> (see our <Link href="/mileage-tracking-for-notaries" className="text-notary-gold hover:underline">mileage deduction guide</Link>)</li>
             <li>Log every signing in a spreadsheet: date, client, service, fee, payment method</li>
             <li>Calculate your <strong>hourly rate</strong> monthly (total income ÷ total hours worked)</li>

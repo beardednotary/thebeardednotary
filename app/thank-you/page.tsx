@@ -179,9 +179,9 @@ export default function ThankYouPage() {
                 better-known training programs if you want to move into that work.
               </p>
               <a
-                href="http://loansigningsystem.com/?afmc=x5"
+                href="https://www.loansigningsystem.com/?afmc=x5"
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="sponsored noopener noreferrer"
                 className="inline-block bg-notary-gold px-5 py-3 font-bold text-notary-navy transition hover:bg-[#c79f1f]"
               >
                 See Loan Signing System

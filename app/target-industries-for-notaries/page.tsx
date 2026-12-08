@@ -101,7 +101,7 @@ export default function TargetIndustriesNotaries() {
                 <li>Email: "I'm a certified LSA covering [your area], available for closings"</li>
               </ul>
               <p className="text-gray-700 mt-3 italic">
-                <strong>Pro tip:</strong> This is one of the most specialized notary niches, so proper <a href="http://loansigningsystem.com/?afmc=x5" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">training</a> can make a big difference.
+                <strong>Pro tip:</strong> This is one of the most specialized notary niches, so proper <a href="https://www.loansigningsystem.com/?afmc=x5" target="_blank" rel="sponsored noopener noreferrer" className="text-notary-gold hover:underline">training</a> can make a big difference.
               </p>
             </div>
           </div>
@@ -356,9 +356,9 @@ export default function TargetIndustriesNotaries() {
               <li>How to avoid common mistakes</li>
             </ul>
             <a
-              href="http://loansigningsystem.com/?afmc=x5"
+              href="https://www.loansigningsystem.com/?afmc=x5"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="sponsored noopener noreferrer"
               className="inline-block bg-white text-notary-navy px-8 py-4 font-bold text-lg hover:bg-gray-100 transition shadow-lg border-2 border-notary-gold"
             >
               See Loan Signing System

@@ -382,9 +382,9 @@ export default function FreeMarketingSitesNotaries() {
               <strong>Loan Signing System</strong> teaches you everything from finding your first signing to handling loan signing work with more confidence. Graduates report landing signings within weeks of certification.
             </p>
             <a 
-              href="http://loansigningsystem.com/?afmc=x5"
+              href="https://www.loansigningsystem.com/?afmc=x5"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="sponsored noopener noreferrer"
               className="inline-block bg-notary-navy text-white px-8 py-4 font-bold text-lg hover:bg-opacity-90 transition shadow-lg"
             >
               See Loan Signing System

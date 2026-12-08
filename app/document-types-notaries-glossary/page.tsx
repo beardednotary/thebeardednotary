@@ -417,9 +417,9 @@ export default function DocumentTypesNotariesGlossary() {
               If you want more guided practice before taking these appointments, structured training can help.
             </p>
             <a 
-              href="http://loansigningsystem.com/?afmc=x5"
+              href="https://www.loansigningsystem.com/?afmc=x5"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="sponsored noopener noreferrer"
               className="inline-block bg-notary-navy text-white px-8 py-4 font-bold text-lg hover:bg-opacity-90 transition shadow-lg"
             >
               See Loan Signing System

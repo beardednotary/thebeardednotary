@@ -5,6 +5,7 @@ import ArticleHeader from '../../components/ArticleHeader';
 import AuthorByline from '../../components/AuthorByline';
 import JsonLd from '../../components/JsonLd';
 import { buildBreadcrumbSchema, buildCollectionPageSchema, buildItemListSchema, getAbsoluteUrl } from '../../lib/schema';
+import { affiliateRel } from '../../lib/affiliate';
 
 export const metadata: Metadata = {
   title: 'Best Notary Books and Loan Signing Books (2026) | The Bearded Notary',
@@ -149,7 +150,7 @@ export default function EssentialNotaryBooks() {
               <a
                 href={book.href}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel={affiliateRel(book.href)}
                 className="inline-block bg-notary-navy text-white px-6 py-3 font-semibold hover:bg-opacity-90 transition"
               >
                 View on Amazon

@@ -6,6 +6,7 @@ import AuthorByline from '../../components/AuthorByline';
 import PrimeDayCallout from '../../components/PrimeDayCallout';
 import JsonLd from '../../components/JsonLd';
 import { buildBreadcrumbSchema, buildCollectionPageSchema, buildItemListSchema, getAbsoluteUrl } from '../../lib/schema';
+import { affiliateRel } from '../../lib/affiliate';
 
 type SupportingLink = {
   href: string;
@@ -562,7 +563,7 @@ export default function MobileNotarySupplies() {
                             <a
                               href={option.href}
                               target="_blank"
-                              rel="noopener noreferrer"
+                              rel={affiliateRel(option.href)}
                               className="inline-block bg-notary-navy px-4 py-2 text-sm font-semibold text-white transition hover:bg-opacity-90"
                             >
                               {option.cta}
@@ -574,7 +575,7 @@ export default function MobileNotarySupplies() {
                       <a
                         href={pick.href}
                         target="_blank"
-                        rel="noopener noreferrer"
+                        rel={affiliateRel(pick.href)}
                         className="inline-block bg-notary-navy px-5 py-3 font-semibold text-white transition hover:bg-opacity-90"
                       >
                         {pick.cta}

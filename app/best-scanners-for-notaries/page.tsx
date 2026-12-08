@@ -81,10 +81,10 @@ export default function BestScannersForNotaries() {
           <div className="bg-blue-50 border-2 border-blue-500 p-8 mb-8 rounded">
             <h2 className="text-2xl font-bold text-notary-navy mb-4">Quick Answer: Best Scanners for Notaries</h2>
             <div className="space-y-3 text-gray-700">
-              <p><strong>Best Overall Portable:</strong> <a href="https://amzn.to/3TzOoYS" target="_blank" rel="noopener noreferrer" className="text-notary-navy underline">Epson WorkForce ES-300W</a></p>
-              <p><strong>Best Budget Portable:</strong> <a href="https://www.amazon.com/dp/B083R36CY4?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=beardednotary-20&linkId=B083R36CY4_1784098041631" target="_blank" rel="noopener noreferrer" className="text-notary-navy underline">Brother DS-640</a></p>
-              <p><strong>Best Ultra-Portable:</strong> <a href="https://amzn.to/4f3rdPe" target="_blank" rel="noopener noreferrer" className="text-notary-navy underline">Epson ES-50</a></p>
-              <p><strong>Best Office Upgrade:</strong> <a href="https://www.amazon.com/dp/B0F9B1H5VN?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=beardednotary-20&linkId=B0F9B1H5VN_1784098222762" target="_blank" rel="noopener noreferrer" className="text-notary-navy underline">Fujitsu ScanSnap iX1600</a></p>
+              <p><strong>Best Overall Portable:</strong> <a href="https://amzn.to/3TzOoYS" target="_blank" rel="sponsored noopener noreferrer" className="text-notary-navy underline">Epson WorkForce ES-300W</a></p>
+              <p><strong>Best Budget Portable:</strong> <a href="https://www.amazon.com/dp/B083R36CY4?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=beardednotary-20&linkId=B083R36CY4_1784098041631" target="_blank" rel="sponsored noopener noreferrer" className="text-notary-navy underline">Brother DS-640</a></p>
+              <p><strong>Best Ultra-Portable:</strong> <a href="https://amzn.to/4f3rdPe" target="_blank" rel="sponsored noopener noreferrer" className="text-notary-navy underline">Epson ES-50</a></p>
+              <p><strong>Best Office Upgrade:</strong> <a href="https://www.amazon.com/dp/B0F9B1H5VN?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=beardednotary-20&linkId=B0F9B1H5VN_1784098222762" target="_blank" rel="sponsored noopener noreferrer" className="text-notary-navy underline">Fujitsu ScanSnap iX1600</a></p>
             </div>
           </div>
 
@@ -109,7 +109,7 @@ export default function BestScannersForNotaries() {
                 <a
                   href="https://amzn.to/3TzOoYS"
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="sponsored noopener noreferrer"
                   className="inline-block bg-notary-navy px-5 py-3 font-semibold text-white transition hover:bg-opacity-90"
                 >
                   Check price on Amazon
@@ -327,7 +327,7 @@ export default function BestScannersForNotaries() {
             <a
               href="https://amzn.to/3TzOoYS"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="sponsored noopener noreferrer"
               className="inline-block mt-6 bg-notary-gold px-6 py-3 font-bold hover:bg-opacity-90 transition"
               style={{ color: '#1a2332' }}
             >
@@ -350,7 +350,7 @@ export default function BestScannersForNotaries() {
               <a
                 href="https://www.amazon.com/dp/B083R36CY4?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=beardednotary-20&linkId=B083R36CY4_1784098041631"
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="sponsored noopener noreferrer"
                 className="inline-block bg-notary-navy text-white px-6 py-3 font-bold transition-opacity hover:opacity-90 rounded"
               >
                 View on Amazon
@@ -372,7 +372,7 @@ export default function BestScannersForNotaries() {
               <a
                 href="https://amzn.to/4f3rdPe"
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="sponsored noopener noreferrer"
                 className="inline-block bg-notary-navy text-white px-6 py-3 font-bold transition-opacity hover:opacity-90 rounded"
               >
                 View on Amazon
@@ -395,7 +395,7 @@ export default function BestScannersForNotaries() {
               <a
                 href="https://www.amazon.com/dp/B0F9B1H5VN?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=beardednotary-20&linkId=B0F9B1H5VN_1784098222762"
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="sponsored noopener noreferrer"
                 className="inline-block bg-notary-navy text-white px-6 py-3 font-bold transition-opacity hover:opacity-90 rounded"
               >
                 View on Amazon
@@ -426,7 +426,7 @@ export default function BestScannersForNotaries() {
                 <a
                   href="https://www.amazon.com/dp/B08P3Z4M6Q?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=beardednotary-20&linkId=B08P3Z4M6Q_1784098901467"
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="sponsored noopener noreferrer"
                   className="inline-block bg-notary-navy text-white px-6 py-3 font-bold transition-opacity hover:opacity-90 rounded"
                 >
                   View on Amazon
@@ -449,7 +449,7 @@ export default function BestScannersForNotaries() {
                 <a
                   href="https://www.amazon.com/dp/B08P3ZT5WH?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=beardednotary-20&linkId=B08P3ZT5WH_1784098901466"
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="sponsored noopener noreferrer"
                   className="inline-block bg-notary-navy text-white px-6 py-3 font-bold transition-opacity hover:opacity-90 rounded"
                 >
                   View on Amazon
@@ -481,42 +481,42 @@ export default function BestScannersForNotaries() {
                   <tr className="bg-gray-50">
                     <td className="border border-gray-300 p-3">The best mobile all-around scanner</td>
                     <td className="border border-gray-300 p-3">
-                      <a href="https://amzn.to/3TzOoYS" target="_blank" rel="noopener noreferrer" className="text-notary-navy underline">Epson ES-300W</a>
+                      <a href="https://amzn.to/3TzOoYS" target="_blank" rel="sponsored noopener noreferrer" className="text-notary-navy underline">Epson ES-300W</a>
                     </td>
                     <td className="border border-gray-300 p-3">Portable, duplex, and practical for regular scan-backs.</td>
                   </tr>
                   <tr>
                     <td className="border border-gray-300 p-3">The lowest-cost bag-friendly option</td>
                     <td className="border border-gray-300 p-3">
-                      <a href="https://www.amazon.com/dp/B083R36CY4?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=beardednotary-20&linkId=B083R36CY4_1784098041631" target="_blank" rel="noopener noreferrer" className="text-notary-navy underline">Brother DS-640</a>
+                      <a href="https://www.amazon.com/dp/B083R36CY4?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=beardednotary-20&linkId=B083R36CY4_1784098041631" target="_blank" rel="sponsored noopener noreferrer" className="text-notary-navy underline">Brother DS-640</a>
                     </td>
                     <td className="border border-gray-300 p-3">Good starter choice if your volume is still light.</td>
                   </tr>
                   <tr className="bg-gray-50">
                     <td className="border border-gray-300 p-3">A compact backup scanner</td>
                     <td className="border border-gray-300 p-3">
-                      <a href="https://amzn.to/4f3rdPe" target="_blank" rel="noopener noreferrer" className="text-notary-navy underline">Epson ES-50</a>
+                      <a href="https://amzn.to/4f3rdPe" target="_blank" rel="sponsored noopener noreferrer" className="text-notary-navy underline">Epson ES-50</a>
                     </td>
                     <td className="border border-gray-300 p-3">Tiny and easy to carry, but not ideal for heavy batches.</td>
                   </tr>
                   <tr>
                     <td className="border border-gray-300 p-3">A strong home-office upgrade</td>
                     <td className="border border-gray-300 p-3">
-                      <a href="https://www.amazon.com/dp/B08P3Z4M6Q?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=beardednotary-20&linkId=B08P3Z4M6Q_1784098901467" target="_blank" rel="noopener noreferrer" className="text-notary-navy underline">Epson ES-500W II</a>
+                      <a href="https://www.amazon.com/dp/B08P3Z4M6Q?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=beardednotary-20&linkId=B08P3Z4M6Q_1784098901467" target="_blank" rel="sponsored noopener noreferrer" className="text-notary-navy underline">Epson ES-500W II</a>
                     </td>
                     <td className="border border-gray-300 p-3">Better fit for desk-based scan-backs and heavier volume.</td>
                   </tr>
                   <tr className="bg-gray-50">
                     <td className="border border-gray-300 p-3">A premium office workflow</td>
                     <td className="border border-gray-300 p-3">
-                      <a href="https://www.amazon.com/dp/B08P3ZT5WH?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=beardednotary-20&linkId=B08P3ZT5WH_1784098901466" target="_blank" rel="noopener noreferrer" className="text-notary-navy underline">Epson ES-580W</a>
+                      <a href="https://www.amazon.com/dp/B08P3ZT5WH?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=beardednotary-20&linkId=B08P3ZT5WH_1784098901466" target="_blank" rel="sponsored noopener noreferrer" className="text-notary-navy underline">Epson ES-580W</a>
                     </td>
                     <td className="border border-gray-300 p-3">Best convenience-focused upsell for full-time notaries.</td>
                   </tr>
                   <tr>
                     <td className="border border-gray-300 p-3">The nicest overall office experience</td>
                     <td className="border border-gray-300 p-3">
-                      <a href="https://www.amazon.com/dp/B0F9B1H5VN?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=beardednotary-20&linkId=B0F9B1H5VN_1784098222762" target="_blank" rel="noopener noreferrer" className="text-notary-navy underline">ScanSnap iX1600</a>
+                      <a href="https://www.amazon.com/dp/B0F9B1H5VN?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=beardednotary-20&linkId=B0F9B1H5VN_1784098222762" target="_blank" rel="sponsored noopener noreferrer" className="text-notary-navy underline">ScanSnap iX1600</a>
                     </td>
                     <td className="border border-gray-300 p-3">Great software and comfort if portability matters less.</td>
                   </tr>
