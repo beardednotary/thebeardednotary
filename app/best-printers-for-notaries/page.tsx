@@ -8,14 +8,14 @@ import JsonLd from '../../components/JsonLd';
 import { buildArticleSchema, buildBreadcrumbSchema, buildFaqSchema, getAbsoluteUrl } from '../../lib/schema';
 
 export const metadata: Metadata = {
-  title: 'Best Printer for Notaries & Loan Signing Agents (2026) | The Bearded Notary',
-  description: 'Best printer for notaries in 2026: the Brother HL-L5210DWT dual-tray laser printer, plus budget, portable, and premium picks, cost-per-page comparisons, and real notary reviews.',
+  title: 'Best Printer for Notaries & Signing Agents: Dual-Tray Laser Picks (2026)',
+  description: 'The best dual-tray laser printers for notaries and loan signing agents: letter and legal without swapping paper. Top pick, budget, portable, and high-volume options, plus cost per page.',
   alternates: {
     canonical: '/best-printers-for-notaries',
   },
   openGraph: {
-    title: 'Best Printer for Notaries & Loan Signing Agents (2026)',
-    description: 'Dual-tray laser printers, portable options, cost breakdown, and buying guide for mobile notaries.',
+    title: 'Best Printer for Notaries & Signing Agents: Dual-Tray Laser Picks (2026)',
+    description: 'Dual-tray laser printers for letter and legal loan packages, plus budget, portable, and high-volume picks.',
     images: ['/images/best-printers-notaries-featured.png'],
   },
 };
@@ -27,7 +27,7 @@ export default function BestPrintersForNotaries() {
       'Complete 2026 printer buying guide for notaries. Compare laser vs inkjet, dual-tray vs single, portable options, cost analysis, and specific recommendations with real notary reviews.',
     path: '/best-printers-for-notaries',
     image: '/images/best-printers-notaries-featured.png',
-    dateModified: '2026-07-15',
+    dateModified: '2026-12-08',
   });
   const breadcrumbSchema = buildBreadcrumbSchema([
     { name: 'Home', url: getAbsoluteUrl('/') },
@@ -38,6 +38,11 @@ export default function BestPrintersForNotaries() {
       question: 'What is the best printer for a notary signing agent?',
       answer:
         "The Brother HL-L5210DWT is one of the strongest choices for loan signing agents because it has dual trays for automatic letter and legal switching, strong speed, and a reputation for reliability.",
+    },
+    {
+      question: 'What is the best dual-tray laser printer for notaries?',
+      answer:
+        'The Brother HL-L5210DWT is the dual-tray laser printer most loan signing agents should start with. Load letter paper in the 250-sheet main tray and legal in the 520-sheet second tray, and the printer pulls the right size for each page of the package automatically. If you print several packages a day, the Brother HL-L6210DWT has two 520-sheet trays and a lower cost per page.',
     },
     {
       question: 'Do I need a laser printer for notary work?',
@@ -60,7 +65,7 @@ export default function BestPrintersForNotaries() {
     <div className="min-h-screen bg-white">
       <ArticleHeader
         title="Best Printer for Notaries & Loan Signing Agents: Complete 2026 Buying Guide"
-        eyebrow="Updated July 2026"
+        eyebrow="Updated December 2026"
       />
 
       {/* Article Content */}
@@ -79,11 +84,11 @@ export default function BestPrintersForNotaries() {
           <div className="bg-blue-50 border-2 border-blue-500 p-8 mb-8 rounded">
             <h2 className="text-2xl font-bold text-notary-navy mb-4">Quick Answer: Best Printers for Notaries</h2>
             <div className="space-y-3 text-gray-700">
-              <p><strong>Best Overall:</strong> <a href="https://amzn.to/48SFGdB" target="_blank" rel="sponsored noopener noreferrer" className="text-notary-navy underline">Brother HL-L5210DWT</a> (~$480) - Proven dual-tray workhorse</p>
-              <p><strong>Best Budget:</strong> <a href="https://www.amazon.com/dp/B0CPL8JTLW?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=beardednotary-20&linkId=B0CPL8JTLW_1783024885486" target="_blank" rel="sponsored noopener noreferrer" className="text-notary-navy underline">Brother HL-L2480DW</a> (~$250) - Single tray, manual paper switching</p>
-              <p><strong>Best Portable:</strong> <a href="https://www.amazon.com/dp/B01HGD8R5S?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=beardednotary-20&linkId=B01HGD8R5S_1783024859980" target="_blank" rel="sponsored noopener noreferrer" className="text-notary-navy underline">HP OfficeJet 250</a> (~$300) - Prints anywhere, includes battery</p>
-              <p><strong>Best Premium:</strong> <a href="https://www.amazon.com/dp/B0CKWNDCN1?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=beardednotary-20&linkId=B0CKWNDCN1_1783024885490" target="_blank" rel="sponsored noopener noreferrer" className="text-notary-navy underline">Brother HL-L6310DW</a> (~$470) - 52 ppm, enterprise security</p>
-              <p><strong>Best All-in-One:</strong> <a href="https://amzn.to/3U4qgy1" target="_blank" rel="sponsored noopener noreferrer" className="text-notary-navy underline">Brother MFC-L2900DW</a> (~$330) - Print, scan, copy, fax</p>
+              <p><strong>Best Overall:</strong> <a href="https://amzn.to/48SFGdB" target="_blank" rel="sponsored noopener noreferrer" className="text-notary-navy underline">Brother HL-L5210DWT</a> - Proven dual-tray workhorse</p>
+              <p><strong>Best Budget:</strong> <a href="https://www.amazon.com/dp/B0CPL8JTLW?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=beardednotary-20&linkId=B0CPL8JTLW_1783024885486" target="_blank" rel="sponsored noopener noreferrer" className="text-notary-navy underline">Brother HL-L2480DW</a> - Single tray, manual paper switching</p>
+              <p><strong>Best Portable:</strong> <a href="https://www.amazon.com/dp/B01HGD8R5S?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=beardednotary-20&linkId=B01HGD8R5S_1783024859980" target="_blank" rel="sponsored noopener noreferrer" className="text-notary-navy underline">HP OfficeJet 250</a> - Prints anywhere, includes battery</p>
+              <p><strong>Best Premium:</strong> <a href="https://www.amazon.com/dp/B0CKWNDCN1?ref=t_ac_spc_accepted_tile&linkCode=tr1&tag=beardednotary-20&linkId=B0CKWNDCN1_1783024885490" target="_blank" rel="sponsored noopener noreferrer" className="text-notary-navy underline">Brother HL-L6310DW</a> - 52 ppm, enterprise security</p>
+              <p><strong>Best All-in-One:</strong> <a href="https://amzn.to/3U4qgy1" target="_blank" rel="sponsored noopener noreferrer" className="text-notary-navy underline">Brother MFC-L2900DW</a> - Print, scan, copy, fax</p>
             </div>
           </div>
 
@@ -140,33 +145,34 @@ export default function BestPrintersForNotaries() {
                   <tr className="bg-notary-navy text-white">
                     <th className="border border-gray-300 p-3 text-left">Best For</th>
                     <th className="border border-gray-300 p-3 text-left">Pick</th>
-                    <th className="border border-gray-300 p-3 text-left">Budget</th>
+                    <th className="border border-gray-300 p-3 text-left">Price tier</th>
                   </tr>
                 </thead>
                 <tbody className="text-gray-700">
                   <tr className="bg-white">
                     <td className="border border-gray-300 p-3">Most notaries</td>
                     <td className="border border-gray-300 p-3">Brother HL-L5210DWT</td>
-                    <td className="border border-gray-300 p-3">~$480</td>
+                    <td className="border border-gray-300 p-3">$$$</td>
                   </tr>
                   <tr className="bg-gray-50">
                     <td className="border border-gray-300 p-3">Cheaper starter pick</td>
                     <td className="border border-gray-300 p-3">Brother HL-L2480DW</td>
-                    <td className="border border-gray-300 p-3">~$250</td>
+                    <td className="border border-gray-300 p-3">$$</td>
                   </tr>
                   <tr className="bg-white">
                     <td className="border border-gray-300 p-3">Portable backup</td>
                     <td className="border border-gray-300 p-3">HP OfficeJet 250</td>
-                    <td className="border border-gray-300 p-3">~$300</td>
+                    <td className="border border-gray-300 p-3">$$</td>
                   </tr>
                   <tr className="bg-gray-50">
                     <td className="border border-gray-300 p-3">High-volume upgrade</td>
                     <td className="border border-gray-300 p-3">Brother HL-L6310DW</td>
-                    <td className="border border-gray-300 p-3">~$470</td>
+                    <td className="border border-gray-300 p-3">$$$</td>
                   </tr>
                 </tbody>
               </table>
             </div>
+            <p className="mt-3 text-xs text-gray-600">Price tiers: $ under $200 · $$ $200–400 · $$$ $400–700 · $$$$ $1,000+. Amazon prices change often, so check the current price before you buy.</p>
             <div className="mt-4 flex flex-wrap gap-3 text-sm">
               <a href="#budget-printer" className="border border-gray-300 bg-white px-4 py-2 font-semibold text-notary-navy hover:border-notary-gold">Budget</a>
               <a href="#hl-l5210dwt" className="border border-gray-300 bg-white px-4 py-2 font-semibold text-notary-navy hover:border-notary-gold">Best Overall</a>
@@ -422,7 +428,7 @@ export default function BestPrintersForNotaries() {
                 <p><strong>Connectivity:</strong> Wi-Fi, Ethernet, USB, Wi-Fi Direct</p>
                 <p><strong>Monthly Duty Cycle:</strong> Up to 90,000 pages (5,000/mo recommended)</p>
                 <p><strong>Cost Per Page:</strong> ~$0.023</p>
-                <p><strong>Price:</strong> ~$450-480</p>
+                <p><strong>Price tier:</strong> $$$</p>
               </div>
             </div>
           </div>
@@ -492,7 +498,7 @@ export default function BestPrintersForNotaries() {
               <div>
                 <p><strong>Cost Per Page:</strong> ~$0.018 (lower than the L5210DWT)</p>
                 <p><strong>Monthly Duty Cycle:</strong> Up to 125,000 pages (8,000/mo recommended)</p>
-                <p><strong>Price:</strong> ~$500</p>
+                <p><strong>Price tier:</strong> $$$</p>
               </div>
             </div>
 
@@ -537,7 +543,7 @@ export default function BestPrintersForNotaries() {
               <div>
                 <p><strong>Security:</strong> NFC card reader, triple-layer security</p>
                 <p><strong>Monthly Duty Cycle:</strong> 100,000 pages</p>
-                <p><strong>Price:</strong> ~$450</p>
+                <p><strong>Price tier:</strong> $$$</p>
               </div>
             </div>
 
@@ -578,7 +584,7 @@ export default function BestPrintersForNotaries() {
               <div>
                 <p><strong>Connectivity:</strong> Wi-Fi, USB</p>
                 <p><strong>Monthly Duty Cycle:</strong> 15,000 pages</p>
-                <p><strong>Price:</strong> ~$200-250</p>
+                <p><strong>Price tier:</strong> $$</p>
               </div>
             </div>
 
@@ -625,7 +631,7 @@ export default function BestPrintersForNotaries() {
               <div>
                 <p><strong>Size:</strong> 14.96" × 7.48" × 3.43" (fits in backpack)</p>
                 <p><strong>Weight:</strong> 6.17 lbs</p>
-                <p><strong>Price:</strong> ~$400-450</p>
+                <p><strong>Price tier:</strong> $$</p>
               </div>
             </div>
 
@@ -660,7 +666,7 @@ export default function BestPrintersForNotaries() {
             <div className="bg-gray-50 p-6 rounded">
               <h3 className="text-xl font-bold text-notary-navy mb-3">HP LaserJet Pro 4001n</h3>
               <p className="text-gray-700 mb-3">
-                <strong>Specs:</strong> 42 ppm, 250-sheet tray + 100-sheet multipurpose tray (expandable to 900 sheets with optional tray), ~$250-300
+                <strong>Specs:</strong> 42 ppm, 250-sheet tray + 100-sheet multipurpose tray (expandable to 900 sheets with optional tray), $$ price tier
               </p>
               <p className="text-gray-700 mb-3">
                 Single-tray by default, but you can add a 550-sheet optional tray to make it dual-tray capable. Part of HP's Wolf Pro Security line.
@@ -683,7 +689,7 @@ export default function BestPrintersForNotaries() {
             <div className="bg-gray-50 p-6 rounded">
               <h3 className="text-xl font-bold text-notary-navy mb-3">HP LaserJet Enterprise MFP M632fht</h3>
               <p className="text-gray-700 mb-3">
-                <strong>Specs:</strong> 65 ppm, dual 550-sheet trays, print/scan/copy/fax, 300,000-page duty cycle, ~$2,000+
+                <strong>Specs:</strong> 65 ppm, dual 550-sheet trays, print/scan/copy/fax, 300,000-page duty cycle, $$$$ price tier
               </p>
               <p className="text-gray-700 mb-3">
                 Enterprise-grade all-in-one with scanning and the strongest security features in this guide. Overkill for solo notaries, perfect for signing agencies or offices that need scanning/faxing.
@@ -723,7 +729,7 @@ export default function BestPrintersForNotaries() {
               <div>
                 <p><strong>Scan:</strong> 50-page auto document feeder</p>
                 <p><strong>Duplex:</strong> Automatic</p>
-                <p><strong>Price:</strong> ~$330</p>
+                <p><strong>Price tier:</strong> $$</p>
               </div>
             </div>
 
@@ -759,7 +765,7 @@ export default function BestPrintersForNotaries() {
                   <th className="border border-gray-300 p-2 text-left">Paper Trays</th>
                   <th className="border border-gray-300 p-2 text-left">Capacity</th>
                   <th className="border border-gray-300 p-2 text-left">Best For</th>
-                  <th className="border border-gray-300 p-2 text-left">Price</th>
+                  <th className="border border-gray-300 p-2 text-left">Price tier</th>
                 </tr>
               </thead>
               <tbody className="text-gray-700">
@@ -769,7 +775,7 @@ export default function BestPrintersForNotaries() {
                   <td className="border border-gray-300 p-2">Dual (250+520)</td>
                   <td className="border border-gray-300 p-2">770 sheets</td>
                   <td className="border border-gray-300 p-2">Most loan signing agents</td>
-                  <td className="border border-gray-300 p-2">~$480</td>
+                  <td className="border border-gray-300 p-2">$$$</td>
                 </tr>
                 <tr>
                   <td className="border border-gray-300 p-2 font-semibold">Brother HL-L6210DWT</td>
@@ -777,7 +783,7 @@ export default function BestPrintersForNotaries() {
                   <td className="border border-gray-300 p-2">Dual (520+520)</td>
                   <td className="border border-gray-300 p-2">1,040 sheets</td>
                   <td className="border border-gray-300 p-2">High-volume agents</td>
-                  <td className="border border-gray-300 p-2">~$500</td>
+                  <td className="border border-gray-300 p-2">$$$</td>
                 </tr>
                 <tr className="bg-gray-50">
                   <td className="border border-gray-300 p-2 font-semibold">Brother HL-L6310DW</td>
@@ -785,7 +791,7 @@ export default function BestPrintersForNotaries() {
                   <td className="border border-gray-300 p-2">Single + multipurpose</td>
                   <td className="border border-gray-300 p-2">620 sheets</td>
                   <td className="border border-gray-300 p-2">Signing agencies</td>
-                  <td className="border border-gray-300 p-2">~$470</td>
+                  <td className="border border-gray-300 p-2">$$$</td>
                 </tr>
                 <tr>
                   <td className="border border-gray-300 p-2 font-semibold">Brother HL-L2480DW</td>
@@ -793,7 +799,7 @@ export default function BestPrintersForNotaries() {
                   <td className="border border-gray-300 p-2">Single (250)</td>
                   <td className="border border-gray-300 p-2">250 sheets</td>
                   <td className="border border-gray-300 p-2">Budget/part-time</td>
-                  <td className="border border-gray-300 p-2">~$250</td>
+                  <td className="border border-gray-300 p-2">$$</td>
                 </tr>
                 <tr className="bg-gray-50">
                   <td className="border border-gray-300 p-2 font-semibold">HP OfficeJet 250</td>
@@ -801,7 +807,7 @@ export default function BestPrintersForNotaries() {
                   <td className="border border-gray-300 p-2">50 sheets</td>
                   <td className="border border-gray-300 p-2">50 sheets</td>
                   <td className="border border-gray-300 p-2">Portable/emergency</td>
-                  <td className="border border-gray-300 p-2">~$330</td>
+                  <td className="border border-gray-300 p-2">$$</td>
                 </tr>
                 <tr>
                   <td className="border border-gray-300 p-2 font-semibold">HP LaserJet Pro 4001n</td>
@@ -809,7 +815,7 @@ export default function BestPrintersForNotaries() {
                   <td className="border border-gray-300 p-2">Single (expandable)</td>
                   <td className="border border-gray-300 p-2">350 sheets</td>
                   <td className="border border-gray-300 p-2">HP preference</td>
-                  <td className="border border-gray-300 p-2">~$300</td>
+                  <td className="border border-gray-300 p-2">$$</td>
                 </tr>
                 <tr className="bg-gray-50">
                   <td className="border border-gray-300 p-2 font-semibold">Brother MFC-L2900DW</td>
@@ -817,7 +823,7 @@ export default function BestPrintersForNotaries() {
                   <td className="border border-gray-300 p-2">Single (250)</td>
                   <td className="border border-gray-300 p-2">250 sheets</td>
                   <td className="border border-gray-300 p-2">Need scan/copy/fax</td>
-                  <td className="border border-gray-300 p-2">~$330</td>
+                  <td className="border border-gray-300 p-2">$$</td>
                 </tr>
                 <tr>
                   <td className="border border-gray-300 p-2 font-semibold">HP M632fht</td>
@@ -825,11 +831,12 @@ export default function BestPrintersForNotaries() {
                   <td className="border border-gray-300 p-2">Dual (550+550)</td>
                   <td className="border border-gray-300 p-2">1,200 sheets</td>
                   <td className="border border-gray-300 p-2">Enterprise/agencies</td>
-                  <td className="border border-gray-300 p-2">~$2,000+</td>
+                  <td className="border border-gray-300 p-2">$$$$</td>
                 </tr>
               </tbody>
             </table>
           </div>
+            <p className="mt-3 text-xs text-gray-600">Price tiers: $ under $200 · $$ $200–400 · $$$ $400–700 · $$$$ $1,000+. Amazon prices change often, so check the current price before you buy.</p>
 
           {/* Cost Analysis */}
           <h2 className="text-3xl font-bold text-notary-navy mt-12 mb-6">True Cost of Ownership: Initial Price vs Operating Costs</h2>
@@ -883,6 +890,7 @@ export default function BestPrintersForNotaries() {
                 </tbody>
               </table>
             </div>
+            <p className="text-xs text-gray-600 mb-4">Purchase prices in this example are illustrative. Check current prices before you buy; the cost-per-page difference is what drives the result.</p>
 
             <p className="text-gray-700 mt-4">
               <strong>Key insight:</strong> The laser printer costs more upfront but saves $354 over 2 years. Plus it prints 4x faster, saving you hours of time.
@@ -967,10 +975,10 @@ export default function BestPrintersForNotaries() {
 
               <div className="border-l-4 border-notary-gold pl-6">
                 <p className="font-bold text-notary-navy mb-2">What's your budget?</p>
-                <p className="text-gray-700 mb-2"><strong>Under $250 →</strong> Brother HL-L2480DW (single-tray)</p>
-                <p className="text-gray-700 mb-2"><strong>$400-500 →</strong> Brother HL-L5210DWT (the standard)</p>
-                <p className="text-gray-700 mb-2"><strong>$500-700 →</strong> Brother HL-L6210DWT or HL-L6310DW</p>
-                <p className="text-gray-700"><strong>$1,000+ →</strong> HP M632fht (if you need all-in-one)</p>
+                <p className="text-gray-700 mb-2"><strong>Tightest budget ($$) →</strong> Brother HL-L2480DW (single-tray)</p>
+                <p className="text-gray-700 mb-2"><strong>Standard ($$$) →</strong> Brother HL-L5210DWT (the standard)</p>
+                <p className="text-gray-700 mb-2"><strong>High volume ($$$) →</strong> Brother HL-L6210DWT or HL-L6310DW</p>
+                <p className="text-gray-700"><strong>Enterprise ($$$$) →</strong> HP M632fht (if you need all-in-one)</p>
               </div>
             </div>
           </div>
@@ -1027,7 +1035,14 @@ export default function BestPrintersForNotaries() {
             <div className="bg-gray-50 p-6 rounded">
               <h3 className="text-xl font-bold text-notary-navy mb-3">What is the best printer for a notary signing agent?</h3>
               <p className="text-gray-700">
-                The Brother HL-L5210DWT is the most popular choice among loan signing agents. It has dual trays for automatic letter/legal switching, prints 48 ppm, holds 770 sheets, and costs ~$480. It's reliable, fast, and has excellent notary reviews.
+                The Brother HL-L5210DWT is the most popular choice among loan signing agents. It has dual trays for automatic letter/legal switching, prints 48 ppm, holds 770 sheets. It's reliable, fast, and has excellent notary reviews.
+              </p>
+            </div>
+
+            <div className="bg-gray-50 p-6 rounded">
+              <h3 className="text-xl font-bold text-notary-navy mb-3">What is the best dual-tray laser printer for notaries?</h3>
+              <p className="text-gray-700">
+                The Brother HL-L5210DWT is the dual-tray laser printer most loan signing agents should start with. Load letter paper in the 250-sheet main tray and legal in the 520-sheet second tray, and the printer pulls the right size for each page of the package automatically. If you print several packages a day, the Brother HL-L6210DWT has two 520-sheet trays and a lower cost per page.
               </p>
             </div>
 
@@ -1069,14 +1084,14 @@ export default function BestPrintersForNotaries() {
             <div className="bg-gray-50 p-6 rounded">
               <h3 className="text-xl font-bold text-notary-navy mb-3">What is the best portable printer for mobile notaries?</h3>
               <p className="text-gray-700">
-                The HP OfficeJet 250 (~$300) is the best portable option. It has a built-in rechargeable battery, prints up to 50 pages per charge, weighs 6 lbs, and fits in a backpack. It's an inkjet (not laser), so use it only for emergency on-site printing, not as your primary printer.
+                The HP OfficeJet 250 is the best portable option. It has a built-in rechargeable battery, prints up to 50 pages per charge, weighs 6 lbs, and fits in a backpack. It's an inkjet (not laser), so use it only for emergency on-site printing, not as your primary printer.
               </p>
             </div>
 
             <div className="bg-gray-50 p-6 rounded">
               <h3 className="text-xl font-bold text-notary-navy mb-3">Should I buy an all-in-one printer with scanning?</h3>
               <p className="text-gray-700">
-                Only if you need to scan regularly (scan-backs, copying borrower IDs, etc.). All-in-ones cost more, have more parts that can break, and are slower. If you just need printing, get a print-only model. If you need scanning, the Brother MFC-L2900DW (~$330) is the best budget all-in-one.
+                Only if you need to scan regularly (scan-backs, copying borrower IDs, etc.). All-in-ones cost more, have more parts that can break, and are slower. If you just need printing, get a print-only model. If you need scanning, the Brother MFC-L2900DW is the best budget all-in-one.
               </p>
             </div>
 

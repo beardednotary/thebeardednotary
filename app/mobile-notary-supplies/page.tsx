@@ -45,16 +45,16 @@ type OptionPick = {
 };
 
 export const metadata: Metadata = {
-  title: 'Mobile Notary Supplies Checklist | The Bearded Notary',
+  title: 'Mobile Notary Supplies Checklist & Signing Agent Supply List (2026)',
   description:
-    "A practical buyer's guide to mobile notary supplies, from journals and stamps to scanners, tablets, and dual-tray printers.",
+    "Mobile notary supplies checklist and signing agent supply list: what to put in your mobile notary kit first, from journal and stamp to scanner and dual-tray printer.",
   alternates: {
     canonical: '/mobile-notary-supplies',
   },
   openGraph: {
-    title: 'Mobile Notary Supplies Checklist',
+    title: 'Mobile Notary Supplies Checklist & Signing Agent Supply List (2026)',
     description:
-      "A practical buyer's guide to mobile notary supplies, from journals and stamps to scanners, tablets, and dual-tray printers.",
+      "Mobile notary supplies checklist and signing agent supply list: what to put in your mobile notary kit first, from journal and stamp to scanner and dual-tray printer.",
     images: ['/images/mobile-notary-supplies-featured.png'],
   },
 };
@@ -398,9 +398,9 @@ export default function MobileNotarySupplies() {
     }))
   );
   const collectionSchema = buildCollectionPageSchema({
-    title: 'Mobile Notary Supplies Checklist',
+    title: 'Mobile Notary Supplies Checklist & Signing Agent Supply List (2026)',
     description:
-      "A practical buyer's guide to mobile notary supplies, from journals and stamps to scanners, tablets, and dual-tray printers.",
+      "Mobile notary supplies checklist and signing agent supply list: what to put in your mobile notary kit first, from journal and stamp to scanner and dual-tray printer.",
     path: '/mobile-notary-supplies',
     items: supplyItems,
   });
@@ -416,7 +416,7 @@ export default function MobileNotarySupplies() {
 
   return (
     <div className="min-h-screen bg-white">
-      <ArticleHeader title="Mobile Notary Supplies Checklist" eyebrow="Updated July 2026" />
+      <ArticleHeader title="Mobile Notary Supplies Checklist" eyebrow="Updated December 2026" />
 
       <article className="max-w-5xl mx-auto px-4 py-12">
         <JsonLd data={[collectionSchema, itemListSchema, breadcrumbSchema]} />

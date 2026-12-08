@@ -27,7 +27,7 @@ export default function BestPortablePrintersForNotaries() {
       'The best portable printers for mobile notaries and loan signing agents. Learn which portable printer works best for backup printing, corrections, and true on-the-go use.',
     path: '/best-portable-printers-for-notaries',
     image: '/images/best-printers-notaries-featured.png',
-    dateModified: '2026-07-15',
+    dateModified: '2026-12-08',
   });
   const breadcrumbSchema = buildBreadcrumbSchema([
     { name: 'Home', url: getAbsoluteUrl('/') },
@@ -38,7 +38,7 @@ export default function BestPortablePrintersForNotaries() {
     <div className="min-h-screen bg-white">
       <ArticleHeader
         title="Best Portable Printers for Notaries (2026 Guide)"
-        eyebrow="Updated July 2026"
+        eyebrow="Updated December 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-12">
@@ -114,33 +114,34 @@ export default function BestPortablePrintersForNotaries() {
                   <tr className="bg-notary-navy text-white">
                     <th className="border border-gray-300 p-3 text-left">Best For</th>
                     <th className="border border-gray-300 p-3 text-left">Pick</th>
-                    <th className="border border-gray-300 p-3 text-left">Budget</th>
+                    <th className="border border-gray-300 p-3 text-left">Price tier</th>
                   </tr>
                 </thead>
                 <tbody className="text-gray-700">
                   <tr className="bg-white">
                     <td className="border border-gray-300 p-3">Most notaries</td>
                     <td className="border border-gray-300 p-3">HP OfficeJet 250</td>
-                    <td className="border border-gray-300 p-3">~$300</td>
+                    <td className="border border-gray-300 p-3">$$</td>
                   </tr>
                   <tr className="bg-gray-50">
                     <td className="border border-gray-300 p-3">Lower-cost backup</td>
                     <td className="border border-gray-300 p-3">Canon PIXMA TR160</td>
-                    <td className="border border-gray-300 p-3">~$200-$250</td>
+                    <td className="border border-gray-300 p-3">$$</td>
                   </tr>
                   <tr className="bg-white">
                     <td className="border border-gray-300 p-3">Smaller carry option</td>
                     <td className="border border-gray-300 p-3">Epson WF-110</td>
-                    <td className="border border-gray-300 p-3">~$250-$300</td>
+                    <td className="border border-gray-300 p-3">$$</td>
                   </tr>
                   <tr className="bg-gray-50">
                     <td className="border border-gray-300 p-3">Specialty field use</td>
                     <td className="border border-gray-300 p-3">Brother PocketJet PJ-883</td>
-                    <td className="border border-gray-300 p-3">~$500+</td>
+                    <td className="border border-gray-300 p-3">$$$</td>
                   </tr>
                 </tbody>
               </table>
             </div>
+            <p className="mt-3 text-xs text-gray-600">Price tiers: $ under $200 · $$ $200–400 · $$$ $400–700 · $$$$ $1,000+. Amazon prices change often, so check the current price before you buy.</p>
             <div className="mt-4 flex flex-wrap gap-3 text-sm">
               <a href="#canon-tr160" className="border border-gray-300 bg-white px-4 py-2 font-semibold text-notary-navy hover:border-notary-gold">Value</a>
               <a href="#hp-officejet-250" className="border border-gray-300 bg-white px-4 py-2 font-semibold text-notary-navy hover:border-notary-gold">Best Overall</a>

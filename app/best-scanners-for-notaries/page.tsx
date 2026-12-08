@@ -8,10 +8,10 @@ import JsonLd from '../../components/JsonLd';
 import { buildArticleSchema, buildBreadcrumbSchema, buildFaqSchema, getAbsoluteUrl } from '../../lib/schema';
 
 export const metadata: Metadata = {
-  title: 'Best Scanners for Notaries & Loan Signing Agents 2026 | The Bearded Notary',
-  description: 'Find the best scanner for mobile notary and loan signing work. Compare portable scanners, duplex speed, scan-back workflow, and the best picks for 2026.',
+  title: 'Best Mobile & Portable Scanners for Notaries (2026) | The Bearded Notary',
+  description: 'The best mobile and portable scanners for notaries and loan signing agents: fast duplex scan-backs from the car or home office, plus budget and desk picks.',
   openGraph: {
-    title: 'Best Scanners for Notaries & Loan Signing Agents 2026',
+    title: 'Best Mobile & Portable Scanners for Notaries (2026)',
     description: 'Portable scanner picks, scan-back workflow advice, and the best scanner options for working notaries.',
     images: ['/images/mobile-notary-supplies-featured.png'],
   },
@@ -27,7 +27,7 @@ export default function BestScannersForNotaries() {
       'Find the best scanner for mobile notary and loan signing work. Compare portable scanners, duplex speed, scan-back workflow, and the best picks for 2026.',
     path: '/best-scanners-for-notaries',
     image: '/images/mobile-notary-supplies-featured.png',
-    dateModified: '2026-07-15',
+    dateModified: '2026-12-08',
   });
   const breadcrumbSchema = buildBreadcrumbSchema([
     { name: 'Home', url: getAbsoluteUrl('/') },
@@ -45,6 +45,11 @@ export default function BestScannersForNotaries() {
         'If you handle scan-backs regularly, yes. A scanner helps you send signed pages quickly, catch issues early, and work more professionally.',
     },
     {
+      question: 'What are scan-backs?',
+      answer:
+        'Scan-backs are scans of the signed loan documents that a signing company or title company asks you to send right after the signing, before you ship the originals. They let the lender review the signatures and start funding sooner. You scan the pages they request, usually the whole package or the key signed pages, and upload or email them, often from your car or home within an hour or two of the appointment.',
+    },
+    {
       question: 'Can I use an all-in-one printer instead of a scanner?',
       answer:
         'You can, especially from a home office, but a dedicated portable scanner is usually easier to carry and more convenient for mobile work.',
@@ -60,7 +65,7 @@ export default function BestScannersForNotaries() {
     <div className="min-h-screen bg-white">
       <ArticleHeader
         title="Best Scanners for Notaries & Loan Signing Agents (2026 Guide)"
-        eyebrow="Updated July 2026"
+        eyebrow="Updated December 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-12">
@@ -140,33 +145,34 @@ export default function BestScannersForNotaries() {
                   <tr className="bg-notary-navy text-white">
                     <th className="border border-gray-300 p-3 text-left">Best For</th>
                     <th className="border border-gray-300 p-3 text-left">Pick</th>
-                    <th className="border border-gray-300 p-3 text-left">Budget</th>
+                    <th className="border border-gray-300 p-3 text-left">Price tier</th>
                   </tr>
                 </thead>
                 <tbody className="text-gray-700">
                   <tr className="bg-white">
                     <td className="border border-gray-300 p-3">Most notaries</td>
                     <td className="border border-gray-300 p-3">Epson ES-300W</td>
-                    <td className="border border-gray-300 p-3">~$250-$300</td>
+                    <td className="border border-gray-300 p-3">$$</td>
                   </tr>
                   <tr className="bg-gray-50">
                     <td className="border border-gray-300 p-3">Cheapest starter pick</td>
                     <td className="border border-gray-300 p-3">Brother DS-640</td>
-                    <td className="border border-gray-300 p-3">~$100-$130</td>
+                    <td className="border border-gray-300 p-3">$</td>
                   </tr>
                   <tr className="bg-white">
                     <td className="border border-gray-300 p-3">Tiny backup pick</td>
                     <td className="border border-gray-300 p-3">Epson ES-50</td>
-                    <td className="border border-gray-300 p-3">~$100</td>
+                    <td className="border border-gray-300 p-3">$</td>
                   </tr>
                   <tr className="bg-gray-50">
                     <td className="border border-gray-300 p-3">Desk-heavy upgrade</td>
                     <td className="border border-gray-300 p-3">ScanSnap iX1600</td>
-                    <td className="border border-gray-300 p-3">~$400-$500</td>
+                    <td className="border border-gray-300 p-3">$$$</td>
                   </tr>
                 </tbody>
               </table>
             </div>
+            <p className="mt-3 text-xs text-gray-600">Price tiers: $ under $200 · $$ $200–400 · $$$ $400–700 · $$$$ $1,000+. Amazon prices change often, so check the current price before you buy.</p>
             <div className="mt-4 flex flex-wrap gap-3 text-sm">
               <a href="#brother-ds-640" className="border border-gray-300 bg-white px-4 py-2 font-semibold text-notary-navy hover:border-notary-gold">Budget</a>
               <a href="#epson-es-300w" className="border border-gray-300 bg-white px-4 py-2 font-semibold text-notary-navy hover:border-notary-gold">Best Overall</a>
@@ -559,6 +565,12 @@ export default function BestScannersForNotaries() {
               <h3 className="text-xl font-bold text-notary-navy mb-3">Do loan signing agents need a scanner?</h3>
               <p className="text-gray-700">
                 If you do scan-backs regularly, yes. A scanner helps you send signed pages quickly, catch issues before shipment, and look more professional to title companies.
+              </p>
+            </div>
+            <div className="bg-gray-50 p-6 rounded">
+              <h3 className="text-xl font-bold text-notary-navy mb-3">What are scan-backs?</h3>
+              <p className="text-gray-700">
+                Scan-backs are scans of the signed loan documents that a signing company or title company asks you to send right after the signing, before you ship the originals. They let the lender review the signatures and start funding sooner. You scan the pages they request, usually the whole package or the key signed pages, and upload or email them, often from your car or home within an hour or two of the appointment.
               </p>
             </div>
             <div className="bg-gray-50 p-6 rounded">
