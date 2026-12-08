@@ -24,6 +24,7 @@ export default function EmailCapture({
   successRedirect = "/thank-you",
 }: EmailCaptureProps) {
   const endpoint = process.env.NEXT_PUBLIC_FORMSPREE_ENDPOINT;
+  const kitFormAction = process.env.NEXT_PUBLIC_KIT_FORM_ACTION;
   const pathname = usePathname();
   const router = useRouter();
   const [email, setEmail] = useState("");
@@ -73,6 +74,18 @@ export default function EmailCapture({
       (new URLSearchParams(window.location.search).get("debug_ga") === "1" ||
         sessionStorage.getItem(ATTRIBUTION_KEYS.gaDebug) === "1");
 
+    // Kit subscribes the address and starts the welcome sequence. Sent as a simple form POST
+    // (no-cors, so no preflight); we can't read Kit's response, so Formspree's result decides
+    // whether the signup succeeded. Formspree stays the log with source/referrer attribution.
+    const kitRequest = kitFormAction
+      ? fetch(kitFormAction, {
+          method: "POST",
+          mode: "no-cors",
+          keepalive: true,
+          body: new URLSearchParams({ email_address: email }),
+        }).catch(() => undefined)
+      : Promise.resolve(undefined);
+
     try {
       const response = await fetch(endpoint, {
         method: "POST",
@@ -103,6 +116,8 @@ export default function EmailCapture({
         const errorMessage = data?.errors?.[0]?.message || "Something went wrong. Please try again.";
         throw new Error(errorMessage);
       }
+
+      await kitRequest;
 
       setStatus("success");
       setMessage("Thanks. You're on the list.");
