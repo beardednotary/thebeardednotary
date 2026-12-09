@@ -18,6 +18,16 @@ const copyBySource: Record<
     description: "Now that you know how to get commissioned, get the action plan that helps you turn that commission into actual appointments.",
     buttonLabel: "Send my action plan",
   },
+  "offer-calculator-article": {
+    heading: "Get the Free First 30 Days Action Plan",
+    description: "Knowing which offers to take is half of it. The action plan covers pricing, gear, and finding the clients who pay what you're worth.",
+    buttonLabel: "Send my action plan",
+  },
+  "pricing-guide-mid": {
+    heading: "Setting your rates? Get the free First 30 Days Action Plan",
+    description: "Pricing is step one. The action plan walks new notaries through gear, marketing, and landing the first clients who pay those rates.",
+    buttonLabel: "Send my action plan",
+  },
   "pricing-guide-article": {
     heading: "Get the Free First 30 Days Action Plan",
     description: "Use the action plan to pair better pricing with the marketing and setup steps that help new notaries start earning faster.",

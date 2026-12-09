@@ -49,6 +49,12 @@ export default function Home() {
       date: "Updated September 2026"
     },
     {
+      title: "Signing Offer Calculator: Is This Loan Signing Worth It?",
+      slug: "signing-offer-calculator",
+      excerpt: "Enter the fee, miles, pages, and time to see what a signing offer really pays per hour, plus the fee to counter with.",
+      date: "New December 2026"
+    },
+    {
       title: "Rescission Calendar & Deadline Calculator for Notaries",
       slug: "rescission-calendar-for-notaries",
       excerpt: "A right-of-rescission deadline calculator for loan signing agents, plus which loans qualify, how business days are counted, and common mistakes.",
@@ -82,7 +88,7 @@ export default function Home() {
       title: "Best Printers for Notaries & Loan Signing Agents (2026)",
       slug: "best-printers-for-notaries",
       excerpt: "Comprehensive guide to the best dual-tray laser printers for mobile notaries. Compare Brother HL-L5210DWT, HL-L6210DWT, HL-L6310DW and more with real notary reviews.",
-      date: "Updated July 2026"
+      date: "Updated December 2026"
     },
     {
       title: "Best Scanners for Notaries & Loan Signing Agents (2026)",
@@ -118,7 +124,7 @@ export default function Home() {
       title: "Mobile Notary Supplies Checklist",
       slug: "mobile-notary-supplies",
       excerpt: "The 12 essential supplies every mobile notary needs to succeed, from sequential journals to dual tray laser printers.",
-      date: "Updated July 2026"
+      date: "Updated December 2026"
     },
     {
       title: "How to Become a Notary in California in Seven Easy Steps",

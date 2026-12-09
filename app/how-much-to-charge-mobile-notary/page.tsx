@@ -13,11 +13,11 @@ import { stateMarketData } from '../../lib/stateMarketData';
 const statesWithGuides = new Set(stateMarketData.map((state) => state.slug));
 
 export const metadata: Metadata = {
-  title: 'Mobile Notary Fees 2026: What to Charge ($50-200) | The Bearded Notary',
+  title: 'Mobile Notary Price List 2026: Fees & What to Charge | The Bearded Notary',
   description:
-    'What to charge as a mobile notary in 2026: $50-100 for local appointments, $100-200 for loan signings, plus state fee charts, travel fee tables, and a pricing calculator.',
+    'Mobile notary price list for 2026: $50-100 for a local appointment, $100-200 for a loan signing, plus state fee caps, travel fees, and calculators for notaries setting their rates.',
   openGraph: {
-    title: 'Mobile Notary Fees 2026: What to Charge ($50-200)',
+    title: 'Mobile Notary Price List 2026: Fees & What to Charge',
     description: 'State fee limits, travel charges, loan signing rates, and simple examples for setting mobile notary pricing.',
     images: ['/images/notary-pricing-guide-featured.png'],
   },
@@ -177,6 +177,39 @@ export default function NotaryPricingGuide() {
             </Link>
           </p>
 
+          <div className="grid gap-4 md:grid-cols-2 mb-8">
+            <div className="border-2 border-gray-200 bg-gray-50 p-5">
+              <p className="text-sm font-semibold uppercase tracking-[0.15em] text-notary-gold mb-2">Hiring a notary?</p>
+              <p className="text-gray-700 mb-3">See what a mobile notary costs in your state, with a quick cost estimator.</p>
+              <Link href="/mobile-notary-cost" className="font-semibold text-notary-navy hover:underline">
+                Mobile notary cost guide &rarr;
+              </Link>
+            </div>
+            <div className="border-2 border-notary-gold bg-white p-5">
+              <p className="text-sm font-semibold uppercase tracking-[0.15em] text-notary-gold mb-2">Setting your own rates?</p>
+              <ul className="space-y-2 text-gray-700">
+                <li>
+                  <Link href="/signing-offer-calculator" className="font-semibold text-notary-navy hover:underline">
+                    Signing offer calculator
+                  </Link>{' '}
+                  - is that offer worth taking?
+                </li>
+                <li>
+                  <Link href="/mobile-notary-supplies" className="font-semibold text-notary-navy hover:underline">
+                    Mobile notary supplies checklist
+                  </Link>{' '}
+                  - what to buy first
+                </li>
+                <li>
+                  <Link href="/first-30-days-new-notary" className="font-semibold text-notary-navy hover:underline">
+                    First 30 Days action plan
+                  </Link>{' '}
+                  - free for new notaries
+                </li>
+              </ul>
+            </div>
+          </div>
+
           {/* Featured Image */}
           <div className="my-8">
             <img 
@@ -191,14 +224,6 @@ export default function NotaryPricingGuide() {
           </p>
 
           <AuthorByline className="mb-8" />
-
-          <p className="text-gray-700 mb-8 bg-gray-50 border-l-4 border-notary-gold p-4">
-            <strong>Hiring a mobile notary rather than working as one?</strong> See{' '}
-            <Link href="/mobile-notary-cost" className="text-notary-gold hover:underline font-semibold">
-              how much a mobile notary costs
-            </Link>
-            , with a cost estimator for your state.
-          </p>
 
           <p className="text-gray-700 mb-8">
             But how much should you actually charge? The answer depends on your state's maximum fees, the type of service, travel distance, timing, and your market. This comprehensive guide breaks down exactly what to charge for every notary service in 2026.
@@ -300,6 +325,8 @@ export default function NotaryPricingGuide() {
 </div>
 
           <NotaryPricingCalculator />
+
+          <ArticleSignupCta source="pricing-guide-mid" />
 
           <h2 className="text-3xl font-bold text-notary-navy mt-12 mb-6">Understanding State Maximum Fees</h2>
 
@@ -415,6 +442,16 @@ export default function NotaryPricingGuide() {
           <p className="text-gray-700 mb-6">
             Loan signings are where notaries make serious income. These are complex, 100+ page mortgage closing packages that require specialized training and precision.
           </p>
+
+          <div className="bg-gray-50 border-l-4 border-notary-gold p-5 mb-6">
+            <p className="text-gray-800">
+              <strong>Got an offer and not sure it&apos;s worth it?</strong> The fee is only half the story. Run it through the{' '}
+              <Link href="/signing-offer-calculator" className="text-notary-gold hover:underline font-semibold">
+                signing offer calculator
+              </Link>{' '}
+              to see what it pays per hour after driving, printing, and scan-backs, and what to counter with.
+            </p>
+          </div>
 
           <div className="bg-notary-navy text-white p-8 my-12 rounded">
             <h3 className="text-2xl font-bold mb-4">Loan Signing Pricing Guide</h3>
