@@ -308,7 +308,7 @@ export default function CaliforniaNotaryCostPage() {
           <h2 className="text-3xl font-bold text-notary-navy mt-12 mb-6">Is It Worth It?</h2>
 
           <p className="text-gray-700 mb-6">
-            For many people, yes. California allows up to $15 per signature, and mobile notaries can also charge travel fees.
+            For many people, yes. California allows up to $15 per signature ($20 starting January 1, 2027), and mobile notaries can also charge travel fees.
             That means the startup cost is not tiny, but it also is not so high that it takes forever to recover.
           </p>
 

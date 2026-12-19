@@ -30,7 +30,7 @@ export const stateMarketData: StateMarketData[] = [
     typicalLoanSigningRate: '$125-$200',
     majorMetros: ['Los Angeles', 'San Francisco', 'San Diego', 'Sacramento'],
     strategyNote:
-      "California's $15 fee cap is one of the highest in the country, which gives you more room to build a real quote from the notarization itself instead of leaning entirely on travel charges.",
+      "California's $15 fee cap (rising to $20 on January 1, 2027) is one of the highest in the country, which gives you more room to build a real quote from the notarization itself instead of leaning entirely on travel charges.",
     metroNote:
       'Los Angeles and the Bay Area regularly support the top of this range and beyond given cost of living; Central Valley and inland markets tend to run lower.',
   },
@@ -41,7 +41,7 @@ export const stateMarketData: StateMarketData[] = [
     typicalLoanSigningRate: '$100-$175',
     majorMetros: ['Houston', 'Dallas', 'Austin', 'San Antonio'],
     strategyNote:
-      "Texas allows notaries to charge travel fees on top of the $6 base fee, which is where most of a Texas mobile notary's local appointment income actually comes from.",
+      "Texas allows notaries to charge travel fees on top of the $10 base fee (raised from $6 in 2023), which is where most of a Texas mobile notary's local appointment income actually comes from.",
     metroNote:
       'Austin and Dallas-Fort Worth signing volume tends to support pricing at the higher end of the range; smaller Texas markets often settle lower.',
   },
@@ -74,7 +74,7 @@ export const stateMarketData: StateMarketData[] = [
     typicalLoanSigningRate: '$100-$175',
     majorMetros: ['Charlotte', 'Raleigh', 'Greensboro', 'Durham'],
     strategyNote:
-      "North Carolina's $5 base fee (with a higher $25 cap for electronic notarization) is a moderate starting point — travel fees still do most of the work on a typical local quote.",
+      "North Carolina's $10 base fee (with caps of $15 for electronic and $25 for remote notarization) is a moderate starting point — travel fees still do most of the work on a typical local quote.",
     metroNote:
       'Charlotte and the Raleigh-Durham Research Triangle tend to support pricing toward the top of the range given signing demand and cost of living.',
   },
@@ -85,7 +85,7 @@ export const stateMarketData: StateMarketData[] = [
     typicalLoanSigningRate: '$110-$185',
     majorMetros: ['Chicago', 'Aurora', 'Naperville', 'Springfield'],
     strategyNote:
-      "Illinois has the lowest notarial fee cap in the country at $1 per signature, so your entire local pricing strategy has to be built around travel fees, not the notarization itself.",
+      "Illinois caps the notarial fee at $5 per act (up to $25 for electronic notarization), so most of your local pricing has to come from travel fees, not the notarization itself.",
     metroNote:
       'Chicago and the collar suburbs regularly support pricing at the top of the range and above given cost of living and traffic; downstate Illinois markets run considerably lower.',
   },
@@ -102,12 +102,12 @@ export const stateMarketData: StateMarketData[] = [
   },
   {
     slug: 'ohio',
-    tier: 'market-rate',
+    tier: 'low',
     typicalMobileRate: '$50-$95',
     typicalLoanSigningRate: '$100-$175',
     majorMetros: ['Columbus', 'Cleveland', 'Cincinnati', 'Toledo'],
     strategyNote:
-      "Ohio does not cap the notarial fee, so pricing is set by the local market rather than a state maximum. That gives you more flexibility, but also means you need to know what your specific area actually supports.",
+      "Ohio caps the notarial fee at $5 per act ($30 for online notarization), so travel fees do most of the work on a typical local quote. Ohio lets you charge a reasonable travel fee as long as it's agreed in advance.",
     metroNote:
       'Columbus and Cincinnati signing volume tends to support pricing at the higher end of the range; smaller Ohio markets often settle lower.',
   },
@@ -118,7 +118,7 @@ export const stateMarketData: StateMarketData[] = [
     typicalLoanSigningRate: '$100-$175',
     majorMetros: ['Richmond', 'Virginia Beach', 'Arlington', 'Norfolk'],
     strategyNote:
-      "Virginia's $5 base fee (with a $25 cap for electronic notarization) is standard, so travel fees still make up most of a typical local quote.",
+      "Virginia's $10 base fee (with a $25 cap for electronic notarization) is standard, so travel fees still make up most of a typical local quote.",
     metroNote:
       'Northern Virginia (Arlington, Alexandria) supports pricing well above the low end given proximity to Washington, D.C. and higher cost of living.',
   },

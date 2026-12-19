@@ -136,7 +136,7 @@ export default function HowToBecomeNotaryCalifornia() {
             <h3 className="text-xl font-bold text-notary-navy mb-4">California Notary Advantages</h3>
             <ul className="space-y-3 text-gray-700">
               <li>
-                <strong>$15 per signature</strong> - Highest maximum fee in the nation (tied with Washington/Nevada)
+                <strong>$15 per signature</strong> (rising to $20 on January 1, 2027) - One of the highest maximum fees in the nation
               </li>
               <li>
                 <strong>40 million residents</strong> - Massive population = constant demand
