@@ -39,7 +39,7 @@ const FAQ = [
   {
     question: 'How much does a mobile notary cost?',
     answer:
-      'A mobile notary typically costs $50 to $100 for a local appointment in 2026. That is the state notary fee (capped at $1 to $15 per signature in most states) plus a travel fee of about $25 to $75 within 20 miles. Loan signings usually cost $100 to $200, and evening or weekend visits run 1.5 to 2 times the normal price.',
+      'A mobile notary typically costs $50 to $100 for a local appointment in 2026. That is the state notary fee (capped at $2 to $15 per signature in most states) plus a travel fee of about $25 to $75 within 20 miles. Loan signings usually cost $100 to $200, and evening or weekend visits run 1.5 to 2 times the normal price.',
   },
   {
     question: 'How much does it cost to have a notary come to your house?',
@@ -49,7 +49,7 @@ const FAQ = [
   {
     question: 'Do mobile notaries charge per signature?',
     answer:
-      "Yes, the notary fee itself is charged per notarized signature, and most states cap it, from $1 in Illinois and Kansas to $15 in California, Nevada and Washington. The travel fee is separate and set by the notary, so ask for the total price before the appointment.",
+      "Yes, the notary fee itself is charged per notarized signature, and most states cap it, from $2 in Georgia and New York to $15 in states like California, Nevada and Washington (California rises to $20 on January 1, 2027). A few states set no maximum. The travel fee is separate and set by the notary, so ask for the total price before the appointment.",
   },
   {
     question: 'Is a mobile notary travel fee legal?',
@@ -139,7 +139,7 @@ export default function MobileNotaryCostPage() {
           <ul className="mb-6 text-gray-700">
             <li>
               <strong>The notary fee.</strong> Set by your state and charged per notarized signature. It&apos;s usually
-              the small part: in most states it&apos;s $5–$15, and in a few, like Illinois, it&apos;s $1.
+              the small part: in most states it&apos;s $5–$15, and in a few, like Georgia and New York, it&apos;s $2.
             </li>
             <li>
               <strong>The travel fee.</strong> Set by the notary to cover the drive, the time and the scheduling.

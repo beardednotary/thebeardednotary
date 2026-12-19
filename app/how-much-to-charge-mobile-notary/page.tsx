@@ -58,7 +58,7 @@ export default function NotaryPricingGuide() {
     {
       question: 'What is a typical notary fee?',
       answer:
-        'The typical notary fee ranges from $5-15 per signature depending on your state. California, Washington, and Nevada charge $15 (highest). New York, Illinois, and Georgia charge $1-2 (lowest). Most states fall in the $5-10 range. Remember: this is just the notarization fee, and mobile notaries add travel fees on top.',
+        'The typical notary fee ranges from $5-15 per signature depending on your state. Rhode Island allows up to $25 per document, and California, Washington, Nevada, and Colorado allow $15 (California rises to $20 on January 1, 2027). New York and Georgia are lowest at $2. Most states fall in the $5-10 range. Remember: this is just the notarization fee, and mobile notaries add travel fees on top.',
     },
     {
       question: 'How much does a notary cost at a bank?',
@@ -68,12 +68,12 @@ export default function NotaryPricingGuide() {
     {
       question: 'How much is a mobile notary in California?',
       answer:
-        'California mobile notaries charge $15 per signature (state maximum) plus $25-75 travel fee. Total for a typical mobile appointment: $40-90 depending on distance and number of signatures. After-hours or rush service: $75-150.',
+        'California notaries can charge up to $15 per signature (the state maximum, rising to $20 on January 1, 2027) plus a $25-75 travel fee. Total for a typical mobile appointment: $40-90 depending on distance and number of signatures. After-hours or rush service: $75-150.',
     },
     {
       question: 'How much is a mobile notary in Texas?',
       answer:
-        'Texas mobile notaries charge $6 per signature (state maximum) plus travel fees. Because the notarial fee is low, Texas notaries rely heavily on travel fees ($35-100 depending on distance). Typical appointment total: $50-100.',
+        'Texas notaries can charge up to $10 for an acknowledgment (the state maximum, raised from $6 in 2023) plus travel fees. Because the notarial fee is small next to the drive, Texas notaries rely heavily on travel fees ($35-100 depending on distance). Typical appointment total: $50-100.',
     },
     {
       question: 'How much is a mobile notary in Florida?',
@@ -103,7 +103,7 @@ export default function NotaryPricingGuide() {
     {
       question: 'How much does a notary make per signature?',
       answer:
-        'Notaries earn $1-15 per signature depending on state maximum fees. However, "per signature" is misleading because mobile notaries usually rely on travel fees, not just signatures. A mobile appointment with 2 signatures might earn $75 total ($15 per signature + $45 travel fee).',
+        'Notaries earn $2-15 per signature in most states, depending on state maximum fees. However, "per signature" is misleading because mobile notaries usually rely on travel fees, not just signatures. A mobile appointment with 2 signatures might earn $75 total ($15 per signature + $45 travel fee).',
     },
     {
       question: 'How much does a traveling notary cost?',
@@ -927,7 +927,7 @@ export default function NotaryPricingGuide() {
 
 <ol className="list-decimal pl-6 space-y-3 text-gray-700 mb-8">
   <li>
-    <strong>Your state's fee limits:</strong> California ($15 max) = higher potential than New York ($2 max)
+    <strong>Your state's fee limits:</strong> California ($15 max, $20 from January 2027) = higher potential than New York ($2 max)
   </li>
   <li>
     <strong>Population density:</strong> Urban areas = more demand, more competition
@@ -1073,7 +1073,7 @@ export default function NotaryPricingGuide() {
   <div className="bg-gray-50 p-6 rounded">
     <h3 className="text-xl font-bold text-notary-navy mb-3">What is a typical notary fee?</h3>
     <p className="text-gray-700">
-      The typical notary fee ranges from $5-15 per signature depending on your state. California, Washington, and Nevada charge $15 (highest). New York, Illinois, and Georgia charge $1-2 (lowest). Most states fall in the $5-10 range. Remember: this is just the notarization fee, and mobile notaries add travel fees on top.
+      The typical notary fee ranges from $5-15 per signature depending on your state. Rhode Island allows up to $25 per document, and California, Washington, Nevada, and Colorado allow $15 (California rises to $20 on January 1, 2027). New York and Georgia are lowest at $2. Most states fall in the $5-10 range. Remember: this is just the notarization fee, and mobile notaries add travel fees on top.
     </p>
   </div>
 
@@ -1087,14 +1087,14 @@ export default function NotaryPricingGuide() {
   <div className="bg-gray-50 p-6 rounded">
     <h3 className="text-xl font-bold text-notary-navy mb-3">How much is a mobile notary in California?</h3>
     <p className="text-gray-700">
-      California mobile notaries charge $15 per signature (state maximum) plus $25-75 travel fee. Total for a typical mobile appointment: $40-90 depending on distance and number of signatures. After-hours or rush service: $75-150.
+      California notaries can charge up to $15 per signature (the state maximum, rising to $20 on January 1, 2027) plus a $25-75 travel fee. Total for a typical mobile appointment: $40-90 depending on distance and number of signatures. After-hours or rush service: $75-150.
     </p>
   </div>
 
   <div className="bg-gray-50 p-6 rounded">
     <h3 className="text-xl font-bold text-notary-navy mb-3">How much is a mobile notary in Texas?</h3>
     <p className="text-gray-700">
-      Texas mobile notaries charge $6 per signature (state maximum) plus travel fees. Because the notarial fee is low, Texas notaries rely heavily on travel fees ($35-100 depending on distance). Typical appointment total: $50-100.
+      Texas notaries can charge up to $10 for an acknowledgment (the state maximum, raised from $6 in 2023) plus travel fees. Because the notarial fee is small next to the drive, Texas notaries rely heavily on travel fees ($35-100 depending on distance). Typical appointment total: $50-100.
     </p>
   </div>
 
@@ -1136,7 +1136,7 @@ export default function NotaryPricingGuide() {
   <div className="bg-gray-50 p-6 rounded">
     <h3 className="text-xl font-bold text-notary-navy mb-3">How much does a notary make per signature?</h3>
     <p className="text-gray-700">
-      Notaries earn $1-15 per signature depending on state maximum fees. However, "per signature" is misleading because mobile notaries usually rely on travel fees, not just signatures. A mobile appointment with 2 signatures might earn $75 total ($15 per signature + $45 travel fee).
+      Notaries earn $2-15 per signature in most states, depending on state maximum fees. However, "per signature" is misleading because mobile notaries usually rely on travel fees, not just signatures. A mobile appointment with 2 signatures might earn $75 total ($15 per signature + $45 travel fee).
     </p>
   </div>
 
