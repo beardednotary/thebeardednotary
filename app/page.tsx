@@ -55,10 +55,10 @@ export default function Home() {
       date: "New December 2026"
     },
     {
-      title: "Rescission Calendar & Deadline Calculator for Notaries",
+      title: "Rescission Calendar 2027 & Deadline Calculator for Notaries",
       slug: "rescission-calendar-for-notaries",
-      excerpt: "A right-of-rescission deadline calculator for loan signing agents, plus which loans qualify, how business days are counted, and common mistakes.",
-      date: "Updated September 2026"
+      excerpt: "2027 holiday deadlines and a right-of-rescission calculator for loan signing agents, plus which loans qualify and how business days are counted.",
+      date: "Updated December 2026"
     },
     {
       title: "Mobile Notary Fees by State (2026)",
@@ -127,10 +127,10 @@ export default function Home() {
       date: "Updated December 2026"
     },
     {
-      title: "How to Become a Notary in California in Seven Easy Steps",
+      title: "How to Become a Notary in California (2027 Guide)",
       slug: "how-to-become-a-notary-in-california",
-      excerpt: "Complete guide to becoming a commissioned notary public in California, from education to filing your oath and bond.",
-      date: "Updated July 2026"
+      excerpt: "The course, exam, Live Scan, bond and oath filing, what it costs, how long it really takes, and the $20 fee cap starting January 1, 2027.",
+      date: "Updated December 2026"
     },
     {
       title: "How Much Does It Cost to Become a Notary in California in 2026?",

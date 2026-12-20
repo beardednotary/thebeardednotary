@@ -7,13 +7,13 @@ import JsonLd from '../../components/JsonLd';
 import { buildArticleSchema, buildBreadcrumbSchema, buildFaqSchema, getAbsoluteUrl } from '../../lib/schema';
 
 export const metadata: Metadata = {
-  title: 'How to Become a Notary in California: Complete 2026 Guide (Cost, Timeline, Exam) | The Bearded Notary',
-  description: 'How to become a California notary in 2026: step-by-step process, cost, timeline, exam, oath and bond filing, and what to do after you are commissioned.',
+  title: 'How to Become a Notary in California (2027): Steps, Cost & Timeline | The Bearded Notary',
+  description: 'How to become a notary in California in 2027: the 6-hour course, $40 exam, Live Scan, and $15,000 bond, about $400-600 and 3 months total. Plus the new $20 fee cap.',
   alternates: {
     canonical: '/how-to-become-a-notary-in-california', 
   },  
   openGraph: {
-    title: 'How to Become a Notary in California: Complete 2026 Guide',
+    title: 'How to Become a Notary in California (2027): Steps, Cost & Timeline',
     description: 'Step-by-step California notary guide with cost, timeline, exam tips, and what to do after you pass.',
     images: ['/images/how-to-become-a-notary-california-infographic.png'],
   },
@@ -21,13 +21,13 @@ export const metadata: Metadata = {
 
 export default function HowToBecomeNotaryCalifornia() {
   const articleSchema = buildArticleSchema({
-    title: 'How to Become a Notary in California: Complete 2026 Guide',
+    title: 'How to Become a Notary in California (2027): Steps, Cost & Timeline',
     description:
-      'How to become a California notary in 2026: step-by-step process, cost, timeline, exam, oath and bond filing, and what to do after you are commissioned.',
+      'How to become a notary in California in 2027: the 6-hour course, $40 exam, Live Scan, and $15,000 bond, about $400-600 and 3 months total. Plus the new $20 fee cap.',
     path: '/how-to-become-a-notary-in-california',
     image: '/images/how-to-become-a-notary-california-infographic.png',
     datePublished: '2020-05-18',
-    dateModified: '2026-07-17',
+    dateModified: '2026-12-19',
   });
   const breadcrumbSchema = buildBreadcrumbSchema([
     { name: 'Home', url: getAbsoluteUrl('/') },
@@ -38,9 +38,14 @@ export default function HowToBecomeNotaryCalifornia() {
   ]);
   const faqSchema = buildFaqSchema([
     {
+      question: 'What changes for California notaries in 2027?',
+      answer:
+        'On January 1, 2027, AB 1597 raises the maximum fee for an acknowledgment or jurat from $15 to $20 per signature, and for depositions from $30 to $35. Remote online notarization is still not allowed: SB 696 takes effect only when the Secretary of State finishes its system, or January 1, 2030 at the latest.',
+    },
+    {
       question: 'How long does it take to become a notary in California?',
       answer:
-        'It typically takes about six to eight weeks from the time you begin your education course to the point where you are commissioned and ready to work.',
+        'Plan on about three months. The course takes a day or two, exam results take 15 to 20 business days, and as of December 2026 the Secretary of State was processing applications about eight weeks after the exam date. You then have 30 days to file your oath and bond.',
     },
     {
       question: 'How much does it cost to become a notary in California?',
@@ -55,7 +60,7 @@ export default function HowToBecomeNotaryCalifornia() {
     {
       question: 'How hard is the California notary exam?',
       answer:
-        'The exam is manageable with real preparation, but it is not something to take lightly. You need a passing score of seventy percent and many applicants benefit from one to two weeks of focused study.',
+        'The exam is manageable with real preparation. You need a score of 70 or more to pass, and the official Notary Public Handbook covers the laws it tests. If you fail, you can retake it for $20, but not more than once in the same calendar month.',
     },
     {
       question: 'Can I start notarizing immediately after passing my exam?',
@@ -66,7 +71,7 @@ export default function HowToBecomeNotaryCalifornia() {
 
   return (
     <div className="min-h-screen bg-white">
-      <ArticleHeader title="How to Become a Notary in California: Complete 2026 Guide" eyebrow="Updated July 2026" />
+      <ArticleHeader title="How to Become a Notary in California (2027 Guide)" eyebrow="Updated December 2026" />
 
       {/* Article */}
       <article className="max-w-4xl mx-auto px-4 py-12">
@@ -75,7 +80,9 @@ export default function HowToBecomeNotaryCalifornia() {
         <div className="prose prose-lg max-w-none">
           
           <p className="text-xl text-gray-700 mb-8 font-semibold">
-            Becoming a notary public in California takes 6-8 weeks and costs $400-600. You'll need to complete a 6-hour course, pass a state exam, clear a background check, and file your commission. This comprehensive guide walks you through every step.
+            To become a notary in California, complete a 6-hour state-approved course, pass the $40 state exam, clear a
+            Live Scan background check, then file a $15,000 bond and your oath with the county clerk within 30 days of
+            your commission starting. Budget about $400-600 and roughly three months from course to commission.
           </p>
 
           <AuthorByline className="mb-8" />
@@ -108,13 +115,37 @@ export default function HowToBecomeNotaryCalifornia() {
               <div>
                 <h3 className="font-bold text-notary-navy mb-3">Time & Cost:</h3>
                 <ul className="space-y-1 text-gray-700">
-                  <li>✓ Total timeline: 6-8 weeks</li>
+                  <li>✓ Total timeline: about 3 months</li>
                   <li>✓ Total cost: $400-600</li>
                   <li>✓ Commission: 4 years</li>
-                  <li>✓ Exam pass rate: ~65%</li>
+                  <li>✓ Passing score: 70</li>
                 </ul>
               </div>
             </div>
+          </div>
+
+          <div className="bg-yellow-50 border-l-4 border-yellow-500 p-6 mb-8">
+            <h2 className="text-2xl font-bold text-notary-navy mb-3">What Changes in 2027</h2>
+            <ul className="space-y-2 text-gray-800">
+              <li>
+                <strong>Higher fee cap on January 1, 2027.</strong> AB 1597 raises the maximum for an acknowledgment or
+                jurat from $15 to $20 per signature, and for depositions from $30 to $35 (plus $12 for the oath and $12
+                for the certificate).
+              </li>
+              <li>
+                <strong>Still no remote online notarization.</strong> SB 696 lets California notaries notarize over
+                video only once the Secretary of State finishes its system, or January 1, 2030 at the latest. Until
+                then, signers must appear in person.
+              </li>
+              <li>
+                <strong>Plan for processing time.</strong> As of December 18, 2026, the Secretary of State was processing
+                applications from exams taken October 24, 2026, about eight weeks behind. Check the{' '}
+                <a href="https://www.sos.ca.gov/notary/processing-times/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">
+                  current processing dates
+                </a>{' '}
+                before you plan your start date.
+              </li>
+            </ul>
           </div>
 
           {/* Featured Image */}
@@ -183,15 +214,16 @@ export default function HowToBecomeNotaryCalifornia() {
               <p className="text-gray-700 mb-3">
                 You must pass a background check via Live Scan fingerprinting.
               </p>
-              <p className="text-gray-700 mb-2"><strong>Disqualifying offenses:</strong></p>
+              <p className="text-gray-700 mb-2"><strong>The Secretary of State recommends denial for:</strong></p>
               <ul className="list-disc pl-6 text-gray-700 space-y-1">
-                <li>Any felony conviction</li>
-                <li>Conviction involving dishonesty, fraud, or deceit</li>
-                <li>Conviction for a crime involving moral turpitude</li>
-                <li>Revoked notary commission in CA or another state</li>
+                <li>Failing to disclose any arrest or conviction (even one dismissed or decades old)</li>
+                <li>A felony conviction where fewer than 10 years have passed since probation ended</li>
+                <li>A disqualifying misdemeanor where fewer than 5 years have passed since probation ended</li>
+                <li>Cases where the facts, severity, or aggravating factors warrant denial</li>
               </ul>
               <p className="text-gray-700 mt-3 text-sm italic">
-                Note: Minor traffic violations and parking tickets do NOT disqualify you.
+                You must disclose all convictions on the application. Denials can be appealed through an administrative
+                hearing. See the Secretary of State&apos;s Disciplinary Guidelines for the full list.
               </p>
             </div>
 
@@ -205,7 +237,7 @@ export default function HowToBecomeNotaryCalifornia() {
             <div className="bg-white border-2 border-notary-gold p-6 rounded">
               <h3 className="text-xl font-bold text-notary-navy mb-3">✓ Exam: Pass with 70% or Higher</h3>
               <p className="text-gray-700">
-                Must score at least 70% (42 out of 60 questions correct) on the California Notary Public Exam.
+                Must score 70 or more on the California Notary Public Exam, given by CPS HR Consulting for the Secretary of State.
               </p>
             </div>
           </div>
@@ -288,7 +320,7 @@ export default function HowToBecomeNotaryCalifornia() {
           <h2 className="text-3xl font-bold text-notary-navy mt-12 mb-6">How Long Does It Take to Become a California Notary?</h2>
 
           <p className="text-gray-700 mb-6">
-            <strong>Total timeline: 6-8 weeks</strong> from start to finish if you move efficiently. Here's the week-by-week breakdown:
+            <strong>Total timeline: about 3 months</strong> from starting your course to holding a commission. The slowest parts are exam results and the Secretary of State&apos;s processing queue, not anything you control:
           </p>
 
           <div className="bg-gray-50 p-6 mb-8 rounded">
@@ -296,33 +328,28 @@ export default function HowToBecomeNotaryCalifornia() {
             
             <div className="space-y-4">
               <div className="border-l-4 border-notary-gold pl-4">
-                <h4 className="font-bold text-notary-navy">Week 1: Education</h4>
-                <p className="text-gray-700">Complete 6-hour course (can finish in 1-2 days online)</p>
+                <h4 className="font-bold text-notary-navy">Weeks 1-2: Course and Exam Registration</h4>
+                <p className="text-gray-700">Complete the 6-hour course (often 1-2 days online) and book an exam session with CPS HR Consulting. Sessions are limited, so book early.</p>
               </div>
 
               <div className="border-l-4 border-notary-gold pl-4">
-                <h4 className="font-bold text-notary-navy">Week 2: Study & Schedule Exam</h4>
-                <p className="text-gray-700">Study course materials + Notary Public Handbook. Schedule exam (usually 1-2 weeks out)</p>
+                <h4 className="font-bold text-notary-navy">Exam Day</h4>
+                <p className="text-gray-700">Bring your application, passport photo, course certificate, and the $40 fee. Your application is submitted at the exam site.</p>
               </div>
 
               <div className="border-l-4 border-notary-gold pl-4">
-                <h4 className="font-bold text-notary-navy">Week 3: Take Exam</h4>
-                <p className="text-gray-700">Take and pass exam. Complete Live Scan fingerprinting same week.</p>
+                <h4 className="font-bold text-notary-navy">3-4 Weeks After the Exam: Results</h4>
+                <p className="text-gray-700">Results currently take 15-20 business days. Once you pass, get your Live Scan fingerprints done (required within one year of the exam).</p>
               </div>
 
               <div className="border-l-4 border-notary-gold pl-4">
-                <h4 className="font-bold text-notary-navy">Weeks 4-6: Processing</h4>
-                <p className="text-gray-700">Secretary of State reviews application and background check (2-4 weeks)</p>
+                <h4 className="font-bold text-notary-navy">About 8 Weeks After the Exam: Commission Packet</h4>
+                <p className="text-gray-700">The Secretary of State processes your application and background check, then mails your commission packet.</p>
               </div>
 
               <div className="border-l-4 border-notary-gold pl-4">
-                <h4 className="font-bold text-notary-navy">Week 7: Commission Packet Arrives</h4>
-                <p className="text-gray-700">Purchase bond and supplies. File oath and bond at county clerk (must be within 30 days)</p>
-              </div>
-
-              <div className="border-l-4 border-notary-gold pl-4">
-                <h4 className="font-bold text-notary-navy">Week 8: Start Working!</h4>
-                <p className="text-gray-700">You're officially commissioned and can begin notarizing</p>
+                <h4 className="font-bold text-notary-navy">Within 30 Days of Your Commission Start: File and Start Working</h4>
+                <p className="text-gray-700">Buy your bond, stamp, and journal, then file your oath and bond with the county clerk. You can notarize once they are filed.</p>
               </div>
             </div>
           </div>
@@ -413,17 +440,17 @@ export default function HowToBecomeNotaryCalifornia() {
                 <li>Visit <a href="https://www.cpshr.us/exams/notary" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">cpshr.us/exams/notary</a></li>
                 <li>Select "Schedule an Exam"</li>
                 <li>Choose your preferred test location (available statewide)</li>
-                <li>Pick a date (exams offered multiple times per week)</li>
+                <li>Pick an available date and time</li>
                 <li>Pay the $40 exam + application fee</li>
               </ol>
             </div>
 
             <p className="text-gray-700 mb-4">
-              <strong>Exam availability:</strong> Tests are offered year-round at multiple locations throughout California. Most applicants can find a slot within 1-2 weeks.
+              <strong>Exam availability:</strong> CPS HR Consulting posts the schedule a few months at a time, and sessions are limited. If you don&apos;t see a session in the online system, it is full or not open yet, so register as soon as you finish your course.
             </p>
 
             <p className="text-gray-700">
-              <strong>Pro tip:</strong> Schedule your exam 1-2 weeks out to give yourself time to study, but not so far out that you forget the material.
+              <strong>Pro tip:</strong> Leave yourself a week or two to study between the course and the exam, but book the session first, since open seats go quickly.
             </p>
           </div>
 
@@ -441,27 +468,27 @@ export default function HowToBecomeNotaryCalifornia() {
             </div>
 
             <p className="text-gray-700 mb-4">
-              The California Notary Public Exam consists of 60 multiple-choice questions. You need to score <strong>70% or higher</strong> (42+ correct answers) to pass.
+              The California Notary Public Exam is a written test given by CPS HR Consulting. You need a score of <strong>70 or more</strong> to pass. The official Notary Public Handbook is the source for the laws it covers.
             </p>
 
             <div className="bg-blue-50 border-2 border-blue-500 p-6 mb-4">
               <h4 className="font-bold text-notary-navy mb-3">Exam Stats You Should Know:</h4>
               <ul className="space-y-2 text-gray-700">
-                <li>• <strong>Pass rate:</strong> Approximately 65% (1 in 3 people fail)</li>
-                <li>• <strong>Time limit:</strong> No time limit (most finish in 45-60 minutes)</li>
-                <li>• <strong>Retake policy:</strong> Can retake if you fail (costs $20)</li>
-                <li>• <strong>Difficulty:</strong> Moderate - requires thorough studying</li>
+                <li>• <strong>Passing score:</strong> 70 or more</li>
+                <li>• <strong>Results:</strong> 15-20 business days, by email and in your CPS HR account</li>
+                <li>• <strong>Retake policy:</strong> $20, and no more than once in the same calendar month</li>
+                <li>• <strong>Results are valid:</strong> one year from the exam date</li>
               </ul>
             </div>
 
             <div className="bg-white p-4 mb-4">
-              <h4 className="font-bold text-notary-navy mb-2">What's on the Exam:</h4>
+              <h4 className="font-bold text-notary-navy mb-2">Topics to Know Cold:</h4>
               <ul className="list-disc pl-6 text-gray-700 space-y-1">
-                <li>California notary laws and procedures (40%)</li>
-                <li>Types of notarial acts and when to use them (25%)</li>
-                <li>Proper identification requirements (15%)</li>
-                <li>Journal entries and record-keeping (10%)</li>
-                <li>Ethics, liability, and misconduct (10%)</li>
+                <li>Acknowledgments vs. jurats, and when each is used</li>
+                <li>Satisfactory evidence of identity</li>
+                <li>Journal entries, including when a thumbprint is required</li>
+                <li>Maximum fees, the bond, and the 30-day filing rule</li>
+                <li>What counts as the unauthorized practice of law</li>
               </ul>
             </div>
 
@@ -533,7 +560,7 @@ export default function HowToBecomeNotaryCalifornia() {
             </div>
 
             <p className="text-gray-700 mb-4">
-              <strong>Processing time:</strong> Background check results are usually processed within 1-3 weeks.
+              <strong>Processing time:</strong> Your commission isn&apos;t issued until the DOJ and FBI reports come back clear. Any criminal history has to be reviewed first, which can add weeks.
             </p>
 
             <p className="text-gray-700">
@@ -571,7 +598,7 @@ export default function HowToBecomeNotaryCalifornia() {
             </div>
 
             <p className="text-gray-700 mb-4">
-              <strong>Timeline:</strong> Expect to wait 2-4 weeks after completing Live Scan for your packet to arrive.
+              <strong>Timeline:</strong> As of December 18, 2026, the Secretary of State was processing applications from exams taken October 24, 2026, so expect your packet roughly eight weeks after your exam.
             </p>
 
             <div className="bg-yellow-50 border-l-4 border-yellow-500 p-4">
@@ -811,7 +838,7 @@ export default function HowToBecomeNotaryCalifornia() {
                 <strong>Complete 3-hour refresher course</strong> (instead of 6 hours) - must be done before your current commission expires
               </li>
               <li>
-                <strong>Take and pass the exam</strong> - same 60-question test, 70% to pass
+                <strong>Take and pass the exam</strong> - same exam, 70 or more to pass
               </li>
               <li>
                 <strong>Complete Live Scan</strong> - background check required again
@@ -833,7 +860,7 @@ export default function HowToBecomeNotaryCalifornia() {
           </p>
 
           <p className="text-gray-700 mb-8">
-            <strong>Pro tip:</strong> Start your renewal 3-4 months before expiration to avoid any gap in your commission. This is especially important if you rely on notary income.
+            <strong>Pro tip:</strong> The Secretary of State recommends taking the exam at least six months before your commission expires to avoid a gap. Results are valid for a year, and the new commission is issued no sooner than 30 days before the old one expires.
           </p>
 
           <h2 className="text-3xl font-bold text-notary-navy mt-12 mb-6">Common Mistakes to Avoid</h2>
@@ -842,7 +869,7 @@ export default function HowToBecomeNotaryCalifornia() {
             <div className="bg-red-50 border-l-4 border-red-500 p-6">
               <h4 className="font-bold text-red-900 mb-2">❌ Missing the 30-Day Filing Deadline</h4>
               <p className="text-gray-700">
-                This is the #1 mistake. File your oath and bond IMMEDIATELY when you receive your commission packet. Don't wait until day 29. If you miss this deadline, your commission is void and you start over from scratch.
+                This is the #1 mistake. File your oath and bond IMMEDIATELY when you receive your commission packet. Don't wait until day 29. If you miss it, the commission never takes effect and you have to reapply with a new application, the $20 fee, and new fingerprints. The 30 days can&apos;t be extended.
               </p>
             </div>
 
@@ -863,7 +890,7 @@ export default function HowToBecomeNotaryCalifornia() {
             <div className="bg-red-50 border-l-4 border-red-500 p-6">
               <h4 className="font-bold text-red-900 mb-2">❌ Not Studying Enough for the Exam</h4>
               <p className="text-gray-700">
-                35% of test-takers fail. Don't be overconfident. Study for 1-2 weeks, take practice exams, and aim for 80%+ on practice tests before taking the real exam.
+                A fail means a $20 retake and waiting until the next calendar month at the earliest, which pushes your whole timeline back. Study the handbook, take practice exams, and aim for 80%+ on practice tests before the real one.
               </p>
             </div>
 
@@ -882,7 +909,7 @@ export default function HowToBecomeNotaryCalifornia() {
             <div className="bg-gray-50 p-6 rounded">
               <h3 className="text-xl font-bold text-notary-navy mb-3">How long does it take to become a notary in California?</h3>
               <p className="text-gray-700">
-                6-8 weeks total from starting your education course to receiving your commission. This includes 1 week for the course, 1-2 weeks studying and scheduling, taking the exam, 2-4 weeks for background check and processing, and 1 week to file your oath and bond.
+                About three months. The course takes a day or two, exam results take 15-20 business days, and as of December 2026 the Secretary of State was processing applications about eight weeks after the exam date. After your commission starts, you have 30 days to file your oath and bond.
               </p>
             </div>
 
@@ -903,14 +930,14 @@ export default function HowToBecomeNotaryCalifornia() {
             <div className="bg-gray-50 p-6 rounded">
               <h3 className="text-xl font-bold text-notary-navy mb-3">How hard is the California notary exam?</h3>
               <p className="text-gray-700">
-                Moderately challenging. The pass rate is approximately 65%, meaning 35% of test-takers fail. You need to score 70% (42 out of 60 questions correct). With 1-2 weeks of studying using the Notary Public Handbook and practice exams, most people pass on their first attempt.
+                Manageable with real preparation. You need a score of 70 or more. A week or two of study with the official Notary Public Handbook and your course&apos;s practice exams is the usual approach, and a fail costs $20 to retake (no more than once per calendar month).
               </p>
             </div>
 
             <div className="bg-gray-50 p-6 rounded">
               <h3 className="text-xl font-bold text-notary-navy mb-3">Can I become a notary if I have a felony?</h3>
               <p className="text-gray-700">
-                No. Any felony conviction disqualifies you from becoming a California notary public. Convictions involving dishonesty, fraud, deceit, or moral turpitude also disqualify. Minor misdemeanors and traffic violations generally do not disqualify you.
+                Possibly. The Secretary of State recommends denial for a felony conviction where fewer than 10 years have passed since probation ended, and for a disqualifying misdemeanor within 5 years. You must disclose every conviction, including dismissed ones, because failing to disclose is itself grounds for denial. Denials can be appealed.
               </p>
             </div>
 
@@ -931,7 +958,7 @@ export default function HowToBecomeNotaryCalifornia() {
             <div className="bg-gray-50 p-6 rounded">
               <h3 className="text-xl font-bold text-notary-navy mb-3">How long is a California notary commission valid?</h3>
               <p className="text-gray-700">
-                4 years. Your commission start and expiration dates are printed on your certificate. You can begin the renewal process up to 6 months before expiration.
+                4 years. Your commission start and expiration dates are printed on your certificate. To avoid a gap, take the renewal exam at least six months before it expires.
               </p>
             </div>
 
@@ -945,7 +972,7 @@ export default function HowToBecomeNotaryCalifornia() {
             <div className="bg-gray-50 p-6 rounded">
               <h3 className="text-xl font-bold text-notary-navy mb-3">What happens if I fail the California notary exam?</h3>
               <p className="text-gray-700">
-                You can retake the exam. The retake fee is $20 (instead of the initial $40). There is no limit on how many times you can retake, but you must retake within one year of completing your education course. If you fail multiple times, consider studying more thoroughly or retaking the 6-hour course.
+                You&apos;ll be mailed a fail notice with a retake voucher. The retake fee is $20 (instead of $40), and you can&apos;t take the exam more than once in the same calendar month. If you fail more than once, spend more time with the handbook and your course&apos;s practice exams before booking again.
               </p>
             </div>
 
@@ -959,7 +986,7 @@ export default function HowToBecomeNotaryCalifornia() {
             <div className="bg-gray-50 p-6 rounded">
               <h3 className="text-xl font-bold text-notary-navy mb-3">Where can I take the California notary course online?</h3>
               <p className="text-gray-700">
-                The California Secretary of State maintains a list of approved online education providers at <a href="https://www.sos.ca.gov/notary/education/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">sos.ca.gov/notary/education/</a>. Popular options include National Notary Association (NNA), Notary Public Underwriters, and Signing Agent Mentor. Courses cost $50-150 and can be completed in 1-2 days at your own pace.
+                The California Secretary of State maintains a list of approved education vendors at <a href="https://notaryeducation.sos.ca.gov/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">notaryeducation.sos.ca.gov</a>. Popular options include National Notary Association (NNA), Notary Public Underwriters, and Signing Agent Mentor. Courses cost $50-150 and can be completed in 1-2 days at your own pace.
               </p>
             </div>
 
@@ -980,7 +1007,16 @@ export default function HowToBecomeNotaryCalifornia() {
             <div className="bg-gray-50 p-6 rounded">
               <h3 className="text-xl font-bold text-notary-navy mb-3">What is the pass rate for the California notary exam?</h3>
               <p className="text-gray-700">
-                Approximately 65% of test-takers pass on their first attempt. This means roughly 1 in 3 people fail. The exam is not particularly difficult if you study properly, but it does require thorough preparation. Plan to study 1-2 weeks using the official Notary Public Handbook and practice exams.
+                The Secretary of State and CPS HR Consulting don&apos;t publish an official pass rate, so treat any number you see online as an estimate. What is official: you need a score of 70 or more, results take 15-20 business days, and a retake costs $20.
+              </p>
+            </div>
+
+            <div className="bg-gray-50 p-6 rounded">
+              <h3 className="text-xl font-bold text-notary-navy mb-3">What changes for California notaries in 2027?</h3>
+              <p className="text-gray-700">
+                On January 1, 2027, AB 1597 raises the maximum fee for an acknowledgment or jurat from $15 to $20 per
+                signature, and for depositions from $30 to $35. Remote online notarization is still not allowed: SB 696
+                takes effect only when the Secretary of State finishes its system, or January 1, 2030 at the latest.
               </p>
             </div>
 

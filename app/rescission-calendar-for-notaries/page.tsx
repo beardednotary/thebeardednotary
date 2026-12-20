@@ -6,35 +6,76 @@ import ArticleHeader from '../../components/ArticleHeader';
 import AuthorByline from '../../components/AuthorByline';
 import JsonLd from '../../components/JsonLd';
 import RescissionCalculator from '../../components/RescissionCalculator';
+import { computeRescissionDeadline, getFederalHolidays } from '../../lib/federalHolidays';
 import { buildArticleSchema, buildBreadcrumbSchema, buildFaqSchema, getAbsoluteUrl } from '../../lib/schema';
 
+const CALENDAR_YEAR = 2027;
+const TITLE = `Rescission Calendar ${CALENDAR_YEAR} & Deadline Calculator for Notaries`;
+const DESCRIPTION = `${CALENDAR_YEAR} right-of-rescission calendar for loan signing agents: federal holiday deadlines, a 3-business-day calculator, which loans qualify, and how Regulation Z counts business days.`;
+
+// Same order as getFederalHolidays().
+const HOLIDAY_NAMES = [
+  "New Year's Day",
+  'Martin Luther King Jr. Day',
+  "Washington's Birthday",
+  'Memorial Day',
+  'Juneteenth',
+  'Independence Day',
+  'Labor Day',
+  'Columbus Day',
+  'Veterans Day',
+  'Thanksgiving',
+  'Christmas Day',
+];
+
+function formatDay(date: Date) {
+  return date.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' });
+}
+
+// Sample signing on the last weekday (Mon-Fri) before each holiday, and the deadline it produces.
+const holidayRows = getFederalHolidays(CALENDAR_YEAR).map((holiday, index) => {
+  const signed = new Date(holiday);
+  do {
+    signed.setDate(signed.getDate() - 1);
+  } while (signed.getDay() === 0 || signed.getDay() === 6);
+  return {
+    name: HOLIDAY_NAMES[index],
+    date: formatDay(holiday),
+    signed: formatDay(signed),
+    deadline: formatDay(computeRescissionDeadline(signed)),
+  };
+});
+
 export const metadata: Metadata = {
-  title: 'Rescission Calendar & Deadline Calculator for Notaries | The Bearded Notary',
-  description: 'A 3-business-day right-of-rescission calculator for loan signing agents, plus which loans actually qualify, how business days are counted under Regulation Z, and common mistakes.',
+  title: `${TITLE} | The Bearded Notary`,
+  description: DESCRIPTION,
   alternates: {
     canonical: '/rescission-calendar-for-notaries',
   },
   openGraph: {
-    title: 'Rescission Calendar & Deadline Calculator for Notaries',
-    description: 'A right-of-rescission deadline calculator plus the Regulation Z rules loan signing agents actually need to know.',
+    title: TITLE,
+    description: DESCRIPTION,
     images: ['/images/notary-pricing-guide-featured.png'],
   },
 };
 
 export default function RescissionCalendarForNotaries() {
   const articleSchema = buildArticleSchema({
-    title: 'Rescission Calendar & Deadline Calculator for Notaries',
-    description:
-      'A 3-business-day right-of-rescission calculator for loan signing agents, plus which loans actually qualify, how business days are counted under Regulation Z, and common mistakes.',
+    title: TITLE,
+    description: DESCRIPTION,
     path: '/rescission-calendar-for-notaries',
     image: '/images/notary-pricing-guide-featured.png',
-    dateModified: '2026-09-11',
+    dateModified: '2026-12-19',
   });
   const breadcrumbSchema = buildBreadcrumbSchema([
     { name: 'Home', url: getAbsoluteUrl('/') },
     { name: 'Rescission Calendar for Notaries', url: getAbsoluteUrl('/rescission-calendar-for-notaries') },
   ]);
   const faqSchema = buildFaqSchema([
+    {
+      question: `Which ${CALENDAR_YEAR} holidays don't count toward the rescission period?`,
+      answer: `The 11 federal legal holidays, on their actual dates: ${holidayRows.map((row) => `${row.name} (${row.date})`).join(', ')}. Sundays are also excluded. Saturdays count.`,
+    },
     {
       question: 'Does Saturday count as a business day for rescission?',
       answer:
@@ -64,7 +105,7 @@ export default function RescissionCalendarForNotaries() {
 
   return (
     <div className="min-h-screen bg-white">
-      <ArticleHeader title="Rescission Calendar & Deadline Calculator for Notaries" eyebrow="Updated September 2026" />
+      <ArticleHeader title={TITLE} eyebrow="Updated December 2026" />
 
       <article className="max-w-4xl mx-auto px-4 py-12">
         <JsonLd data={[articleSchema, breadcrumbSchema, faqSchema]} />
@@ -89,6 +130,58 @@ export default function RescissionCalendarForNotaries() {
           </div>
 
           <RescissionCalculator />
+
+          <h2 className="text-3xl font-bold text-notary-navy mt-12 mb-6">{CALENDAR_YEAR} Rescission Calendar: Holiday Deadlines</h2>
+
+          <p className="text-gray-700 mb-6">
+            These are the {CALENDAR_YEAR} federal holidays that do not count toward the 3-day rescission period, with
+            the deadline for a signing on the last weekday before each one. Every other week of the year works the
+            same way: count three days after the signing, skipping only Sundays and these dates.
+          </p>
+
+          <div className="overflow-x-auto mb-6">
+            <table className="w-full border-collapse text-sm">
+              <thead>
+                <tr className="bg-notary-navy text-white">
+                  <th className="border border-gray-300 px-4 py-2 text-left">Holiday</th>
+                  <th className="border border-gray-300 px-4 py-2 text-left">{CALENDAR_YEAR} date</th>
+                  <th className="border border-gray-300 px-4 py-2 text-left">Signed on</th>
+                  <th className="border border-gray-300 px-4 py-2 text-left">Rescission ends at midnight</th>
+                </tr>
+              </thead>
+              <tbody className="text-gray-700">
+                {holidayRows.map((row, index) => (
+                  <tr key={row.name} className={index % 2 === 1 ? 'bg-gray-100' : undefined}>
+                    <td className="border border-gray-300 px-4 py-2 font-semibold">{row.name}</td>
+                    <td className="border border-gray-300 px-4 py-2">{row.date}</td>
+                    <td className="border border-gray-300 px-4 py-2">{row.signed}</td>
+                    <td className="border border-gray-300 px-4 py-2">{row.deadline}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+
+          <div className="bg-yellow-50 border-l-4 border-yellow-500 p-6 mb-8">
+            <h3 className="text-xl font-bold text-notary-navy mb-3">Weekend holidays to watch in {CALENDAR_YEAR}</h3>
+            <ul className="space-y-2 text-gray-800">
+              <li>
+                <strong>Juneteenth</strong> falls on Saturday, June 19. Friday, June 18 is still a rescission business
+                day, even if banks close.
+              </li>
+              <li>
+                <strong>Independence Day</strong> falls on Sunday, July 4. Monday, July 5 is still a rescission business
+                day, so a Friday, July 2 signing ends Tuesday, July 6.
+              </li>
+              <li>
+                <strong>Christmas</strong> falls on Saturday, December 25, and <strong>New Year&apos;s Day 2028</strong>{' '}
+                on Saturday, January 1. Friday, December 24 and Friday, December 31 both still count.
+              </li>
+            </ul>
+            <p className="text-gray-700 mt-4">
+              Some lenders skip the observed day anyway, so confirm the dates on the Notice of Right to Cancel.
+            </p>
+          </div>
 
           <h2 className="text-3xl font-bold text-notary-navy mt-12 mb-6">How the Rescission Period Works</h2>
 
