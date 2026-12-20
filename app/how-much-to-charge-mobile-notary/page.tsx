@@ -11,6 +11,9 @@ import { stateFees } from '../../lib/stateFees';
 import { stateMarketData } from '../../lib/stateMarketData';
 
 const statesWithGuides = new Set(stateMarketData.map((state) => state.slug));
+const stateGuides = stateFees
+  .filter((state) => statesWithGuides.has(state.slug))
+  .sort((a, b) => a.name.localeCompare(b.name));
 
 export const metadata: Metadata = {
   title: 'Mobile Notary Price List 2026: Fees & What to Charge | The Bearded Notary',
@@ -33,7 +36,7 @@ export default function NotaryPricingGuide() {
       'Mobile notary costs $50-100 per appointment (signatures plus travel). State fees by state, loan signing rates, and what notaries actually earn in 2026.',
     path: '/how-much-to-charge-mobile-notary',
     image: '/images/notary-pricing-guide-featured.png',
-    dateModified: '2026-11-05',
+    dateModified: '2026-12-19',
   });
   const breadcrumbSchema = buildBreadcrumbSchema([
     { name: 'Home', url: getAbsoluteUrl('/') },
@@ -166,7 +169,7 @@ export default function NotaryPricingGuide() {
           {/* Direct answer first: long-tail searches ask for the number */}
           <p className="text-xl text-gray-900 mb-4">
             <strong>A mobile notary typically charges $50–$100 per appointment in 2026:</strong> the state&apos;s
-            per-signature fee (capped at $1–$15 in most states) plus a travel fee of about $25–$75 within 20 miles.
+            per-signature fee (capped at $2–$15 in most states) plus a travel fee of about $25–$75 within 20 miles.
             Loan signings usually run $100–$200, and after-hours or weekend work runs 1.5–2x the standard rate.
           </p>
           <p className="text-lg text-gray-700 mb-8">
@@ -176,6 +179,17 @@ export default function NotaryPricingGuide() {
               See Florida mobile notary fees &rarr;
             </Link>
           </p>
+          <nav aria-label="Mobile notary fees by state" className="mb-8 text-base text-gray-700">
+            <span className="font-semibold text-notary-navy">Fees and typical rates by state:</span>{' '}
+            {stateGuides.map((state, index) => (
+              <span key={state.slug}>
+                <Link href={`/mobile-notary-fees/${state.slug}`} className="text-notary-gold hover:underline">
+                  {state.name}
+                </Link>
+                {index < stateGuides.length - 1 ? ' · ' : ''}
+              </span>
+            ))}
+          </nav>
 
           <div className="grid gap-4 md:grid-cols-2 mb-8">
             <div className="border-2 border-gray-200 bg-gray-50 p-5">
@@ -262,7 +276,7 @@ export default function NotaryPricingGuide() {
           <div className="bg-yellow-50 border-l-4 border-yellow-500 p-6 my-8">
             <h3 className="text-xl font-bold text-notary-navy mb-3">Quick Pricing Overview</h3>
             <ul className="space-y-2 text-gray-800">
-              <li><strong>General notarization:</strong> $15-25 per signature (state maximums apply)</li>
+              <li><strong>General notarization:</strong> $2-15 per signature in most states (state maximums apply)</li>
               <li><strong>Mobile travel fee:</strong> $25-75 (within 20 miles)</li>
               <li><strong>Loan signing package:</strong> $75-200 per appointment</li>
               <li><strong>After-hours/weekend:</strong> 1.5x-2x your base rate</li>
@@ -274,7 +288,7 @@ export default function NotaryPricingGuide() {
 
 <div className="bg-blue-50 border-2 border-blue-500 p-8 mb-8 rounded">
   <p className="text-xl text-gray-800 mb-4">
-    <strong>General notarization:</strong> $10-25 per signature (state maximum applies)
+    <strong>General notarization:</strong> $2-15 per signature in most states (state maximum applies)
   </p>
   <p className="text-xl text-gray-800 mb-4">
     <strong>Mobile notary at your location:</strong> $50-100 total (notarization + travel)
@@ -377,7 +391,7 @@ export default function NotaryPricingGuide() {
   </div>
   
   <p className="text-gray-600 text-sm mt-4 italic">
-    Data current as of January 2026. Verify with your state's Secretary of State or notary regulatory authority as fees can change annually.
+    Fee caps checked December 2026. Verify with your state's Secretary of State or notary regulatory authority as fees can change annually.
   </p>
 </div>
 

@@ -73,6 +73,10 @@ export default async function StateFeesPage({ params }: PageProps) {
   }
 
   const { fee, market } = data;
+  const otherStates = stateMarketData
+    .filter((other) => other.slug !== slug)
+    .map((other) => ({ slug: other.slug, name: getStateFee(other.slug)?.name ?? other.slug }))
+    .sort((a, b) => a.name.localeCompare(b.name));
 
   const articleSchema = buildArticleSchema({
     title: `Mobile Notary Fees in ${fee.name} (2026): What to Charge`,
@@ -259,6 +263,26 @@ export default async function StateFeesPage({ params }: PageProps) {
               </Link>
             </div>
           </div>
+
+          <nav aria-label="Mobile notary fees in other states" className="mt-10">
+            <h3 className="text-xl font-bold text-notary-navy mb-4">Mobile Notary Fees in Other States</h3>
+            <ul className="flex flex-wrap gap-x-5 gap-y-2 list-none pl-0">
+              {otherStates.map((other) => (
+                <li key={other.slug} className="m-0">
+                  <Link href={`/mobile-notary-fees/${other.slug}`} className="text-notary-gold hover:underline font-semibold">
+                    {other.name}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <p className="text-gray-600 text-sm mt-4">
+              Hiring a notary rather than setting rates? See{' '}
+              <Link href="/mobile-notary-cost" className="text-notary-gold hover:underline">
+                how much a mobile notary costs
+              </Link>
+              .
+            </p>
+          </nav>
         </div>
       </article>
     </div>
