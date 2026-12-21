@@ -159,6 +159,9 @@ export default function MobileNotaryCostEstimator() {
             ({money(result.notarial)} for {signatures} signature{signatures === 1 ? "" : "s"}). The rest is the travel
             fee{setting === "facility" ? " and the extra time a facility visit takes" : ""}
             {timing === "after-hours" ? ", with the usual after-hours premium" : ""}.
+            {state === "district-of-columbia"
+              ? " DC limits a notary's travel fee to the actual, reasonable cost of the trip, agreed in advance, so DC quotes often come in below this range."
+              : ""}
           </p>
         ) : (
           <p className="mt-3 text-gray-700">

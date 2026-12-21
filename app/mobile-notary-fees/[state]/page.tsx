@@ -146,7 +146,7 @@ export default async function StateFeesPage({ params }: PageProps) {
             <Link href="/how-much-to-charge-mobile-notary" className="text-notary-gold hover:underline">
               complete notary pricing guide
             </Link>
-            , which covers the full 50-state fee chart, travel fee structure, and pricing calculator.
+            , which covers the fee chart for all 50 states and DC, travel fee structure, and pricing calculator.
           </p>
 
           <h2 className="text-3xl font-bold text-notary-navy mt-12 mb-6">{fee.name}'s Notary Fee Cap</h2>
@@ -247,7 +247,7 @@ export default async function StateFeesPage({ params }: PageProps) {
             <div className="grid md:grid-cols-2 gap-6">
               <Link href="/how-much-to-charge-mobile-notary" className="block p-6 border-2 border-notary-gold hover:bg-gray-50 transition">
                 <h4 className="font-bold text-notary-navy mb-2">Complete Notary Pricing Guide</h4>
-                <p className="text-gray-600 text-sm">The full 50-state fee chart, travel fees, and pricing calculator</p>
+                <p className="text-gray-600 text-sm">The fee chart for all 50 states and DC, travel fees, and a pricing calculator</p>
               </Link>
               <Link href="/mobile-notary-fees" className="block p-6 border-2 border-notary-gold hover:bg-gray-50 transition">
                 <h4 className="font-bold text-notary-navy mb-2">Mobile Notary Fees by State</h4>

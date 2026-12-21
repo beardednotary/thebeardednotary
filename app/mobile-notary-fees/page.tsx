@@ -89,7 +89,7 @@ export default function MobileNotaryFeesHub() {
               <Link href="/how-much-to-charge-mobile-notary" className="text-notary-gold hover:underline font-semibold">
                 complete pricing guide
               </Link>{' '}
-              covers the fee cap for all 50 states.
+              covers the fee cap for all 50 states and DC.
             </p>
           </div>
         </div>

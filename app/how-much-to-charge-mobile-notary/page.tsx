@@ -36,7 +36,7 @@ export default function NotaryPricingGuide() {
       'Mobile notary costs $50-100 per appointment (signatures plus travel). State fees by state, loan signing rates, and what notaries actually earn in 2026.',
     path: '/how-much-to-charge-mobile-notary',
     image: '/images/notary-pricing-guide-featured.png',
-    dateModified: '2026-12-19',
+    dateModified: '2026-12-21',
   });
   const breadcrumbSchema = buildBreadcrumbSchema([
     { name: 'Home', url: getAbsoluteUrl('/') },
@@ -345,11 +345,11 @@ export default function NotaryPricingGuide() {
           <h2 className="text-3xl font-bold text-notary-navy mt-12 mb-6">Understanding State Maximum Fees</h2>
 
           <p className="text-gray-700 mb-6">
-            Every state sets a <strong>maximum fee</strong> you can charge per notarial act (signature). You can charge LESS than the maximum, but never more. Violating this can result in fines or loss of commission.
+            Most states (and DC) set a <strong>maximum fee</strong> you can charge per notarial act (signature). You can charge LESS than the maximum, but never more. Violating this can result in fines or loss of commission.
           </p>
 
           <div className="bg-gray-50 p-6 mb-8 rounded">
-  <h3 className="text-2xl font-bold text-notary-navy mb-4">State Maximum Notary Fees (All 50 States)</h3>
+  <h3 className="text-2xl font-bold text-notary-navy mb-4">State Maximum Notary Fees (All 50 States + DC)</h3>
   <p className="text-gray-700 mb-4">
     These are the <strong>maximum fees per notarial act</strong> (per signature) set by each state. Notaries can charge less, but never more.
     Highlighted states link to a dedicated page with typical local pricing, not just the legal cap — see the full{' '}

@@ -17,6 +17,7 @@ export const stateFees: StateFeeEntry[] = [
   { name: 'Colorado', slug: 'colorado', acknowledgmentFee: '$15', juratFee: '$15', feeNotes: 'Electronic: $25' },
   { name: 'Connecticut', slug: 'connecticut', acknowledgmentFee: '$10', juratFee: '$10', feeNotes: 'Raised from $5 on 7/1/2026' },
   { name: 'Delaware', slug: 'delaware', acknowledgmentFee: '$5', juratFee: '$5', feeNotes: 'Low fee state' },
+  { name: 'District of Columbia', slug: 'district-of-columbia', acknowledgmentFee: '$5', juratFee: '$5', feeNotes: 'Remote $25; travel at actual cost' },
   { name: 'Florida', slug: 'florida', acknowledgmentFee: '$10', juratFee: '$10', feeNotes: 'Online: $25' },
   { name: 'Georgia', slug: 'georgia', acknowledgmentFee: '$2', juratFee: '$2', feeNotes: 'Lowest fees, rely on travel' },
   { name: 'Hawaii', slug: 'hawaii', acknowledgmentFee: '$5', juratFee: '$5', feeNotes: 'Standard rate' },

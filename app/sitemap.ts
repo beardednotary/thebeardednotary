@@ -18,7 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/best-printers-for-notaries', changeFrequency: 'monthly', priority: 0.9, lastModified: new Date('2026-12-08') },
     { path: '/best-portable-printers-for-notaries', changeFrequency: 'monthly', priority: 0.9, lastModified: new Date('2026-12-08') },
     { path: '/best-scanners-for-notaries', changeFrequency: 'monthly', priority: 0.9, lastModified: new Date('2026-12-08') },
-    { path: '/how-much-to-charge-mobile-notary', changeFrequency: 'monthly', priority: 0.9, lastModified: new Date('2026-12-19') },
+    { path: '/how-much-to-charge-mobile-notary', changeFrequency: 'monthly', priority: 0.9, lastModified: new Date('2026-12-21') },
     { path: '/business-email-for-notaries', changeFrequency: 'monthly', priority: 0.85, lastModified: new Date('2026-07-29') },
     { path: '/payment-methods-for-notaries', changeFrequency: 'monthly', priority: 0.85, lastModified: new Date('2026-07-29') },
     { path: '/first-30-days-new-notary', changeFrequency: 'monthly', priority: 0.85, lastModified: new Date('2026-07-17') },
