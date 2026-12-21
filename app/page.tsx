@@ -37,10 +37,10 @@ export default function Home() {
       date: "Updated August 2026"
     },
     {
-      title: "Notary Tax Deductions & the Self-Employment Tax Exemption (2026)",
+      title: "Notary Tax Deductions & SE Tax Exemption: Filing Your 2026 Return",
       slug: "notary-tax-deductions",
-      excerpt: "The notarial-fee self-employment tax exemption explained correctly, plus the full list of notary and loan signing agent tax deductions by category.",
-      date: "Updated September 2026"
+      excerpt: "How to claim the notary self-employment tax exemption, both 2026 mileage rates, the new $2,000 1099 threshold, and every deduction by category.",
+      date: "Updated December 2026"
     },
     {
       title: "Notary E&O Insurance: Where to Get It and What It Costs (2026)",

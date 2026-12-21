@@ -8,26 +8,26 @@ import JsonLd from '../../components/JsonLd';
 import { buildArticleSchema, buildBreadcrumbSchema, buildFaqSchema, getAbsoluteUrl } from '../../lib/schema';
 
 export const metadata: Metadata = {
-  title: 'Notary Tax Deductions & the Self-Employment Tax Exemption (2026) | The Bearded Notary',
-  description: 'The notarial-fee self-employment tax exemption explained correctly, plus a full breakdown of notary and loan signing agent tax deductions by category.',
+  title: 'Notary Tax Deductions & SE Tax Exemption: Filing Your 2026 Return | The Bearded Notary',
+  description: 'Filing your 2026 taxes as a notary or loan signing agent: how to claim the notary self-employment tax exemption ("EN" or "Exempt-Notary"), both 2026 mileage rates, the new $2,000 1099 threshold, and every deduction by category.',
   alternates: {
     canonical: '/notary-tax-deductions',
   },
   openGraph: {
-    title: 'Notary Tax Deductions & the Self-Employment Tax Exemption',
-    description: 'What notarial fees are actually exempt from self-employment tax, and the full list of deductible notary business expenses.',
+    title: 'Notary Tax Deductions & SE Tax Exemption: Filing Your 2026 Return',
+    description: 'Filing your 2026 taxes as a notary or loan signing agent: how to claim the notary self-employment tax exemption ("EN" or "Exempt-Notary"), both 2026 mileage rates, the new $2,000 1099 threshold, and every deduction by category.',
     images: ['/images/notary-pricing-guide-featured.png'],
   },
 };
 
 export default function NotaryTaxDeductions() {
   const articleSchema = buildArticleSchema({
-    title: 'Notary Tax Deductions & the Self-Employment Tax Exemption (2026)',
+    title: 'Notary Tax Deductions & SE Tax Exemption: Filing Your 2026 Return',
     description:
-      'The notarial-fee self-employment tax exemption explained correctly, plus a full breakdown of notary and loan signing agent tax deductions by category.',
+      'Filing your 2026 taxes as a notary or loan signing agent: how to claim the notary self-employment tax exemption ("EN" or "Exempt-Notary"), both 2026 mileage rates, the new $2,000 1099 threshold, and every deduction by category.',
     path: '/notary-tax-deductions',
     image: '/images/notary-pricing-guide-featured.png',
-    dateModified: '2026-09-11',
+    dateModified: '2026-12-21',
   });
   const breadcrumbSchema = buildBreadcrumbSchema([
     { name: 'Home', url: getAbsoluteUrl('/') },
@@ -37,7 +37,22 @@ export default function NotaryTaxDeductions() {
     {
       question: 'Are notary fees exempt from self-employment tax?',
       answer:
-        'Only the fee for the notarial act itself (an acknowledgment or jurat) is generally exempt from self-employment tax under federal rules. Travel fees, printing, document handling, administrative charges, and loan signing service fees are not exempt and remain subject to self-employment tax.',
+        'Yes. The IRS says fees for services you perform as a notary public are reported on Schedule C but are not subject to self-employment tax. The safe reading is that this covers your notarial fees themselves; travel fees, printing, courier work, and loan signing service fees are best treated as regular self-employment income.',
+    },
+    {
+      question: 'How do I claim the notary exemption on my tax return?',
+      answer:
+        'Report your notary fees on Schedule C. If notary fees were your only self-employment income, check box 3 on Schedule 2 (Form 1040), line 4, enter "EN", and do not file Schedule SE. If you had $400 or more of other self-employment earnings, enter "Exempt-Notary" and your net notary profit on the dotted line next to Schedule SE, line 3, and subtract it there.',
+    },
+    {
+      question: 'What mileage rate do I use for my 2026 taxes?',
+      answer:
+        'Two rates: 72.5 cents per mile for business miles driven January 1 through June 30, 2026, and 76 cents per mile for July 1 through December 31, 2026, after the IRS raised the rate mid-year.',
+    },
+    {
+      question: 'Will I get a 1099 from every signing company?',
+      answer:
+        'Probably not. For 2026, a company only has to send a 1099-NEC once it pays you $2,000 or more in the year (up from $600). You still have to report all of your income, with or without a 1099.',
     },
     {
       question: 'Does this exemption depend on whether I call myself a notary or a loan signing agent?',
@@ -58,7 +73,7 @@ export default function NotaryTaxDeductions() {
 
   return (
     <div className="min-h-screen bg-white">
-      <ArticleHeader title="Notary Tax Deductions & the Self-Employment Tax Exemption" eyebrow="Updated September 2026" />
+      <ArticleHeader title="Notary Tax Deductions & the Self-Employment Tax Exemption" eyebrow="Updated December 2026 for 2026 tax returns" />
 
       <article className="max-w-4xl mx-auto px-4 py-12">
         <JsonLd data={[articleSchema, breadcrumbSchema, faqSchema]} />
@@ -66,7 +81,8 @@ export default function NotaryTaxDeductions() {
         <div className="prose prose-lg max-w-none">
           <p className="text-xl text-gray-700 mb-8 font-semibold">
             There's one tax rule specific to notaries that most general small-business tax content never mentions,
-            plus the full list of deductions that apply to running a notary or loan signing business.
+            plus the full list of deductions that apply to running a notary or loan signing business. This version is
+            updated for the 2026 tax year, the return you file in early 2027.
           </p>
 
           <AuthorByline className="mb-8" />
@@ -80,12 +96,33 @@ export default function NotaryTaxDeductions() {
             </p>
           </div>
 
+          <div className="bg-yellow-50 border-l-4 border-yellow-500 p-6 mb-8">
+            <h2 className="text-2xl font-bold text-notary-navy mb-3">What&apos;s Different on Your 2026 Return</h2>
+            <ul className="space-y-2 text-gray-800">
+              <li>
+                <strong>Two mileage rates.</strong> The IRS raised the business rate mid-year: 72.5¢ per mile for
+                January–June 2026 and 76¢ per mile for July–December 2026. Your mileage log needs dates so you can
+                split the miles.
+              </li>
+              <li>
+                <strong>Fewer 1099s.</strong> For 2026, companies only have to send a 1099-NEC once they pay you $2,000
+                or more in the year (it used to be $600). Smaller signing services may not send one, but that income is
+                still taxable. Total it from your own records and bank deposits.
+              </li>
+              <li>
+                <strong>Last 2026 estimated payment.</strong> The fourth-quarter estimated tax payment for 2026 is due
+                January 15, 2027.
+              </li>
+            </ul>
+          </div>
+
           <h2 className="text-3xl font-bold text-notary-navy mt-12 mb-6">The Notarial Fee Exemption (Get This Part Right)</h2>
 
           <p className="text-gray-700 mb-6">
-            The IRS Taxpayer Advocate Service confirms it directly: fees you earn for performing an official
-            notarial act — an acknowledgment or a jurat — are generally not subject to self-employment tax. That's a
-            real, meaningful exemption. But it's narrower than a lot of notary content makes it sound.
+            The IRS says it directly in Publication 334: fees you receive for services you perform as a notary
+            public are reported on Schedule C, but they are not subject to self-employment tax. That&apos;s a real,
+            meaningful exemption (self-employment tax is 15.3% on most of your profit). But it&apos;s narrower than a
+            lot of notary content makes it sound.
           </p>
 
           <div className="bg-blue-50 border-2 border-blue-500 p-8 mb-8 rounded">
@@ -105,13 +142,37 @@ export default function NotaryTaxDeductions() {
             effect is similar, but the underlying rule is about the fee type, not the title.
           </p>
 
-          <p className="text-gray-700 mb-8">
-            You still have to report notarial fees as income — they're just excluded from the self-employment tax
-            calculation specifically. This gets reported on Schedule C (Profit or Loss from Business), with Schedule
-            SE (Self-Employment Tax) being where the exemption is actually applied. The IRS's own guidance points to
-            Publication 334 and Tax Topic 554 for the details, and recommends reviewing the Schedule SE instructions
-            carefully if notarial fees are your only Schedule C income.
+          <p className="text-gray-700 mb-6">
+            The IRS doesn&apos;t spell out exactly where notary services end and the rest of a signing begins. Treating
+            only the notarial fees as exempt is the conservative reading, and it&apos;s the one that won&apos;t leave you
+            owing back self-employment tax if you&apos;re ever asked to justify it. If a big share of your income is in
+            a gray area, that&apos;s worth a conversation with a tax professional.
           </p>
+
+          <p className="text-gray-700 mb-6">
+            You still report notarial fees as income and still pay income tax on them. They&apos;re only left out of
+            the self-employment tax calculation. Here&apos;s how the Schedule SE instructions say to do it:
+          </p>
+
+          <div className="bg-blue-50 border-2 border-blue-500 p-8 mb-8 rounded">
+            <h3 className="text-xl font-bold text-notary-navy mb-4">How to claim it on your return</h3>
+            <div className="space-y-3 text-gray-700">
+              <p>
+                <strong>Notary fees were your only self-employment income:</strong> report them on Schedule C, then on
+                Schedule 2 (Form 1040), line 4, check box 3 and enter &quot;EN&quot;. Don&apos;t file Schedule SE.
+              </p>
+              <p>
+                <strong>You also had $400 or more of other self-employment earnings</strong> (signing fees, travel,
+                printing): on Schedule SE, write &quot;Exempt—Notary&quot; and your net profit as a notary on the dotted
+                line to the left of line 3, then subtract that amount on line 3.
+              </p>
+              <p className="text-sm">
+                Note that the exempt amount is your <em>net profit</em> as a notary, not your gross fees, so expenses
+                tied to your notary work reduce it. Tax software usually handles this through the Schedule SE section.
+                Look for the notary option rather than entering it by hand.
+              </p>
+            </div>
+          </div>
 
           <div className="bg-gray-50 border-2 border-notary-gold/40 p-6 mb-8 rounded">
             <h3 className="text-xl font-bold text-notary-navy mb-3">Why your recordkeeping has to separate these</h3>
@@ -165,12 +226,13 @@ export default function NotaryTaxDeductions() {
             <li>Lodging, meals, and car rental for trips that take you away from home overnight on business</li>
           </ul>
           <p className="text-gray-700 mb-8">
-            Mileage has its own record-keeping rules and a rate that changes annually (and changed mid-year in
-            2026). Rather than restate a rate here that will go stale, see the full{' '}
+            For your 2026 return, use 72.5¢ per mile for business miles driven January through June and 76¢ per mile
+            for July through December. The IRS raised the rate mid-year, so a single rate for the whole year gets it
+            wrong. The{' '}
             <Link href="/mileage-tracking-for-notaries" className="text-notary-gold hover:underline font-semibold">
               mileage tracking and deduction guide
             </Link>{' '}
-            for the current rate, what qualifies, and a deduction calculator.
+            has a calculator that splits the two, plus what counts as a business mile and what your log needs to show.
           </p>
 
           <h3 className="text-2xl font-bold text-notary-navy mt-10 mb-4">4. Marketing Expenses</h3>
@@ -184,15 +246,71 @@ export default function NotaryTaxDeductions() {
             <li>Business meals with clients or referral partners (typically limited to 50% of the cost)</li>
           </ul>
 
+          <h2 className="text-3xl font-bold text-notary-navy mt-12 mb-6">Before You File: 2026 Checklist</h2>
+
+          <ul className="list-disc pl-6 text-gray-700 space-y-2 mb-8">
+            <li>
+              <strong>Total your income by type.</strong> Separate notarial fees from signing, travel, printing, and
+              courier fees. Your journal shows the notarial fees, and your invoices or bank deposits show the rest.
+            </li>
+            <li>
+              <strong>Match your 1099-NECs against your records.</strong> Companies that paid you under $2,000 in 2026
+              may not send one, so don&apos;t use 1099s as your income total.
+            </li>
+            <li>
+              <strong>Split your mileage at June 30.</strong> Miles through June 30 at 72.5¢, miles from July 1 at 76¢.
+            </li>
+            <li>
+              <strong>Gather receipts by category:</strong> commission, bond, stamp and journal, E&amp;O insurance,
+              training, supplies, printer and toner, phone, software, and marketing.
+            </li>
+            <li>
+              <strong>Make the January 15, 2027 estimated payment</strong> if you&apos;ve been paying quarterly.
+            </li>
+            <li>
+              <strong>Claim the notary exemption</strong> using &quot;EN&quot; or &quot;Exempt—Notary&quot; as described
+              above, if you had notarial fee income.
+            </li>
+          </ul>
+
           <h2 className="text-3xl font-bold text-notary-navy mt-12 mb-6">Frequently Asked Questions</h2>
 
           <div className="space-y-6 mb-12">
             <div className="bg-gray-50 p-6 rounded">
               <h3 className="text-xl font-bold text-notary-navy mb-3">Are notary fees exempt from self-employment tax?</h3>
               <p className="text-gray-700">
-                Only the fee for the notarial act itself (an acknowledgment or jurat) is generally exempt. Travel
-                fees, printing, document handling, administrative charges, and loan signing service fees are not
-                exempt and remain subject to self-employment tax.
+                Yes. The IRS says fees for services you perform as a notary public are reported on Schedule C but
+                aren&apos;t subject to self-employment tax. The safe reading is that this covers your notarial fees
+                themselves. Travel fees, printing, courier work, and loan signing service fees are best treated as
+                regular self-employment income.
+              </p>
+            </div>
+
+            <div className="bg-gray-50 p-6 rounded">
+              <h3 className="text-xl font-bold text-notary-navy mb-3">How do I claim the notary exemption on my tax return?</h3>
+              <p className="text-gray-700">
+                Report your notary fees on Schedule C. If they were your only self-employment income, check box 3 on
+                Schedule 2 (Form 1040), line 4, enter &quot;EN&quot;, and don&apos;t file Schedule SE. If you had $400
+                or more of other self-employment earnings, enter &quot;Exempt—Notary&quot; and your net notary profit on
+                the dotted line next to Schedule SE, line 3, and subtract it there.
+              </p>
+            </div>
+
+            <div className="bg-gray-50 p-6 rounded">
+              <h3 className="text-xl font-bold text-notary-navy mb-3">What mileage rate do I use for my 2026 taxes?</h3>
+              <p className="text-gray-700">
+                Two rates: 72.5¢ per mile for business miles driven January 1 through June 30, 2026, and 76¢ per mile
+                for July 1 through December 31, 2026. The{' '}
+                <Link href="/mileage-tracking-for-notaries" className="text-notary-gold hover:underline">mileage calculator</Link>{' '}
+                splits them for you.
+              </p>
+            </div>
+
+            <div className="bg-gray-50 p-6 rounded">
+              <h3 className="text-xl font-bold text-notary-navy mb-3">Will I get a 1099 from every signing company?</h3>
+              <p className="text-gray-700">
+                Probably not. For 2026, a company only has to send a 1099-NEC once it pays you $2,000 or more in the
+                year (up from $600). You still have to report all of your income, with or without a 1099.
               </p>
             </div>
 
