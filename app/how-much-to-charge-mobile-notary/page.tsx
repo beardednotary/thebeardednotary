@@ -454,7 +454,11 @@ export default function NotaryPricingGuide() {
           </div>
 
           <p className="text-gray-700 mb-6">
-            <strong>Pro tip:</strong> Build your travel fee into your quote. Instead of saying "$15 notary fee + $35 travel," say "Mobile notary appointment: $50 total" (for 1-2 signatures). Simpler for clients, same money for you.
+            <strong>Pro tip:</strong> Show the notary fee, the travel fee, and the total. For example: &ldquo;Two signatures at $10 each: $20. Travel: $35. Total: $55.&rdquo; Several states require you to list or disclose travel separately, and some limit what you can charge for it. The{' '}
+            <Link href="/notary-price-list-maker" className="text-notary-gold hover:underline">
+              price list and quote maker
+            </Link>{' '}
+            shows your state&apos;s travel rule and does the math for you.
           </p>
 
           <h2 className="text-3xl font-bold text-notary-navy mt-12 mb-6">Loan Signing Fees (The Big Money)</h2>
