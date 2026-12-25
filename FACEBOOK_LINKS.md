@@ -12,6 +12,8 @@ Rules of thumb:
   sequence takes it from there.
 - **Disclose** when the page has affiliate links: "full disclosure, I earn a small commission if
   you buy through my guide."
+- **Say whether it's a post or a comment:** add `&utm_content=post` or `&utm_content=comment` to the end
+  of any link below. Ready-to-paste drafts and each group's link rules are in SOCIAL_POSTS.md.
 
 | Post type | Link |
 |---|---|
