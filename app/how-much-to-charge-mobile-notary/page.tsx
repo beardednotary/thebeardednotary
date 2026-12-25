@@ -203,6 +203,12 @@ export default function NotaryPricingGuide() {
               <p className="text-sm font-semibold uppercase tracking-[0.15em] text-notary-gold mb-2">Setting your own rates?</p>
               <ul className="space-y-2 text-gray-700">
                 <li>
+                  <Link href="/notary-price-list-maker" className="font-semibold text-notary-navy hover:underline">
+                    Price list and quote maker
+                  </Link>{' '}
+                  - fill in your rates and print
+                </li>
+                <li>
                   <Link href="/signing-offer-calculator" className="font-semibold text-notary-navy hover:underline">
                     Signing offer calculator
                   </Link>{' '}

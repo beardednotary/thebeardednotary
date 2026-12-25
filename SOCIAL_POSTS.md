@@ -213,7 +213,7 @@ https://thebeardednotary.com/signing-offer-calculator?utm_source=reddit&utm_medi
 
 **First comment (skip in Start & Grow):**
 
-> Here's the list of 10 free places to get listed, with what to fill in on each: https://thebeardednotary.com/free-marketing-sites-notaries?utm_source=facebook&utm_medium=group&utm_campaign=marketing&utm_content=post
+> Here's a list of places to get listed, with what each one costs and who searches it: https://thebeardednotary.com/free-marketing-sites-notaries?utm_source=facebook&utm_medium=group&utm_campaign=marketing&utm_content=post
 
 ---
 

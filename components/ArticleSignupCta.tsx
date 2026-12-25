@@ -23,6 +23,11 @@ const copyBySource: Record<
     description: "Knowing which offers to take is half of it. The action plan covers pricing, gear, and finding the clients who pay what you're worth.",
     buttonLabel: "Send my action plan",
   },
+  "price-list-maker-article": {
+    heading: "Get the Free First 30 Days Action Plan",
+    description: "You have your prices. The action plan covers the next steps: getting listed, finding clients, and booking your first appointments.",
+    buttonLabel: "Send my action plan",
+  },
   "pricing-guide-mid": {
     heading: "Setting your rates? Get the free First 30 Days Action Plan",
     description: "Pricing is step one. The action plan walks new notaries through gear, marketing, and landing the first clients who pay those rates.",

@@ -24,6 +24,7 @@ Rules of thumb:
 | "Which scanner?" / scan-back questions | https://thebeardednotary.com/best-scanners-for-notaries?utm_source=facebook&utm_medium=group&utm_campaign=scanners |
 | "Would you take this offer?" / "Is $X enough?" | https://thebeardednotary.com/signing-offer-calculator?utm_source=facebook&utm_medium=group&utm_campaign=offer-calculator |
 | "What should I charge?" | https://thebeardednotary.com/how-much-to-charge-mobile-notary?utm_source=facebook&utm_medium=group&utm_campaign=pricing |
+| "Does anyone have a price sheet?" / "How do I send a quote?" | https://thebeardednotary.com/notary-price-list-maker?utm_source=facebook&utm_medium=group&utm_campaign=price-list |
 | State fee questions (example: Florida) | https://thebeardednotary.com/mobile-notary-fees/florida?utm_source=facebook&utm_medium=group&utm_campaign=state-fees |
 | "How do I get clients?" | https://thebeardednotary.com/free-marketing-sites-notaries?utm_source=facebook&utm_medium=group&utm_campaign=marketing |
 | "Who should I market to?" | https://thebeardednotary.com/target-industries-for-notaries?utm_source=facebook&utm_medium=group&utm_campaign=industries |

@@ -49,6 +49,12 @@ export default function Home() {
       date: "Updated September 2026"
     },
     {
+      title: "Free Notary Price List Template & Quote Maker",
+      slug: "notary-price-list-maker",
+      excerpt: "Pick your state, set your travel fees, and print a clean price list or customer quote. Free, no signup.",
+      date: "New December 2026"
+    },
+    {
       title: "Signing Offer Calculator: Is This Loan Signing Worth It?",
       slug: "signing-offer-calculator",
       excerpt: "Enter the fee, miles, pages, and time to see what a signing offer really pays per hour, plus the fee to counter with.",
@@ -67,10 +73,10 @@ export default function Home() {
       date: "Updated September 2026"
     },
     {
-      title: "10 Free Sites to Market Your Notary Business (2026)",
+      title: "Where to List Your Notary Business: Free Sites and Directories",
       slug: "free-marketing-sites-notaries",
-      excerpt: "List your mobile notary business on 10 free sites, including Google Business Profile, Yelp, and Bing Places, and keep your info consistent.",
-      date: "Updated July 2026"
+      excerpt: "Compare 17 places to get listed by cost, screening, and who searches them. Most have a free listing.",
+      date: "Updated December 2026"
     },
     {
       title: "Target Industries for Notaries: Where to Find Your Best Clients",
@@ -188,6 +194,7 @@ export default function Home() {
       text: "Learn what to charge, what to track, and how to make sure the work is actually worth your time.",
       links: [
         { href: "/how-much-to-charge-mobile-notary", label: "Notary Pricing Guide" },
+        { href: "/notary-price-list-maker", label: "Price List and Quote Maker" },
         { href: "/smart-money-management-for-notaries", label: "Smart Money Management for Notaries" }
       ]
     },
@@ -195,7 +202,7 @@ export default function Home() {
       title: "Client Acquisition",
       text: "Get found more easily, choose better target clients, and build momentum beyond friends-and-family referrals.",
       links: [
-        { href: "/free-marketing-sites-notaries", label: "Free Marketing Sites for Notaries" },
+        { href: "/free-marketing-sites-notaries", label: "Where to List Your Notary Business" },
         { href: "/target-industries-for-notaries", label: "Target Industries for Notaries" }
       ]
     }

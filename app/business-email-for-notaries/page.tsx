@@ -333,7 +333,7 @@ export default function BusinessEmailForNotariesPage() {
                 <p className="text-gray-600 text-sm">Use this after your email setup so the rest of your first month stays organized</p>
               </Link>
               <Link href="/free-marketing-sites-notaries" className="block p-6 border-2 border-notary-gold hover:bg-gray-50 transition">
-                <h4 className="font-bold text-notary-navy mb-2">10 Free Sites to Market Your Notary Business</h4>
+                <h4 className="font-bold text-notary-navy mb-2">Where to List Your Notary Business</h4>
                 <p className="text-gray-600 text-sm">Use your new business email on your listings and profile setup</p>
               </Link>
               <Link href="/how-to-become-a-notary-in-california" className="block p-6 border-2 border-notary-gold hover:bg-gray-50 transition">

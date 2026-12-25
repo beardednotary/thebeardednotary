@@ -783,7 +783,7 @@ export default function HowToBecomeNotaryCalifornia() {
             <div className="bg-gray-50 p-6 rounded">
               <h3 className="text-xl font-bold text-notary-navy mb-3">2. Market Your Services</h3>
               <ul className="list-disc pl-6 text-gray-700 space-y-2">
-                <li>List yourself on free sites like Yelp, Bing, Nextdoor (see our <Link href="/free-marketing-sites-notaries" className="text-notary-gold hover:underline">10 free marketing sites</Link>)</li>
+                <li>List yourself on free sites like Yelp, Bing, Nextdoor (see our <Link href="/free-marketing-sites-notaries" className="text-notary-gold hover:underline">listing site guide</Link>)</li>
                 <li>Join local Facebook groups and introduce yourself</li>
                 <li>Network with real estate agents, law firms, senior living facilities</li>
                 <li>Post on Craigslist under Legal Services</li>

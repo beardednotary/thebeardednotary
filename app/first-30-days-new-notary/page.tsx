@@ -282,7 +282,7 @@ export default function First30DaysNewNotary() {
             </p>
 
             <div className="bg-white p-4 mb-4">
-              <h4 className="font-bold text-notary-navy mb-2">10 Free Sites (Budget 2-3 hours):</h4>
+              <h4 className="font-bold text-notary-navy mb-2">10 Places to Start (Budget 2-3 hours):</h4>
               <ol className="list-decimal pl-6 space-y-1 text-gray-700 text-sm">
                 <li>Google Business Profile (already done!)</li>
                 <li>Yelp for Business</li>
@@ -290,13 +290,13 @@ export default function First30DaysNewNotary() {
                 <li>Bing Places</li>
                 <li>Nextdoor Business</li>
                 <li>YellowPages.com</li>
-                <li>Superpages.com</li>
-                <li>CitySearch.com</li>
+                <li>American Association of Notaries Locator</li>
+                <li>MobileNotaryNet</li>
                 <li>LinkedIn Company Page</li>
                 <li>Local Chamber of Commerce</li>
               </ol>
               <p className="text-gray-700 mt-3">
-                <strong>Complete guide for keeping your business info matched across listings:</strong> <Link href="/free-marketing-sites-notaries" className="text-notary-gold hover:underline font-semibold">10 Free Sites to Market Your Notary Business</Link>
+                <strong>Complete guide for keeping your business info matched across listings:</strong> <Link href="/free-marketing-sites-notaries" className="text-notary-gold hover:underline font-semibold">Where to List Your Notary Business</Link>
               </p>
             </div>
 
@@ -853,7 +853,7 @@ export default function First30DaysNewNotary() {
                 <p className="text-gray-600 text-sm">Everything you need to get started</p>
               </Link>
               <Link href="/free-marketing-sites-notaries" className="block p-6 border-2 border-notary-gold hover:bg-gray-50 transition">
-                <h4 className="font-bold text-notary-navy mb-2">10 Free Marketing Sites</h4>
+                <h4 className="font-bold text-notary-navy mb-2">Where to List Your Notary Business</h4>
                 <p className="text-gray-600 text-sm">Where to list your business (with NAP tips)</p>
               </Link>
               <Link href="/target-industries-for-notaries" className="block p-6 border-2 border-notary-gold hover:bg-gray-50 transition">

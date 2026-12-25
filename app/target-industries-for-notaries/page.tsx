@@ -410,7 +410,7 @@ export default function TargetIndustriesNotaries() {
             <h3 className="text-2xl font-bold text-notary-navy mb-6">Keep Going</h3>
             <div className="grid md:grid-cols-2 gap-6">
               <Link href="/free-marketing-sites-notaries" className="block p-6 border-2 border-notary-gold hover:bg-gray-50 transition">
-                <h4 className="font-bold text-notary-navy mb-2">10 Free Sites to Market Your Notary Business</h4>
+                <h4 className="font-bold text-notary-navy mb-2">Where to List Your Notary Business</h4>
                 <p className="text-gray-600 text-sm">Get listed where clients are already looking for notaries</p>
               </Link>
               <Link href="/document-types-notaries-glossary" className="block p-6 border-2 border-notary-gold hover:bg-gray-50 transition">

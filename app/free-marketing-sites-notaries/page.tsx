@@ -5,57 +5,59 @@ import AffiliateDisclosure from '../../components/AffiliateDisclosure';
 import ArticleHeader from '../../components/ArticleHeader';
 import AuthorByline from '../../components/AuthorByline';
 import JsonLd from '../../components/JsonLd';
-import { buildArticleSchema, buildBreadcrumbSchema, getAbsoluteUrl } from '../../lib/schema';
+import ListingDirectory from '../../components/ListingDirectory';
+import { LISTINGS_CHECKED, listingSites } from '../../lib/listingSites';
+import { buildArticleSchema, buildBreadcrumbSchema, buildItemListSchema, getAbsoluteUrl } from '../../lib/schema';
+
+const TITLE = 'Where to List Your Notary Business: Free Sites and Directories (2026)';
+const DESCRIPTION =
+  'Compare 17 places to list your notary business, 13 with a free listing. See the cost, screening rules, and who searches each one, from Google to notary directories.';
 
 export const metadata: Metadata = {
-  title: '10 Free Sites to Market Your Notary Business (2026 Guide) | The Bearded Notary',
-  description: 'List your mobile notary business on 10 free sites, including Google Business Profile, Yelp, and Bing Places, and keep your business info consistent.',
+  title: `${TITLE} | The Bearded Notary`,
+  description: DESCRIPTION,
   alternates: {
     canonical: '/free-marketing-sites-notaries',
   },
   openGraph: {
-    title: '10 Free Sites to Market Your Notary Business (2026)',
-    description: 'Free business listing sites every mobile notary should use, plus profile setup tips that help clients find you.',
-    images: ['/images/free-marketing-sites-notaries.png'],
+    title: TITLE,
+    description: 'Free and paid places to list your notary business, compared by cost, screening, and who searches them.',
+    images: ['/images/bearded-notary-logo.png'],
   },
 };
 
 export default function FreeMarketingSitesNotaries() {
   const articleSchema = buildArticleSchema({
-    title: '10 Free Sites to Market Your Notary Business (2026)',
-    description:
-      'List your mobile notary business on 10 free sites, including Google Business Profile, Yelp, and Bing Places, and keep your business info consistent.',
+    title: TITLE,
+    description: DESCRIPTION,
     path: '/free-marketing-sites-notaries',
-    image: '/images/free-marketing-sites-notaries.png',
-    dateModified: '2026-07-15',
+    image: '/images/bearded-notary-logo.png',
+    dateModified: '2026-12-25',
   });
   const breadcrumbSchema = buildBreadcrumbSchema([
     { name: 'Home', url: getAbsoluteUrl('/') },
-    { name: 'Free Marketing Sites for Notaries', url: getAbsoluteUrl('/free-marketing-sites-notaries') },
+    { name: 'Where to List Your Notary Business', url: getAbsoluteUrl('/free-marketing-sites-notaries') },
   ]);
+
+  const listSchema = buildItemListSchema({
+    title: 'Places to list a notary business',
+    path: '/free-marketing-sites-notaries',
+    items: listingSites.map((site) => ({ name: site.name, url: site.url })),
+  });
 
   return (
     <div className="min-h-screen bg-white">
-      <ArticleHeader title="10 Free Sites to Market Your Notary Business (2026)" />
+      <ArticleHeader title="Where to List Your Notary Business (2026)" eyebrow="Updated December 2026" />
 
       {/* Article Content */}
       <article className="max-w-4xl mx-auto px-4 py-12">
-        <JsonLd data={[articleSchema, breadcrumbSchema]} />
+        <JsonLd data={[articleSchema, breadcrumbSchema, listSchema]} />
         
-        {/* Featured Image */}
-        <div className="my-8">
-          <img 
-            src="/images/free-marketing-sites-notaries.png"
-            alt="10 free sites to market your notary business"
-            className="w-full rounded shadow-lg"
-          />
-        </div>
-
         <div className="prose prose-lg max-w-none">
           <AffiliateDisclosure className="mb-8" />
           
           <p className="text-xl text-gray-700 mb-8 font-semibold">
-            You've invested in your notary commission, gotten your <Link href="/mobile-notary-supplies" className="text-notary-gold hover:underline">supplies</Link>, and maybe even <Link href="/why-now-is-perfect-time-loan-signing-agent" className="text-notary-gold hover:underline">completed loan signing training</Link>. Now it's time to get clients. These 10 free business listing sites will put you in front of people actively searching for notary services.
+            You've invested in your notary commission, gotten your <Link href="/mobile-notary-supplies" className="text-notary-gold hover:underline">supplies</Link>, and maybe even <Link href="/why-now-is-perfect-time-loan-signing-agent" className="text-notary-gold hover:underline">completed loan signing training</Link>. Now you need clients who can find you. Compare {listingSites.length} places to get listed, most of them free, and start with the five marked &ldquo;Start here.&rdquo;
           </p>
 
           <div className="bg-blue-50 border-2 border-blue-500 p-6 mb-8 rounded">
@@ -106,228 +108,46 @@ export default function FreeMarketingSitesNotaries() {
             </p>
           </div>
 
-          <h2 className="text-3xl font-bold text-notary-navy mt-12 mb-6">The 10 Essential Free Listing Sites</h2>
+          <h2 className="text-3xl font-bold text-notary-navy mt-12 mb-4">Notary Listing Sites and Directories</h2>
+          <p className="text-gray-700 mb-4">
+            Filter by cost or by who you want to reach. Check off each place as you finish it, and this page will remember
+            on this device.
+          </p>
 
-          {/* Site 1: Google Business Profile */}
-          <div className="bg-gray-50 p-6 mb-6 rounded">
-            <h3 className="text-2xl font-bold text-notary-navy mb-3">
-              1. Google Business Profile (google.com/business)
-            </h3>
-            <p className="text-gray-700 mb-3">
-              <strong>Monthly Reach:</strong> 300+ million local searches
-            </p>
-            <p className="text-gray-700 mb-3">
-              This is #1 for a reason. When someone Googles "notary near me," you want to show up in the map results. Free, essential, and drives more clients than any other platform.
-            </p>
-            <div className="bg-white p-4 mt-3">
-              <p className="font-semibold text-notary-navy mb-2">Setup Tips:</p>
-              <ul className="list-disc pl-6 space-y-1 text-gray-700">
-                <li>Choose "Mobile business" if you travel to clients</li>
-                <li>Set service area (your cities/ZIP codes)</li>
-                <li>Add photos of your stamp, journal, professional headshot</li>
-                <li>Request reviews from every satisfied client</li>
-                <li>Post weekly updates (new services, hours, tips)</li>
-              </ul>
-            </div>
-          </div>
+          <ListingDirectory />
 
-          {/* Site 2: Yelp */}
-          <div className="bg-gray-50 p-6 mb-6 rounded">
-            <h3 className="text-2xl font-bold text-notary-navy mb-3">
-              2. Yelp (yelp.com/biz)
-            </h3>
-            <p className="text-gray-700 mb-3">
-              <strong>Monthly Reach:</strong> 100+ million local business reviews
-            </p>
-            <p className="text-gray-700 mb-3">
-              Yelp is huge for local services. Many people trust Yelp reviews more than Google. Free business listing, but encourage happy clients to leave reviews.
-            </p>
-            <div className="bg-white p-4 mt-3">
-              <p className="font-semibold text-notary-navy mb-2">Pro Tips:</p>
-              <ul className="list-disc pl-6 space-y-1 text-gray-700">
-                <li>Claim your business (it may already exist!)</li>
-                <li>Complete your profile 100% (Yelp favors complete profiles)</li>
-                <li>Upload 10+ photos</li>
-                <li>Respond to ALL reviews (good and bad)</li>
-                <li>Add your services (loan signings, general notary, mobile, etc.)</li>
-              </ul>
-            </div>
-          </div>
+          <p className="text-sm text-gray-600 mb-8">
+            Prices and rules checked {LISTINGS_CHECKED}. They change, so confirm on each site before you pay. No site paid
+            to be on this list.
+          </p>
 
-          {/* Site 3: Facebook Business */}
-          <div className="bg-gray-50 p-6 mb-6 rounded">
-            <h3 className="text-2xl font-bold text-notary-navy mb-3">
-              3. Facebook Business Page (business.facebook.com)
-            </h3>
-            <p className="text-gray-700 mb-3">
-              <strong>Monthly Reach:</strong> Highly-targeted local marketing
-            </p>
-            <p className="text-gray-700 mb-3">
-              Create a business page (separate from your personal profile). Facebook's local search is powerful, and you can run affordable ads later.
-            </p>
-            <div className="bg-white p-4 mt-3">
-              <p className="font-semibold text-notary-navy mb-2">Strategy:</p>
-              <ul className="list-disc pl-6 space-y-1 text-gray-700">
-                <li>Post 2-3 times per week (tips, behind-the-scenes, signings completed)</li>
-                <li>Join local Facebook groups ("Long Beach Business Owners")</li>
-                <li>Share educational content about when people need notaries</li>
-                <li>Enable messaging so clients can reach you easily</li>
-              </ul>
-            </div>
-          </div>
+          <h2 className="text-3xl font-bold text-notary-navy mt-12 mb-6">Skip or Double-Check These</h2>
+          <ul className="space-y-3 text-gray-700 mb-8">
+            <li>
+              <strong>123notary.com:</strong> a long-running signing agent directory, but the site wouldn&apos;t load when we
+              checked. Make sure it works, and ask what a listing costs now, before you sign up.
+            </li>
+            <li>
+              <strong>Apple Maps:</strong> Apple&apos;s rules say a mobile business the public can&apos;t visit doesn&apos;t
+              qualify as a location. It&apos;s worth adding if you have an office customers can walk into.
+            </li>
+            <li>
+              <strong>Any directory that calls you first:</strong> ask how many notary searches it gets in your ZIP code, and
+              whether you can cancel. If they can&apos;t answer, keep your money.
+            </li>
+          </ul>
 
-          {/* Site 4: Bing Places */}
-          <div className="bg-gray-50 p-6 mb-6 rounded">
-            <h3 className="text-2xl font-bold text-notary-navy mb-3">
-              4. Bing Places (bingplaces.com)
-            </h3>
-            <p className="text-gray-700 mb-3">
-              <strong>Monthly Reach:</strong> 2nd most popular search engine in US
-            </p>
-            <p className="text-gray-700 mb-3">
-              Don't sleep on Bing! It powers Yahoo search and is default on Windows PCs. Less competition than Google means easier ranking.
-            </p>
-            <div className="bg-white p-4 mt-3">
-              <p className="font-semibold text-notary-navy mb-2">Quick Win:</p>
-              <ul className="list-disc pl-6 space-y-1 text-gray-700">
-                <li>Sync from Google Business Profile (saves time)</li>
-                <li>Verify your listing</li>
-                <li>Add photos and hours</li>
-              </ul>
-            </div>
-          </div>
-
-          {/* Site 5: Nextdoor Business */}
-          <div className="bg-gray-50 p-6 mb-6 rounded">
-            <h3 className="text-2xl font-bold text-notary-navy mb-3">
-              5. Nextdoor Business (nextdoor.com/business)
-            </h3>
-            <p className="text-gray-700 mb-3">
-              <strong>Monthly Reach:</strong> Hyperlocal neighborhood network
-            </p>
-            <p className="text-gray-700 mb-3">
-              Perfect for mobile notaries! Nextdoor is where neighbors recommend local services. One recommendation can lead to 10+ referrals.
-            </p>
-            <div className="bg-white p-4 mt-3">
-              <p className="font-semibold text-notary-navy mb-2">Nextdoor Strategy:</p>
-              <ul className="list-disc pl-6 space-y-1 text-gray-700">
-                <li>Post helpful tips ("What documents need notarization?")</li>
-                <li>Offer neighbor discount (10% off first signing)</li>
-                <li>Ask satisfied clients to recommend you</li>
-                <li>Join as many nearby neighborhoods as possible</li>
-              </ul>
-            </div>
-          </div>
-
-          {/* Site 6: YellowPages/YP.com */}
-          <div className="bg-gray-50 p-6 mb-6 rounded">
-            <h3 className="text-2xl font-bold text-notary-navy mb-3">
-              6. YellowPages.com / YP.com
-            </h3>
-            <p className="text-gray-700 mb-3">
-              <strong>Monthly Reach:</strong> 29+ million monthly searches
-            </p>
-            <p className="text-gray-700 mb-3">
-              Yes, YellowPages still exists online! Still gets massive traffic from people searching for local services.
-            </p>
-            <div className="bg-white p-4 mt-3">
-              <p className="font-semibold text-notary-navy mb-2">Setup:</p>
-              <ul className="list-disc pl-6 space-y-1 text-gray-700">
-                <li>Claim your free business listing</li>
-                <li>Add hours, photos, service description</li>
-                <li>Select all relevant categories (Notary, Mobile Notary, Loan Signing)</li>
-              </ul>
-            </div>
-          </div>
-
-          {/* Site 7: Superpages */}
-          <div className="bg-gray-50 p-6 mb-6 rounded">
-            <h3 className="text-2xl font-bold text-notary-navy mb-3">
-              7. Superpages.com
-            </h3>
-            <p className="text-gray-700 mb-3">
-              <strong>Monthly Reach:</strong> 19+ million monthly searches
-            </p>
-            <p className="text-gray-700 mb-3">
-              Part of the YP network. Free listing that appears in both Superpages and YP.com searches.
-            </p>
-          </div>
-
-          {/* Site 8: CitySearch */}
-          <div className="bg-gray-50 p-6 mb-6 rounded">
-            <h3 className="text-2xl font-bold text-notary-navy mb-3">
-              8. CitySearch.com
-            </h3>
-            <p className="text-gray-700 mb-3">
-              <strong>Monthly Reach:</strong> 9+ million monthly searches
-            </p>
-            <p className="text-gray-700 mb-3">
-              Local business directory with good SEO. Your listing shows up in Google searches too.
-            </p>
-          </div>
-
-          {/* Site 9: LinkedIn Company Page */}
-          <div className="bg-gray-50 p-6 mb-6 rounded">
-            <h3 className="text-2xl font-bold text-notary-navy mb-3">
-              9. LinkedIn Company Page (linkedin.com)
-            </h3>
-            <p className="text-gray-700 mb-3">
-              <strong>Monthly Reach:</strong> 250+ million active users
-            </p>
-            <p className="text-gray-700 mb-3">
-              Often overlooked by notaries, but powerful for B2B connections. Law firms, real estate agents, and title companies find notaries on LinkedIn.
-            </p>
-            <div className="bg-white p-4 mt-3">
-              <p className="font-semibold text-notary-navy mb-2">LinkedIn Strategy:</p>
-              <ul className="list-disc pl-6 space-y-1 text-gray-700">
-                <li>Create your personal profile first</li>
-                <li>Then create a Company Page for your notary business</li>
-                <li>Connect with local real estate agents, attorneys, title officers</li>
-                <li>Post about loan signing completions, certifications, industry news</li>
-                <li>Join "Mobile Notary" and "Loan Signing Agent" LinkedIn groups</li>
-              </ul>
-            </div>
-          </div>
-
-          {/* Site 10: Chamber of Commerce */}
-          <div className="bg-gray-50 p-6 mb-6 rounded">
-            <h3 className="text-2xl font-bold text-notary-navy mb-3">
-              10. Local Chamber of Commerce (chamberofcommerce.com + your local chamber)
-            </h3>
-            <p className="text-gray-700 mb-3">
-              <strong>Monthly Reach:</strong> 15+ million visitors per year
-            </p>
-            <p className="text-gray-700 mb-3">
-              Most local chambers offer free or low-cost business listings. Gets you connected with other local businesses who need notary services.
-            </p>
-            <div className="bg-white p-4 mt-3">
-              <p className="font-semibold text-notary-navy mb-2">Chamber Benefits:</p>
-              <ul className="list-disc pl-6 space-y-1 text-gray-700">
-                <li>Online business directory listing</li>
-                <li>Networking events (meet potential clients)</li>
-                <li>Referrals from other members</li>
-                <li>Credibility boost ("Chamber Member Since 2026")</li>
-              </ul>
-            </div>
-          </div>
-
-          {/* Bonus Sites Section */}
-          <div className="bg-notary-navy text-white p-8 my-12 rounded">
-            <h3 className="text-2xl font-bold mb-4">Notary-Specific Directories (Also Free!)</h3>
-            <p className="text-lg mb-4">
-              Beyond general business sites, list yourself on notary-specific platforms where people actively search for signing agents:
-            </p>
-            <ul className="space-y-2 text-white">
-              <li>- <strong>NotaryRotary.com</strong> - Free profile + premium options</li>
-              <li>- <strong>123Notary.com</strong> - Free listing in your area</li>
-              <li>- <strong>NotaryCafe.com</strong> - Free directory + job board</li>
-              <li>- <strong>SigningAgent.com</strong> - Free profile for loan signings</li>
-              <li>- <strong>SnapDocs.com</strong> - Platform for loan signing orders</li>
-            </ul>
-            <p className="text-lg mt-4">
-              For a complete list with setup instructions, check out our <Link href="/notary-business-resources" className="text-notary-gold hover:underline font-bold">85+ Notary Business Resources guide</Link>.
-            </p>
-          </div>
+          <p className="text-gray-700 mb-8">
+            Want more places to look? See the{' '}
+            <Link href="/notary-business-resources" className="text-notary-gold hover:underline">
+              85+ notary business resources
+            </Link>
+            . Before the calls start, make a{' '}
+            <Link href="/notary-price-list-maker" className="text-notary-gold hover:underline">
+              price list you can send customers
+            </Link>
+            .
+          </p>
 
           {/* Implementation Strategy */}
           <h2 className="text-3xl font-bold text-notary-navy mt-12 mb-6">Your 30-Day Implementation Plan</h2>
@@ -357,15 +177,15 @@ export default function FreeMarketingSitesNotaries() {
               <ul className="list-disc pl-6 space-y-1 text-gray-700">
                 <li>Nextdoor Business</li>
                 <li>LinkedIn Company Page</li>
-                <li>Local Chamber of Commerce</li>
+                <li>Visit your local chamber of commerce</li>
               </ul>
             </div>
 
             <div className="border-l-4 border-notary-gold pl-6">
               <h4 className="text-xl font-bold text-notary-navy mb-2">Week 4: Complete & Optimize (1-2 hours)</h4>
               <ul className="list-disc pl-6 space-y-1 text-gray-700">
-                <li>YellowPages, Superpages, CitySearch</li>
-                <li>NotaryRotary, 123Notary, NotaryCafe</li>
+                <li>American Association of Notaries, MobileNotaryNet, Notary Cafe, Notary Rotary</li>
+                <li>Snapdocs, if you take loan signings</li>
                 <li>Double-check that your business name, address, and phone number match across all sites</li>
                 <li>Add photos to every listing</li>
               </ul>
@@ -403,13 +223,13 @@ export default function FreeMarketingSitesNotaries() {
               <li><strong>Weekly:</strong> Post to Google Business Profile (updates, photos, offers)</li>
               <li><strong>Monthly:</strong> Check all listings for accuracy, respond to reviews</li>
               <li><strong>Quarterly:</strong> Update photos, refresh business description</li>
-              <li><strong>After each signing:</strong> Request a review (send Google/Yelp link via text)</li>
-              <li><strong>If you change phone/hours:</strong> Update ALL 10+ sites immediately</li>
+              <li><strong>After each signing:</strong> Ask for a Google review by text (Yelp doesn't want businesses asking)</li>
+              <li><strong>If you change phone/hours:</strong> Update every site right away</li>
             </ul>
           </div>
 
           <p className="text-gray-700 mb-8">
-            The notaries who consistently maintain their online presence get 3-5x more inquiries than those who don't. It's worth 30 minutes per week.
+            Old hours or a wrong phone number can cost you the job, so a few minutes of upkeep is worth it.
           </p>
 
           <ArticleSignupCta source="free-marketing-sites-article" />
@@ -420,7 +240,7 @@ export default function FreeMarketingSitesNotaries() {
             <div className="grid md:grid-cols-2 gap-6">
               <Link href="/notary-business-resources" className="block p-6 border-2 border-notary-gold hover:bg-gray-50 transition">
                 <h4 className="font-bold text-notary-navy mb-2">85+ Notary Business Resources</h4>
-                <p className="text-gray-600 text-sm">Complete marketing guide including all free listing sites</p>
+                <p className="text-gray-600 text-sm">Associations, training, supplies, and more places to market</p>
               </Link>
               <Link href="/target-industries-for-notaries" className="block p-6 border-2 border-notary-gold hover:bg-gray-50 transition">
                 <h4 className="font-bold text-notary-navy mb-2">Target Industries for Notaries</h4>
