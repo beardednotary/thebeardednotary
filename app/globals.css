@@ -10,13 +10,12 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-.prose a {
+/* Default look for links in article text. The low specificity is deliberate: buttons and cards
+   inside .prose set their own colors and borders with Tailwind classes, and those must win. */
+a:where(.prose *) {
   color: #d4af37;
-  text-decoration: none;
-  border-bottom: 1px solid transparent;
-  transition: border-color 0.2s;
 }
 
-.prose a:hover {
-  border-bottom-color: #d4af37;
+a:where(.prose *):not([class]):hover {
+  text-decoration: underline;
 }

@@ -248,7 +248,7 @@ export default function HowToBecomeNotaryCalifornia() {
             Expect to spend <strong>$400-600 total</strong> to become a California notary. Here's the complete breakdown:
           </p>
 
-          <div className="bg-white border-2 border-gray-300 p-6 mb-8 rounded">
+          <div className="overflow-x-auto bg-white border-2 border-gray-300 p-6 mb-8 rounded">
             <h3 className="text-xl font-bold text-notary-navy mb-4">Complete Cost Breakdown</h3>
             <table className="w-full text-gray-700">
               <thead>
