@@ -1,7 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSignupCta from '../../components/ArticleSignupCta';
-import AffiliateDisclosure from '../../components/AffiliateDisclosure';
 import ArticleHeader from '../../components/ArticleHeader';
 import AuthorByline from '../../components/AuthorByline';
 import JsonLd from '../../components/JsonLd';
@@ -118,7 +117,6 @@ export default function RescissionCalendarForNotaries() {
           </p>
 
           <AuthorByline className="mb-8" />
-          <AffiliateDisclosure className="mb-8" />
 
           <div className="bg-red-50 border-l-4 border-red-500 p-6 mb-8">
             <p className="text-gray-800">
