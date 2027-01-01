@@ -85,26 +85,8 @@ export default function NotaryBusinessResources() {
               </a>
             </div>
             <div>
-              <a href="https://www.notaryassociation.org/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline font-semibold">
-                Notary Association of America
-              </a>
-            </div>
-            <div>
               <a href="https://www.asnnotary.org/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline font-semibold">
                 American Society of Notaries
-              </a>
-            </div>
-            <div>
-              <a href="https://www.calnotary.org/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline font-semibold">
-                California Association of Notaries
-              </a>
-              <p className="text-gray-600 text-sm mt-1">
-                Largest directory for California notaries. Promote your business to various companies looking to hire notaries in California.
-              </p>
-            </div>
-            <div>
-              <a href="https://www.delawarenotaryassociation.org/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline font-semibold">
-                Delaware Notary Association
               </a>
             </div>
           </div>
@@ -116,61 +98,61 @@ export default function NotaryBusinessResources() {
           </p>
 
           <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mb-8">
-            <a href="https://www.sos.alabama.gov/administrative-services/notary" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Alabama</a>
-            <a href="https://www.dnr.alaska.gov/mlw/notary/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Alaska</a>
-            <a href="https://www.azsos.gov/notary" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Arizona</a>
-            <a href="https://www.sos.arkansas.gov/business-commercial-services-bcs/notary-division" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Arkansas</a>
+            <a href="https://www.sos.alabama.gov/administrative-services/notaries-public" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Alabama</a>
+            <a href="https://ltgov.alaska.gov/notaries-public/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Alaska</a>
+            <a href="https://azsos.gov/business/notary" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Arizona</a>
+            <a href="https://sos.arkansas.gov/business-commercial-services-bcs/notary-e-notary" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Arkansas</a>
             <a href="https://www.sos.ca.gov/notary/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">California</a>
             <a href="https://www.sos.state.co.us/pubs/notary/home.html" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Colorado</a>
-            <a href="https://portal.ct.gov/SOTS/Business-Services/Notary-Public" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Connecticut</a>
-            <a href="https://sos.delaware.gov/notary.shtml" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Delaware</a>
-            <a href="https://os.dc.gov/service/become-notary-public" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">District of Columbia</a>
-            <a href="https://dos.myflorida.com/sunbiz/other-services/notaries/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Florida</a>
-            <a href="https://sos.ga.gov/notary-public" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Georgia</a>
-            <a href="https://cca.hawaii.gov/breg/notary/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Hawaii</a>
+            <a href="https://portal.ct.gov/sots/business-services/notary" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Connecticut</a>
+            <a href="https://notary.delaware.gov/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Delaware</a>
+            <a href="https://os.dc.gov/service/notary-commissions" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">District of Columbia</a>
+            <a href="https://dos.fl.gov/sunbiz/other-services/notaries/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Florida</a>
+            <a href="https://www.gsccca.org/notary-and-apostilles/notaries" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Georgia</a>
+            <a href="https://ag.hawaii.gov/?p=1356" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Hawaii</a>
             <a href="https://sos.idaho.gov/notary/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Idaho</a>
-            <a href="https://www.ilsos.gov/departments/index/notary/home.html" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Illinois</a>
-            <a href="https://www.in.gov/sos/business/notary/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Indiana</a>
-            <a href="https://sos.iowa.gov/notary/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Iowa</a>
-            <a href="https://sos.ks.gov/business-services/notary.html" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Kansas</a>
-            <a href="https://www.sos.ky.gov/bus/notary/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Kentucky</a>
-            <a href="https://www.sos.la.gov/BusinessServices/NotaryServices/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Louisiana</a>
-            <a href="https://www.maine.gov/sos/cec/notary/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Maine</a>
+            <a href="https://www.ilsos.gov/departments/index/notary.html" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Illinois</a>
+            <a href="https://inbiz.in.gov/BOS/Certification/Notary" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Indiana</a>
+            <a href="https://sos.iowa.gov/notaries/about.html" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Iowa</a>
+            <a href="https://sos.ks.gov/general-services/notary.html" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Kansas</a>
+            <a href="https://web.sos.ky.gov/notaries" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Kentucky</a>
+            <a href="https://www.sos.la.gov/NotaryAndCertifications" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Louisiana</a>
+            <a href="https://www.maine.gov/sos/corporations-commissions/commissions/notaries-public-and-dedimus-justice" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Maine</a>
             <a href="https://sos.maryland.gov/Notary/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Maryland</a>
             <a href="https://www.mass.gov/how-to/become-a-notary-public" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Massachusetts</a>
-            <a href="https://www.michigan.gov/sos/notary" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Michigan</a>
-            <a href="https://www.sos.state.mn.us/business-liens/notaries/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Minnesota</a>
-            <a href="https://www.sos.ms.gov/elections-voting/notary" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Mississippi</a>
+            <a href="https://www.michigan.gov/sos/resources/notary-services" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Michigan</a>
+            <a href="https://www.sos.mn.gov/notary-apostille" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Minnesota</a>
+            <a href="https://www.sos.ms.gov/business-services/notaries-apostilles" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Mississippi</a>
             <a href="https://www.sos.mo.gov/business/commissions" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Missouri</a>
             <a href="https://sosmt.gov/notary/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Montana</a>
-            <a href="https://sos.nebraska.gov/business-services/notary-public" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Nebraska</a>
-            <a href="https://www.nvsos.gov/sos/businesses/notary" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Nevada</a>
-            <a href="https://sos.nh.gov/notary-public/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">New Hampshire</a>
+            <a href="https://sos.nebraska.gov/business/notary" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Nebraska</a>
+            <a href="https://www.nvsos.gov/licensing/notary" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Nevada</a>
+            <a href="https://sos.nh.gov/administration/administration/notary-public/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">New Hampshire</a>
             <a href="https://www.nj.gov/treasury/revenue/notary.shtml" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">New Jersey</a>
-            <a href="https://www.sos.state.nm.us/business-services/notary/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">New Mexico</a>
-            <a href="https://www.dos.ny.gov/licensing-services/notary-public" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">New York</a>
-            <a href="https://www.sosnc.gov/online_services/notary" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">North Carolina</a>
-            <a href="https://sos.nd.gov/business/notary-public" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">North Dakota</a>
-            <a href="https://www.ohiosos.gov/businesses/notary/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Ohio</a>
-            <a href="https://www.sos.ok.gov/notary/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Oklahoma</a>
+            <a href="https://www.sos.nm.gov/notary-and-apostille/notary-commissions/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">New Mexico</a>
+            <a href="https://dos.ny.gov/become-notary-public" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">New York</a>
+            <a href="https://www.sosnc.gov/divisions/notary" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">North Carolina</a>
+            <a href="https://www.sos.nd.gov/notaries" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">North Dakota</a>
+            <a href="https://www.ohiosos.gov/notary/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Ohio</a>
+            <a href="https://oklahoma.gov/sos/notary.html" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Oklahoma</a>
             <a href="https://sos.oregon.gov/business/Pages/notary.aspx" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Oregon</a>
-            <a href="https://www.dos.pa.gov/BusinessCharities/Notaries/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Pennsylvania</a>
-            <a href="https://www.estado.pr.gov/en/notary/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Puerto Rico</a>
-            <a href="https://sos.ri.gov/divisions/business-services/notary" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Rhode Island</a>
-            <a href="https://www.scsos.com/notary" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">South Carolina</a>
-            <a href="https://sdsos.gov/business-services/notary/default.aspx" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">South Dakota</a>
-            <a href="https://sos.tn.gov/notary" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Tennessee</a>
-            <a href="https://www.sos.texas.gov/statdoc/notary.shtml" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Texas</a>
+            <a href="https://www.pa.gov/agencies/dos/programs/notaries.html" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Pennsylvania</a>
+            <a href="https://www.statedepartment.pr.gov/certification-of-documents-and-filing-of-bylaws" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Puerto Rico</a>
+            <a href="https://www.sos.ri.gov/Divisions/NotaryPublic/NotaryJPApostille" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Rhode Island</a>
+            <a href="https://sos.sc.gov/node/134" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">South Carolina</a>
+            <a href="https://sdsos.gov/general-services/notary-public/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">South Dakota</a>
+            <a href="https://sos.tn.gov/businesses/guides/how-to-become-a-notary" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Tennessee</a>
+            <a href="https://www.sos.texas.gov/statdoc/notary-public.shtml" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Texas</a>
             <a href="https://notary.utah.gov/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Utah</a>
-            <a href="https://sos.vermont.gov/corporations/notary/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Vermont</a>
-            <a href="https://www.commonwealth.virginia.gov/secretary-of-the-commonwealth/notaries/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Virginia</a>
-            <a href="https://www.sos.wa.gov/notary/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Washington</a>
-            <a href="https://sos.wv.gov/business/notary/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">West Virginia</a>
-            <a href="https://sos.wi.gov/Pages/Notaries.aspx" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Wisconsin</a>
-            <a href="https://sos.wyo.gov/Business/Notary.aspx" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Wyoming</a>
-            <a href="https://dca.guam.gov/notary-public/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Guam</a>
-            <a href="https://cnmileg.gov.mp/notary.aspx" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Northern Mariana Islands</a>
-            <a href="https://ltg.vi.gov/notary-public/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">US Virgin Islands</a>
+            <a href="https://sos.vermont.gov/notaries-public/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Vermont</a>
+            <a href="https://www.commonwealth.virginia.gov/official-documents/notary-commissions/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Virginia</a>
+            <a href="https://dol.wa.gov/professional-licenses/notaries-public" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Washington</a>
+            <a href="https://sos.wv.gov/licensing/notary-public/applying-notary-public-commission" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">West Virginia</a>
+            <a href="https://dfi.wi.gov/Pages/ConsumerServices/NotaryPublic/GeneralInformation.aspx" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Wisconsin</a>
+            <a href="https://sos.wyo.gov/Services/Notaries.aspx" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Wyoming</a>
+            <a href="https://oagguam.org/?p=412" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Guam</a>
+            <a href="https://cnmioag.org/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Northern Mariana Islands</a>
+            <a href="https://ltg.gov.vi/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">US Virgin Islands</a>
           </div>
 
           <h2 className="text-2xl font-bold text-notary-navy mt-12 mb-4">Loan Signing Agent Training</h2>

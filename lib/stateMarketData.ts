@@ -30,7 +30,7 @@ export const stateMarketData: StateMarketData[] = [
     typicalLoanSigningRate: '$125-$200',
     majorMetros: ['Los Angeles', 'San Francisco', 'San Diego', 'Sacramento'],
     strategyNote:
-      "California's $15 fee cap (rising to $20 on January 1, 2027) is one of the highest in the country, which gives you more room to build a real quote from the notarization itself instead of leaning entirely on travel charges.",
+      "California's $20 fee cap (up from $15 as of January 1, 2027) is one of the highest in the country, which gives you more room to build a real quote from the notarization itself instead of leaning entirely on travel charges.",
     metroNote:
       'Los Angeles and the Bay Area regularly support the top of this range and beyond given cost of living; Central Valley and inland markets tend to run lower.',
   },

@@ -61,7 +61,7 @@ export default function NotaryPricingGuide() {
     {
       question: 'What is a typical notary fee?',
       answer:
-        'The typical notary fee ranges from $5-15 per signature depending on your state. Rhode Island allows up to $25 per document, and California, Washington, Nevada, and Colorado allow $15 (California rises to $20 on January 1, 2027). New York and Georgia are lowest at $2. Most states fall in the $5-10 range. Remember: this is just the notarization fee, and mobile notaries add travel fees on top.',
+        'The typical notary fee ranges from $5-15 per signature depending on your state. Rhode Island allows up to $25 per document, California allows $20 (up from $15 in January 2027), and Washington, Nevada, and Colorado allow $15. New York and Georgia are lowest at $2. Most states fall in the $5-10 range. Remember: this is just the notarization fee, and mobile notaries add travel fees on top.',
     },
     {
       question: 'How much does a notary cost at a bank?',
@@ -71,7 +71,7 @@ export default function NotaryPricingGuide() {
     {
       question: 'How much is a mobile notary in California?',
       answer:
-        'California notaries can charge up to $15 per signature (the state maximum, rising to $20 on January 1, 2027) plus a $25-75 travel fee. Total for a typical mobile appointment: $40-90 depending on distance and number of signatures. After-hours or rush service: $75-150.',
+        'California notaries can charge up to $20 per signature (the state maximum, up from $15 as of January 1, 2027) plus a $25-75 travel fee. Total for a typical mobile appointment: $40-90 depending on distance and number of signatures. After-hours or rush service: $75-150.',
     },
     {
       question: 'How much is a mobile notary in Texas?',
@@ -721,7 +721,7 @@ export default function NotaryPricingGuide() {
             <div className="bg-red-50 border-l-4 border-red-500 p-6">
               <h4 className="font-bold text-red-900 mb-2">❌ Mistake #1: Charging Only State Maximum</h4>
               <p className="text-gray-700">
-                If you're only charging $15 in California and driving 30 minutes each way, you're working for $15/hour BEFORE expenses. Always add travel fees!
+                If you're only charging $20 in California and driving 30 minutes each way, you're working for about $20/hour BEFORE expenses. Always add travel fees!
               </p>
             </div>
 
@@ -789,7 +789,7 @@ export default function NotaryPricingGuide() {
             
             <div className="space-y-4 text-gray-800">
               <p className="font-bold">Base Fee (State Maximum × # of Signatures):</p>
-              <p className="pl-6">Example: CA $15 × 2 signatures = $30</p>
+              <p className="pl-6">Example: CA $20 × 2 signatures = $40</p>
 
               <p className="font-bold">+ Travel Fee (Distance-based):</p>
               <p className="pl-6">Example: 15 miles = $45</p>
@@ -951,7 +951,7 @@ export default function NotaryPricingGuide() {
 
 <ol className="list-decimal pl-6 space-y-3 text-gray-700 mb-8">
   <li>
-    <strong>Your state's fee limits:</strong> California ($15 max, $20 from January 2027) = higher potential than New York ($2 max)
+    <strong>Your state's fee limits:</strong> California ($20 max) = higher potential than New York ($2 max)
   </li>
   <li>
     <strong>Population density:</strong> Urban areas = more demand, more competition
@@ -1097,7 +1097,7 @@ export default function NotaryPricingGuide() {
   <div className="bg-gray-50 p-6 rounded">
     <h3 className="text-xl font-bold text-notary-navy mb-3">What is a typical notary fee?</h3>
     <p className="text-gray-700">
-      The typical notary fee ranges from $5-15 per signature depending on your state. Rhode Island allows up to $25 per document, and California, Washington, Nevada, and Colorado allow $15 (California rises to $20 on January 1, 2027). New York and Georgia are lowest at $2. Most states fall in the $5-10 range. Remember: this is just the notarization fee, and mobile notaries add travel fees on top.
+      The typical notary fee ranges from $5-15 per signature depending on your state. Rhode Island allows up to $25 per document, California allows $20 (up from $15 in January 2027), and Washington, Nevada, and Colorado allow $15. New York and Georgia are lowest at $2. Most states fall in the $5-10 range. Remember: this is just the notarization fee, and mobile notaries add travel fees on top.
     </p>
   </div>
 
@@ -1111,7 +1111,7 @@ export default function NotaryPricingGuide() {
   <div className="bg-gray-50 p-6 rounded">
     <h3 className="text-xl font-bold text-notary-navy mb-3">How much is a mobile notary in California?</h3>
     <p className="text-gray-700">
-      California notaries can charge up to $15 per signature (the state maximum, rising to $20 on January 1, 2027) plus a $25-75 travel fee. Total for a typical mobile appointment: $40-90 depending on distance and number of signatures. After-hours or rush service: $75-150.
+      California notaries can charge up to $20 per signature (the state maximum, up from $15 as of January 1, 2027) plus a $25-75 travel fee. Total for a typical mobile appointment: $40-90 depending on distance and number of signatures. After-hours or rush service: $75-150.
     </p>
   </div>
 
