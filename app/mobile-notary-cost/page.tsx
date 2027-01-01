@@ -49,7 +49,7 @@ const FAQ = [
   {
     question: 'Do mobile notaries charge per signature?',
     answer:
-      "Yes, the notary fee itself is charged per notarized signature, and most states cap it, from $2 in Georgia and New York to $15 in states like California, Nevada and Washington (California rises to $20 on January 1, 2027). A few states set no maximum. The travel fee is separate and set by the notary, so ask for the total price before the appointment.",
+      "Yes, the notary fee itself is charged per notarized signature, and most states cap it, from $2 in Georgia and New York to $15 in states like Nevada and Washington and $20 in California. A few states set no maximum. The travel fee is separate and set by the notary, so ask for the total price before the appointment.",
   },
   {
     question: 'Is a mobile notary travel fee legal?',

@@ -13,7 +13,7 @@ export const stateFees: StateFeeEntry[] = [
   { name: 'Alaska', slug: 'alaska', acknowledgmentFee: 'No max', juratFee: 'No max', feeNotes: 'Market rate' },
   { name: 'Arizona', slug: 'arizona', acknowledgmentFee: '$10', juratFee: '$10', feeNotes: 'Standard rate' },
   { name: 'Arkansas', slug: 'arkansas', acknowledgmentFee: 'No max', juratFee: 'No max', feeNotes: 'Market rate' },
-  { name: 'California', slug: 'california', acknowledgmentFee: '$15', juratFee: '$15', feeNotes: 'Rises to $20 on 1/1/2027' },
+  { name: 'California', slug: 'california', acknowledgmentFee: '$20', juratFee: '$20', feeNotes: 'Raised from $15 on 1/1/2027' },
   { name: 'Colorado', slug: 'colorado', acknowledgmentFee: '$15', juratFee: '$15', feeNotes: 'Electronic: $25' },
   { name: 'Connecticut', slug: 'connecticut', acknowledgmentFee: '$10', juratFee: '$10', feeNotes: 'Raised from $5 on 7/1/2026' },
   { name: 'Delaware', slug: 'delaware', acknowledgmentFee: '$5', juratFee: '$5', feeNotes: 'Low fee state' },
