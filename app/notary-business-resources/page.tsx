@@ -148,7 +148,7 @@ export default function NotaryBusinessResources() {
             <a href="https://sos.nh.gov/notary-public/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">New Hampshire</a>
             <a href="https://www.nj.gov/treasury/revenue/notary.shtml" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">New Jersey</a>
             <a href="https://www.sos.state.nm.us/business-services/notary/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">New Mexico</a>
-            <a href="https://www.dos.ny.gov/licensing-services/notary-public" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">New York</a>
+            <a href="https://dos.ny.gov/become-notary-public" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">New York</a>
             <a href="https://www.sosnc.gov/online_services/notary" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">North Carolina</a>
             <a href="https://sos.nd.gov/business/notary-public" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">North Dakota</a>
             <a href="https://www.ohiosos.gov/businesses/notary/" target="_blank" rel="noopener noreferrer" className="text-notary-gold hover:underline">Ohio</a>
